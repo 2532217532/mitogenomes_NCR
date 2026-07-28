@@ -1,0 +1,99 @@
+{
+  "run_id": "Pythonidae_20260717_072112",
+  "family": "Pythonidae",
+  "timestamp": "2026-07-17T07:22:11.511224",
+  "meme_params": {
+    "nmotifs": 20,
+    "minw": 6,
+    "maxw": 30,
+    "mod": "zoops",
+    "dna": true
+  },
+  "n_species_total": 4,
+  "n_species_with_ncr": 4,
+  "n_ref_species": 1,
+  "n_annotated_species": 4,
+  "n_annotated_elements": 8,
+  "motif_to_element": {
+    "MEME-8": "CSB-1",
+    "MEME-11": "CSB-1",
+    "MEME-3": "CSB-1",
+    "MEME-20": "CSB-3",
+    "MEME-1": "CSB-3",
+    "MEME-14": "CSB-3"
+  },
+  "match_details": [
+    {
+      "reference_accession": "NC_007399.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "666-689",
+      "meme_motif": "MEME-8",
+      "fimo_ncr_pos": "658-687",
+      "overlap_bp": 21,
+      "fimo_pvalue": 3.3e-18
+    },
+    {
+      "reference_accession": "NC_007399.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "666-689",
+      "meme_motif": "MEME-11",
+      "fimo_ncr_pos": "684-709",
+      "overlap_bp": 5,
+      "fimo_pvalue": 0.000828
+    },
+    {
+      "reference_accession": "NC_007399.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "666-689",
+      "meme_motif": "MEME-3",
+      "fimo_ncr_pos": "669-698",
+      "overlap_bp": 20,
+      "fimo_pvalue": 0.000953
+    },
+    {
+      "reference_accession": "NC_007399.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "728-745",
+      "meme_motif": "MEME-20",
+      "fimo_ncr_pos": "719-748",
+      "overlap_bp": 17,
+      "fimo_pvalue": 3.2e-05
+    },
+    {
+      "reference_accession": "NC_007399.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "728-745",
+      "meme_motif": "MEME-20",
+      "fimo_ncr_pos": "706-735",
+      "overlap_bp": 7,
+      "fimo_pvalue": 0.000226
+    },
+    {
+      "reference_accession": "NC_007399.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "728-745",
+      "meme_motif": "MEME-1",
+      "fimo_ncr_pos": "735-764",
+      "overlap_bp": 10,
+      "fimo_pvalue": 0.000504
+    },
+    {
+      "reference_accession": "NC_007399.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "728-745",
+      "meme_motif": "MEME-14",
+      "fimo_ncr_pos": "715-741",
+      "overlap_bp": 13,
+      "fimo_pvalue": 0.000797
+    }
+  ],
+  "element_counts": {
+    "CSB-1": 4,
+    "CSB-3": 4
+  },
+  "confidence_distribution": {
+    "medium": 5,
+    "low": 3
+  },
+  "needs_review_count": 3
+}

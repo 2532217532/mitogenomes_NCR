@@ -1,0 +1,31 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_score,fimo_pvalue,fimo_qvalue,struct_valid,struct_score,annotation_method,annotation_layer,confidence,needs_review
+NC_001643.1,CSB-1,Pan troglodytes,Hominidae,Primates,Mammalia,Chordata,Pan,16318,16347,+,CAAATCTCTGCCAAACCCCAAAAACAAAGA,-22.1707,2.04e-05,0.065,True,0.9,l2_cross_family,L2,medium,False
+NC_001643.1,CSB-2,Pan troglodytes,Hominidae,Primates,Mammalia,Chordata,Pan,16414,16443,+,CCCTCAATTAACATGCCCTCCCCCCTCAAC,-36.6585,0.000107,0.0998,True,1.0,l2_cross_family,L2,medium,False
+NC_001643.1,CSB-3,Pan troglodytes,Hominidae,Primates,Mammalia,Chordata,Pan,16329,16358,-,GGCGTCTGGGTTCTTTGTTTTTGGGGTTTG,-11.6911,4.17e-07,0.00312,True,0.87,l2_cross_family,L2,medium,False
+NC_001644.1,CSB-1,Pan paniscus,Hominidae,Primates,Mammalia,Chordata,Pan,16327,16356,+,TTCATCTCTGCCAAACCCCAAAAACAAAGA,-21.8455,1.9e-05,0.065,True,0.7,l2_cross_family,L2,medium,False
+NC_001644.1,CSB-2,Pan paniscus,Hominidae,Primates,Mammalia,Chordata,Pan,16389,16418,-,CTGTTAAAAATGCATACCGCCAAAAGATGA,-40.5285,0.000228,0.122,True,0.67,l2_cross_family,L2,medium,False
+NC_001644.1,CSB-3,Pan paniscus,Hominidae,Primates,Mammalia,Chordata,Pan,16439,16468,-,GGCTAGTGGAATGGGAGTTGAGGGGGGAGG,-12.1138,4.85e-07,0.00312,True,0.87,l2_cross_family,L2,medium,False
+NC_001645.1,CSB-1,Gorilla gorilla,Hominidae,Primates,Mammalia,Chordata,Gorilla,16084,16113,+,GGTGTTAATTAATTCATGCTTGTTGGACAT,-13.3496,9.78e-07,0.00381,True,0.6,l2_cross_family,L2,medium,False
+NC_001645.1,CSB-2,Gorilla gorilla,Hominidae,Primates,Mammalia,Chordata,Gorilla,16164,16193,+,ACAAAAATCCAACCCCCCCCCCCGCACTAG,-38.9512,0.000158,0.115,True,0.67,l2_cross_family,L2,medium,False
+NC_001645.1,CSB-3,Gorilla gorilla,Hominidae,Primates,Mammalia,Chordata,Gorilla,16157,16186,-,GGGGGGGGGGGTTGGATTTTTGTTGTGTTT,-25.9106,9.07e-06,0.0114,True,0.63,l2_cross_family,L2,medium,False
+NC_001646.1,CSB-1,Pongo pygmaeus,Hominidae,Primates,Mammalia,Chordata,Pongo,16139,16168,+,GTTGTTATTTAATTTATGCTAGAGGACATG,-29.8699,5.08e-05,0.0565,True,0.5,l2_cross_family,L2,medium,False
+NC_001646.1,CSB-2,Pongo pygmaeus,Hominidae,Primates,Mammalia,Chordata,Pongo,16176,16205,+,CCAAAAGACGAGCAAACCCTCGACAGCTCT,-40.5285,0.000228,0.122,True,0.73,l2_cross_family,L2,medium,False
+NC_001646.1,CSB-3,Pongo pygmaeus,Hominidae,Primates,Mammalia,Chordata,Pongo,16350,16379,-,GTCTTTTGGGTTGGGTTAATTTGAGGTGTG,-32.8455,3.53e-05,0.0193,True,0.93,l2_cross_family,L2,medium,False
+NC_002083.1,CSB-1,Pongo abelii,Hominidae,Primates,Mammalia,Chordata,Pongo,16312,16341,+,AACAAAATCCAATTTTTATCTTTAGGCTAT,-34.5935,7.46e-05,0.84,True,0.8,l2_cross_family,L2,medium,False
+NC_002083.1,CSB-2,Pongo abelii,Hominidae,Primates,Mammalia,Chordata,Pongo,16280,16309,+,ACGAACTCTCAACAACCCTACCCCATCAAC,-25.5935,1.08e-05,0.0161,True,1.0,l2_cross_family,L2,medium,False
+NC_002083.1,CSB-3,Pongo abelii,Hominidae,Primates,Mammalia,Chordata,Pongo,16401,16430,-,GGAGAAAGAGGGAGGAAGGGGGGGGGGGGG,-19.065,2.23e-06,0.0044,True,1.0,l2_cross_family,L2,medium,False
+NC_011120.1,CSB-1,Gorilla gorilla gorilla,Hominidae,Primates,Mammalia,Chordata,Gorilla,16127,16156,+,GATGCTAATTAATTCATGCTTGTTGGACAT,-21.4553,6.64e-06,0.0207,True,0.5,l2_cross_family,L2,medium,False
+NC_011120.1,CSB-2,Gorilla gorilla gorilla,Hominidae,Primates,Mammalia,Chordata,Gorilla,16307,16336,+,CTAACATAGCACCAACCCCACCAGTACAAC,-34.6504,6.74e-05,0.0671,True,0.77,l2_cross_family,L2,medium,False
+NC_011120.1,CSB-3,Gorilla gorilla gorilla,Hominidae,Primates,Mammalia,Chordata,Gorilla,16201,16230,-,GGGGGGGGGGGTTGGATTTTTTGTTGTGTT,-17.8049,1.25e-06,0.00312,True,0.67,l2_cross_family,L2,medium,False
+NC_011137.1,CSB-1,Homo sapiens neanderthalensis,Hominidae,Primates,Mammalia,Chordata,Homo,16325,16354,+,GTACATAGCACATTACAGTCAAATCCCTTC,-26.0163,1.38e-05,0.0196,True,0.5,l2_cross_family,L2,medium,False
+NC_011137.1,CSB-2,Homo sapiens neanderthalensis,Hominidae,Primates,Mammalia,Chordata,Homo,16406,16435,+,CCGTGAAATCAATATCCCGCACAAGAGTGC,1.18699,1.49e-08,3.18e-05,True,0.5,l2_cross_family,L2,medium,False
+NC_011137.1,CSB-3,Homo sapiens neanderthalensis,Hominidae,Primates,Mammalia,Chordata,Homo,16419,16448,-,AGCGAGGAGAGTAGCACTCTTGTGCGGGAT,-34.6992,7.01e-05,0.0269,True,0.63,l2_cross_family,L2,medium,False
+NC_012920.1,CSB-1,Homo sapiens,Hominidae,Primates,Mammalia,Chordata,Homo,16329,16358,+,GTACATAGCACATTACAGTCAAATCCCTTC,-26.0163,1.38e-05,0.0196,False,0.2,l2_cross_family,L2,medium,True
+NC_012920.1,CSB-2,Homo sapiens,Hominidae,Primates,Mammalia,Chordata,Homo,16410,16439,+,CCGTGAAATCAATATCCCGCACAAGAGTGC,1.18699,1.49e-08,3.18e-05,True,0.6,l2_cross_family,L2,medium,False
+NC_012920.1,CSB-3,Homo sapiens,Hominidae,Primates,Mammalia,Chordata,Homo,16423,16452,-,AGCGAGGAGAGTAGCACTCTTGTGCGGGAT,-34.6992,7.01e-05,0.0269,True,0.5,l2_cross_family,L2,medium,False
+NC_013993.1,CSB-1,Homo sapiens subsp. 'Denisova',Hominidae,Primates,Mammalia,Chordata,Homo,16330,16359,+,GTACATAGCACATTACAGTCAAATCCTCTC,-33.8211,6.96e-05,0.0722,True,0.5,l2_cross_family,L2,medium,False
+NC_013993.1,CSB-2,Homo sapiens subsp. 'Denisova',Hominidae,Primates,Mammalia,Chordata,Homo,16325,16354,+,TTACCGTACATAGCACATTACAGTCAAATC,-44.374,0.000756,0.451,True,0.5,l2_cross_family,L2,medium,False
+NC_013993.1,CSB-3,Homo sapiens subsp. 'Denisova',Hominidae,Primates,Mammalia,Chordata,Homo,16424,16453,-,AGCGAGGAGAGTAGCACTCTTGTGCGGGAT,-34.6992,7.01e-05,0.0269,True,0.5,l2_cross_family,L2,medium,False
+NC_023100.1,CSB-1,Homo heidelbergensis,Hominidae,Primates,Mammalia,Chordata,Homo,338,367,+,CACATCTCTGCCAAACCCCAAAAACAAAGA,-27.3984,6.61e-05,0.0857,True,0.8,l2_cross_family,L2,medium,False
+NC_023100.1,CSB-2,Homo heidelbergensis,Hominidae,Primates,Mammalia,Chordata,Homo,418,447,+,CACTTTTAACAGTCACCCCCCAACTAACAC,-42.4959,0.000334,0.138,True,0.77,l2_cross_family,L2,medium,False
+NC_023100.1,CSB-3,Homo heidelbergensis,Hominidae,Primates,Mammalia,Chordata,Homo,349,378,-,GGTGTTAGGGTTCTTTGTTTTTGGGGTTTG,-34.8211,7.51e-05,0.028,True,0.9,l2_cross_family,L2,medium,False

@@ -1,0 +1,15 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_006403.1,CSB-1,Hyla chinensis,Hylidae,Anura,Amphibia,Chordata,Hyla,16922,17021,+,ATGATACCTATAGATGAATGCTTATTAGACATAGCAATATTTTTTCGTCTAGCTTAATTCACCCTATTTCTACTTTCCCCCCCCGGGAGTTCAATCATTA,0.00034,13.1,l2_hmm,L2,medium,False
+NC_006403.1,CSB-2,Hyla chinensis,Hylidae,Anura,Amphibia,Chordata,Hyla,17157,17165,+,TAACCCCCC,39.0,0.3,l2_hmm,L2,medium,False
+NC_006403.1,CSB-3,Hyla chinensis,Hylidae,Anura,Amphibia,Chordata,Hyla,17150,17173,+,TCTCTTGTAACCCCCCCGGAACCA,0.095,8.5,l2_hmm,L2,medium,False
+NC_025309.1,CSB-1,Hyla annectans,Hylidae,Anura,Amphibia,Chordata,Hyla,1405,1476,+,TATGATACCTATAAATGAATGCTTGTTAGACATAGCAACATTTGCCTCTAACTTAATTTACCCCTCTACTCC,8.1e-05,15.2,l2_hmm,L2,medium,False
+NC_025309.1,CSB-3,Hyla annectans,Hylidae,Anura,Amphibia,Chordata,Hyla,1636,1658,+,TCTCTTGTAACCCCCCGGAACCA,0.42,6.5,l2_hmm,L2,medium,False
+NC_026524.1,CSB-1,Hyla tsinlingensis,Hylidae,Anura,Amphibia,Chordata,Hyla,16946,17024,+,CCCATAAATGAATGCTTGTTAGACATAGCAATATTTACGTCGGCCCTAATTTACCATTATTCCTATTTTCCCCCCCGGG,0.00029,13.4,l2_hmm,L2,medium,False
+NC_029410.1,CSB-1,Hyla ussuriensis,Hylidae,Anura,Amphibia,Chordata,Hyla,16981,17070,+,CATAAATGAATGCTTGTTAGACATAGCAATATTTGCGTTGGTCTTAATTTACCATAATTCCTATTTTTCCCCCCGGAAGTCCAGTGATCA,0.00081,11.9,l2_hmm,L2,medium,False
+NC_029410.1,CSB-2,Hyla ussuriensis,Hylidae,Anura,Amphibia,Chordata,Hyla,17160,17181,+,GCAACCCCCCCCCTACCCCCCC,1.2,4.9,l2_hmm,L2,medium,False
+NC_029410.1,CSB-3,Hyla ussuriensis,Hylidae,Anura,Amphibia,Chordata,Hyla,17203,17225,+,TCTCTTGTAACCCCCCGGAACCA,0.5,6.3,l2_hmm,L2,medium,False
+NC_032380.1,CSB-1,Dryophytes suweonensis,Hylidae,Anura,Amphibia,Chordata,Dryophytes,16898,16979,+,CCCATAAATGAATGCTTGTTAGACATAGCAATATTTACGTCGGCCCTAATTTACCATTATTCCTATTTTCCCCCCCGGGAGT,0.00025,13.6,l2_hmm,L2,medium,False
+NC_036493.1,CSB-1,Bokermannohyla alvarengai,Hylidae,Anura,Amphibia,Chordata,Bokermannohyla,16678,16764,+,ATGGTTACCTATAAATGAATGCTTGACGGACATGCTAGCTTTATAATTTTTAATTAATCATAAATACTCTCTTTCCTCCCCCTCCAG,7.9e-07,21.7,l2_hmm,L2,medium,False
+NC_045917.1,CSB-1,Dryophytes versicolor,Hylidae,Anura,Amphibia,Chordata,Dryophytes,17135,17208,+,CATAAATGAATGCTTATTAGACATAGCAATATTTGCATCGGTCCTAATTTACCATTATTCCTGTTTTTCCCCCC,0.016,7.7,l2_hmm,L2,medium,False
+NC_045917.1,CSB-2,Dryophytes versicolor,Hylidae,Anura,Amphibia,Chordata,Dryophytes,17315,17335,+,AACCCCCCCCCTCCCCCCCCA,3.7,3.4,l2_hmm,L2,medium,False
+NC_045917.1,CSB-3,Dryophytes versicolor,Hylidae,Anura,Amphibia,Chordata,Dryophytes,17354,17377,+,TTCTCTTGTAACCCCCCGGAACCA,0.61,6.0,l2_hmm,L2,medium,False

@@ -1,0 +1,31 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_score,fimo_pvalue,fimo_qvalue,struct_valid,struct_score,annotation_method,annotation_layer,confidence,needs_review
+NC_002082.1,CSB-1,Hylobates lar,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16365,16394,+,CGCCTTTAACAGCCACCCCCTCAACTAACA,-37.5854,0.000452,0.282,True,0.87,l2_cross_family,L2,medium,False
+NC_002082.1,CSB-2,Hylobates lar,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16210,16239,+,GACATAGCAATAACCAACCAACGTAACCCC,-26.6992,0.000107,0.0976,True,0.93,l2_cross_family,L2,medium,False
+NC_002082.1,CSB-3,Hylobates lar,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16272,16301,-,GGGGGGGGGTGTGGGGGGGTTTGCGGAGTG,-34.252,6.07e-05,0.0497,True,0.5,l2_cross_family,L2,medium,False
+NC_014042.1,CSB-1,Hylobates agilis,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16045,16074,-,GCTATCGCGTGCACACCCCCAGATAAAAAA,-27.7398,7.18e-05,0.145,True,0.5,l2_cross_family,L2,medium,False
+NC_014042.1,CSB-2,Hylobates agilis,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16280,16309,+,AATTCCACCCCGCAAACCCCCCTTTCCCCC,-42.2114,0.000289,0.178,True,0.63,l2_cross_family,L2,medium,False
+NC_014042.1,CSB-3,Hylobates agilis,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16285,16314,-,GGGGGGGGGGAAAGGGGGGTTTGCGGGGTG,-26.4472,1.16e-05,0.0337,True,0.7,l2_cross_family,L2,medium,False
+NC_014045.1,CSB-1,Hylobates pileatus,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16180,16209,-,TTAATTAGCACCTTTGAGTGAACCTTCATG,-27.0081,1.76e-05,0.0322,True,0.5,l2_cross_family,L2,medium,False
+NC_014045.1,CSB-2,Hylobates pileatus,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16472,16501,+,CCTTAAATCAATCTACCCCCAAAGAGCTCC,-40.2033,0.000209,0.147,True,0.67,l2_cross_family,L2,medium,False
+NC_014045.1,CSB-3,Hylobates pileatus,Hylobatidae,Primates,Mammalia,Chordata,Hylobates,16342,16371,-,GATCCTTGGTGGAGTTGGCTTGGGAGGGGG,-27.7642,1.91e-05,0.0427,True,0.7,l2_cross_family,L2,medium,False
+NC_014047.1,CSB-1,Symphalangus syndactylus,Hylobatidae,Primates,Mammalia,Chordata,Symphalangus,16222,16251,+,GGTGTTAATTAATTCATGCTTGTTAGACAT,-21.1545,6.13e-06,0.0137,True,0.5,l2_cross_family,L2,medium,False
+NC_014047.1,CSB-2,Symphalangus syndactylus,Hylobatidae,Primates,Mammalia,Chordata,Symphalangus,16304,16333,+,AAATTCACTCCACAAACCCCCCCCTCCCCC,-38.9106,0.000157,0.147,True,0.63,l2_cross_family,L2,medium,False
+NC_014047.1,CSB-3,Symphalangus syndactylus,Hylobatidae,Primates,Mammalia,Chordata,Symphalangus,16325,16354,-,GGGGGTTTGGCAAAGATGTTGGGGGGAGGG,-12.7236,6.19e-07,0.0114,True,0.8,l2_cross_family,L2,medium,False
+NC_014051.1,CSB-1,Nomascus siki,Hylobatidae,Primates,Mammalia,Chordata,Nomascus,16203,16232,+,GGTGTTAATTAATTCATGCTTGTTGGACAT,-13.3496,9.78e-07,0.00268,True,0.5,l2_cross_family,L2,medium,False
+NC_014051.1,CSB-2,Nomascus siki,Hylobatidae,Primates,Mammalia,Chordata,Nomascus,16283,16312,+,CCGCAAATCCCCCCTTCCCCCCATCTCTGC,-24.3496,7.75e-06,0.0128,True,0.7,l2_cross_family,L2,medium,False
+NC_014051.1,CSB-3,Nomascus siki,Hylobatidae,Primates,Mammalia,Chordata,Nomascus,16316,16345,-,CGAGGTTCGGAATCTTTGTTTTGGGGGGGT,-41.3821,0.000217,0.0608,True,0.67,l2_cross_family,L2,medium,False
+NC_018753.1,CSB-1,Nomascus gabriellae,Hylobatidae,Primates,Mammalia,Chordata,Nomascus,16204,16233,+,GGTGTTAATTAATTCATGCTTGTTGGACAT,-13.3496,9.78e-07,0.00268,True,0.5,l2_cross_family,L2,medium,False
+NC_018753.1,CSB-2,Nomascus gabriellae,Hylobatidae,Primates,Mammalia,Chordata,Nomascus,16284,16313,+,CCGCAAATCCCCCCCTCCCCCCATCTCTGC,-24.3496,7.75e-06,0.0128,True,0.8,l2_cross_family,L2,medium,False
+NC_018753.1,CSB-3,Nomascus gabriellae,Hylobatidae,Primates,Mammalia,Chordata,Nomascus,16317,16346,-,GGGGCTCGGGATTCTTTGTTTTGGGGGGGT,-17.9675,1.38e-06,0.0127,True,0.77,l2_cross_family,L2,medium,False
+NC_033882.1,CSB-1,Hoolock leuconedys,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16057,16086,-,GCTATCGCGTGCACACCCCCTTATAAAAAA,-28.0244,7.54e-05,0.145,True,0.5,l2_cross_family,L2,medium,False
+NC_033882.1,CSB-2,Hoolock leuconedys,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16228,16257,+,AGGACATAACAACAACCAATACACCGCAAC,-39.1951,0.000161,0.147,True,0.77,l2_cross_family,L2,medium,False
+NC_033882.1,CSB-3,Hoolock leuconedys,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16449,16478,-,GGAGATTAGTAGTGGATGAGTGGGGGGGAA,-34.4553,6.57e-05,0.0497,True,0.77,l2_cross_family,L2,medium,False
+NC_033883.1,CSB-1,Hoolock leuconedys x Hoolock tianxing,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16203,16232,+,GGTGTTAATTAATTCATGCTTGTAGGACAT,-7.13821,1.93e-07,0.000777,True,0.5,l2_cross_family,L2,medium,False
+NC_033883.1,CSB-2,Hoolock leuconedys x Hoolock tianxing,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16264,16293,+,AAATCCACTCCACAAACCCCCCCCTTCCCC,-31.3902,3.47e-05,0.0457,True,0.77,l2_cross_family,L2,medium,False
+NC_033883.1,CSB-3,Hoolock leuconedys x Hoolock tianxing,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16266,16295,-,GGGGGGAAGGGGGGGGTTTGTGGAGTGGAT,-34.4553,6.57e-05,0.0497,True,0.77,l2_cross_family,L2,medium,False
+NC_033884.1,CSB-1,Hoolock tianxing,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16202,16231,+,GGTGTTAATTAATTCATGCTTGTAGGACAT,-7.13821,1.93e-07,0.000777,True,0.5,l2_cross_family,L2,medium,False
+NC_033884.1,CSB-2,Hoolock tianxing,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16263,16292,+,AAATCCACTCCACAAACCCCCCCCTTCCCC,-31.3902,3.47e-05,0.0457,True,0.77,l2_cross_family,L2,medium,False
+NC_033884.1,CSB-3,Hoolock tianxing,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16449,16478,-,GGAGACTAGTAGTGGATGAGTGGGGGGGAA,-26.6504,1.28e-05,0.0337,True,0.77,l2_cross_family,L2,medium,False
+NC_033885.1,CSB-1,Hoolock hoolock,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16280,16309,+,CACATCTCTGCCAAACCCCAAAAACAAAGA,-27.3984,6.61e-05,0.145,True,0.73,l2_cross_family,L2,medium,False
+NC_033885.1,CSB-2,Hoolock hoolock,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16249,16278,+,AAATCCACTCCACAAACCCCCCCCTTCCCC,-31.3902,3.47e-05,0.0457,True,0.8,l2_cross_family,L2,medium,False
+NC_033885.1,CSB-3,Hoolock hoolock,Hylobatidae,Primates,Mammalia,Chordata,Hoolock,16251,16280,-,GGGGGGAAGGGGGGGGTTTGTGGAGTGGAT,-34.4553,6.57e-05,0.0497,True,0.8,l2_cross_family,L2,medium,False

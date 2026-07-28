@@ -1,0 +1,30 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_019801.1,CSB-1,Plecturocebus donacophilus,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16209,16233,+,TTCAGTCAATGGTCACAGGACATAA,8.3e-06,21.6,l2_hmm,L2,medium,False
+NC_021965.1,CSB-1,Plecturocebus cupreus,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16199,16223,+,TTCAGTCAATGGTCACAGGACATAA,8.3e-06,21.6,l2_hmm,L2,medium,False
+NC_024629.1,CSB-1,Chiropotes israelita,Pitheciidae,Primates,Mammalia,Chordata,Chiropotes,16200,16226,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_024630.1,CSB-1,Cheracebus lugens,Pitheciidae,Primates,Mammalia,Chordata,Cheracebus,16339,16364,+,TCAGTCAATGGTTACAGGACATAAAT,1.1e-06,24.4,l2_hmm,L2,medium,False
+NC_064149.1,CSB-1,Cacajao hosomi,Pitheciidae,Primates,Mammalia,Chordata,Cacajao,16216,16242,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_064151.1,CSB-1,Pithecia vanzolinii,Pitheciidae,Primates,Mammalia,Chordata,Pithecia,16221,16247,+,TTCAGTCAATGGTTACAGGACATAATA,6.5e-08,28.3,l2_hmm,L2,medium,False
+NC_064152.1,CSB-1,Cacajao melanocephalus,Pitheciidae,Primates,Mammalia,Chordata,Cacajao,16212,16238,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_064153.1,CSB-1,Cacajao ayresi,Pitheciidae,Primates,Mammalia,Chordata,Cacajao,16216,16242,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_064154.1,CSB-1,Cacajao calvus calvus,Pitheciidae,Primates,Mammalia,Chordata,Cacajao,16214,16240,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_064155.1,CSB-1,Cacajao calvus rubicundus,Pitheciidae,Primates,Mammalia,Chordata,Cacajao,16214,16240,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_064156.1,CSB-1,Cacajao calvus novaesi,Pitheciidae,Primates,Mammalia,Chordata,Cacajao,16216,16242,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_064157.1,CSB-1,Chiropotes sagulatus,Pitheciidae,Primates,Mammalia,Chordata,Chiropotes,16209,16235,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_064158.1,CSB-1,Pithecia pissinatti,Pitheciidae,Primates,Mammalia,Chordata,Pithecia,16220,16246,+,TTCAGTCAATGGTTACAGGACATAATA,6.5e-08,28.3,l2_hmm,L2,medium,False
+NC_064159.1,CSB-1,Pithecia hirsuta,Pitheciidae,Primates,Mammalia,Chordata,Pithecia,16222,16248,+,TTCAGTCAATGGTTACAGGACATAATA,6.5e-08,28.3,l2_hmm,L2,medium,False
+NC_064160.1,CSB-1,Pithecia mittermeieri,Pitheciidae,Primates,Mammalia,Chordata,Pithecia,16220,16246,+,TTCAGTCAATGGTTACAGGACATAATA,6.5e-08,28.3,l2_hmm,L2,medium,False
+NC_064161.1,CSB-1,Pithecia albicans,Pitheciidae,Primates,Mammalia,Chordata,Pithecia,16220,16246,+,TTCAGTCAATGGTTACAGGACATAATA,6.5e-08,28.3,l2_hmm,L2,medium,False
+NC_064162.1,CSB-1,Cacajao calvus ucayalii,Pitheciidae,Primates,Mammalia,Chordata,Cacajao,16216,16242,+,TTCAGTCAATGGTTACGGGACATAATA,2.3e-08,29.7,l2_hmm,L2,medium,False
+NC_064197.1,CSB-1,Cheracebus regulus,Pitheciidae,Primates,Mammalia,Chordata,Cheracebus,16365,16385,+,CAATGGTTTCGGGACATAAAT,6.1e-06,22.1,l2_hmm,L2,medium,False
+NC_064198.1,CSB-1,Cheracebus torquatus,Pitheciidae,Primates,Mammalia,Chordata,Cheracebus,16367,16386,+,TCAATGGTTTCGGGACATAA,1.5e-06,24.0,l2_hmm,L2,medium,False
+NC_064199.1,CSB-1,Cheracebus lucifer,Pitheciidae,Primates,Mammalia,Chordata,Cheracebus,16348,16369,+,TCAATGGTTTCGGGACATAAAT,1.8e-06,23.7,l2_hmm,L2,medium,False
+NC_064200.1,CSB-1,Plecturocebus bernhardi,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16208,16232,+,TTCAGTCAATGGTCACAGGACATAA,8.3e-06,21.6,l2_hmm,L2,medium,False
+NC_064201.1,CSB-1,Plecturocebus brunneus,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16204,16228,+,TTCAGTCAATGGTCGCTGGACATAA,2.3e-05,20.3,l2_hmm,L2,medium,False
+NC_064202.1,CSB-1,Plecturocebus caligatus,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16203,16227,+,TTCAGTCAATGGTTACAGGACATAA,4.8e-07,25.5,l2_hmm,L2,medium,False
+NC_064203.1,CSB-1,Plecturocebus cinerascens,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16203,16227,+,TTCAGTCAATGGTCACAGGACATAA,7.6e-06,21.8,l2_hmm,L2,medium,False
+NC_064204.1,CSB-1,Plecturocebus dubius,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16203,16227,+,TTCAGTCAATGGTCACAGGACATAA,8.3e-06,21.6,l2_hmm,L2,medium,False
+NC_064205.1,CSB-1,Plecturocebus grovesi,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16204,16228,+,TTCAGTCAATGGTCACAGGACATAA,8.3e-06,21.6,l2_hmm,L2,medium,False
+NC_064206.1,CSB-1,Plecturocebus hoffmannsi,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16201,16225,+,TTCAGTCAATGGTCACAGGACATAA,8.3e-06,21.6,l2_hmm,L2,medium,False
+NC_064207.1,CSB-1,Plecturocebus miltoni,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16203,16227,+,TTCAGTCAATGGTCACAGGACATAA,7.6e-06,21.8,l2_hmm,L2,medium,False
+NC_064208.1,CSB-1,Plecturocebus moloch,Pitheciidae,Primates,Mammalia,Chordata,Plecturocebus,16203,16227,+,TTCAGTCAATGGTCACAGGACATAA,8.3e-06,21.6,l2_hmm,L2,medium,False

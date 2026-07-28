@@ -1,0 +1,4 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_024950.1,CSB-1,Cyclopsetta fimbriata,Cyclopsettidae,Pleuronectiformes,Actinopteri,Chordata,Cyclopsetta,16069,16082,+,GGTTCTCTTTTTTT,0.018,6.1,l2_hmm,L2,medium,False
+NC_024950.1,CSB-3,Cyclopsetta fimbriata,Cyclopsettidae,Pleuronectiformes,Actinopteri,Chordata,Cyclopsetta,16310,16333,+,CCTGAAAACCCCCCGGAAACAGGA,6.6e-10,28.8,l2_hmm,L2,medium,False
+NC_024950.1,TAS1,Cyclopsetta fimbriata,Cyclopsettidae,Pleuronectiformes,Actinopteri,Chordata,Cyclopsetta,15929,15972,+,TACATGTATGTATTTACACCATATATATATATAAACCATCATGT,1.7e-08,24.3,l2_hmm,L2,medium,False

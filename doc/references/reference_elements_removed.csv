@@ -1,0 +1,75 @@
+species_name,accession,element_type,ncr_pos_start,ncr_pos_end,genome_start,genome_end,note,qc_note,family,width_bp,qc_status,order
+Emydocephalus ijimae,NC_066234.1,CSB-3,795,912,4364,4481,control region CSB-3,REMOVED: width=118bp exceeds CSB max,Elapidae,,,Squamata
+Leiopelma archeyi,NC_014691.1,CSB-1,591,674,15441,15524,putative CSB-1,REMOVED: width=84bp exceeds CSB max,Leiopelmatidae,,,Anura
+Leiopelma archeyi,NC_014691.1,TAS3,539,553,15389,15403,putative TAS-3,REMOVED: putative annotation (no experimental evidence),Leiopelmatidae,15.0,REMOVED,Anura
+Telmatobius bolivianus,NC_020002.1,CSB-1,1270,1275,16698,16703,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Ceratophryidae,6.0,REMOVED,Anura
+Telmatobius bolivianus,NC_020002.1,CSB-1,1510,1515,16938,16943,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Ceratophryidae,6.0,REMOVED,Anura
+Telmatobius bolivianus,NC_020002.1,CSB-2,1668,1687,17096,17115,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Ceratophryidae,20.0,REMOVED,Anura
+Telmatobius bolivianus,NC_020002.1,CSB-3,1705,1722,17133,17150,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Ceratophryidae,18.0,REMOVED,Anura
+Telmatobius bolivianus,NC_020002.1,CSB-2,1763,1782,17191,17210,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Ceratophryidae,20.0,REMOVED,Anura
+Telmatobius bolivianus,NC_020002.1,CSB-3,1800,1817,17228,17245,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Ceratophryidae,18.0,REMOVED,Anura
+Telmatobius bolivianus,NC_020002.1,CSB-2,1858,1877,17286,17305,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Ceratophryidae,20.0,REMOVED,Anura
+Telmatobius bolivianus,NC_020002.1,CSB-3,1895,1912,17323,17340,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Ceratophryidae,18.0,REMOVED,Anura
+Hoplobatrachus tigerinus,NC_014581.1,CSB-1,1040,1066,16429,16455,putative CSB-1 (conserved sequence block 1),REMOVED: putative annotation (no experimental evidence),Dicroglossidae,27.0,REMOVED,Anura
+Hoplobatrachus tigerinus,NC_014581.1,CSB-2,1096,1116,16485,16505,putative CSB-2 (conserved sequence block 2),REMOVED: putative annotation (no experimental evidence),Dicroglossidae,21.0,REMOVED,Anura
+Hoplobatrachus tigerinus,NC_014581.1,CSB-3,1148,1168,16537,16557,putative CSB-3 (conserved sequence block 3),REMOVED: putative annotation (no experimental evidence),Dicroglossidae,21.0,REMOVED,Anura
+Phrynoderma hexadactylum,NC_014584.1,CSB-1,1412,1438,16840,16866,putative CSB-1 (conserved sequence block 1),REMOVED: putative annotation (no experimental evidence),Dicroglossidae,27.0,REMOVED,Anura
+Phrynoderma hexadactylum,NC_014584.1,CSB-2,1467,1488,16895,16916,putative CSB-2 (conserved sequence block 2),REMOVED: putative annotation (no experimental evidence),Dicroglossidae,22.0,REMOVED,Anura
+Heleophryne regis,NC_019998.1,CSB-1,1243,1248,17317,17322,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Heleophrynidae,6.0,REMOVED,Anura
+Heleophryne regis,NC_019998.1,CSB-1,1310,1315,17384,17389,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Heleophrynidae,6.0,REMOVED,Anura
+Heleophryne regis,NC_019998.1,CSB-2,1396,1415,17470,17489,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Heleophrynidae,20.0,REMOVED,Anura
+Heleophryne regis,NC_019998.1,CSB-3,1445,1462,17519,17536,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Heleophrynidae,18.0,REMOVED,Anura
+Leiopelma archeyi,NC_014691.1,TAS1,161,190,15011,15040,putative TAS-1,REMOVED: putative annotation (no experimental evidence),Leiopelmatidae,30.0,REMOVED,Anura
+Leiopelma archeyi,NC_014691.1,TAS2,234,249,15084,15099,putative TAS-2,REMOVED: putative annotation (no experimental evidence),Leiopelmatidae,16.0,REMOVED,Anura
+Leiopelma archeyi,NC_014691.1,CSB-2,715,731,15565,15581,putative CSB-2,REMOVED: putative annotation (no experimental evidence),Leiopelmatidae,17.0,REMOVED,Anura
+Leiopelma archeyi,NC_014691.1,CSB-3,776,791,15626,15641,putative CSB-3,REMOVED: putative annotation (no experimental evidence),Leiopelmatidae,16.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-1,1466,1471,17082,17087,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,6.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-2,1574,1593,17190,17209,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,20.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-3,1619,1636,17235,17252,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,18.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-2,1683,1702,17299,17318,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,20.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-3,1728,1745,17344,17361,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,18.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-2,1792,1811,17408,17427,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,20.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-3,1837,1854,17453,17470,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,18.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-2,1901,1926,17517,17542,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,26.0,REMOVED,Anura
+Platyplectrum melanopyga,NC_019999.1,CSB-3,1952,1969,17568,17585,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Limnodynastidae,18.0,REMOVED,Anura
+Mantella madagascariensis,NC_007888.1,TAS1,175,202,175,202,putative TAS,REMOVED: putative annotation (no experimental evidence),Mantellidae,28.0,REMOVED,Anura
+Mantella madagascariensis,NC_007888.1,CSB-1,1973,1997,1973,1997,putative CSB1,REMOVED: putative annotation (no experimental evidence),Mantellidae,25.0,REMOVED,Anura
+Mantella madagascariensis,NC_007888.1,CSB-2,2084,2102,2084,2102,putative CSB2,REMOVED: putative annotation (no experimental evidence),Mantellidae,19.0,REMOVED,Anura
+Mantella madagascariensis,NC_007888.1,CSB-3,2131,2148,2131,2148,putative CSB3,REMOVED: putative annotation (no experimental evidence),Mantellidae,18.0,REMOVED,Anura
+Mantella baroni,NC_039758.1,TAS1,194,221,6418,6445,putative TAS,REMOVED: putative annotation (no experimental evidence),Mantellidae,28.0,REMOVED,Anura
+Mantella baroni,NC_039758.1,TAS2,299,326,6523,6550,putative TAS,REMOVED: putative annotation (no experimental evidence),Mantellidae,28.0,REMOVED,Anura
+Mantella baroni,NC_039758.1,TAS3,303,326,6527,6550,putative TAS,REMOVED: putative annotation (no experimental evidence),Mantellidae,24.0,REMOVED,Anura
+Mantella baroni,NC_039758.1,CSB-1,1905,1929,8129,8153,putative CSB1,REMOVED: putative annotation (no experimental evidence),Mantellidae,25.0,REMOVED,Anura
+Mantella baroni,NC_039758.1,CSB-3,1995,2012,8219,8236,putative CSB3,REMOVED: putative annotation (no experimental evidence),Mantellidae,18.0,REMOVED,Anura
+Mantella baroni,NC_039758.1,CSB-2,2001,2019,8225,8243,putative CSB2,REMOVED: putative annotation (no experimental evidence),Mantellidae,19.0,REMOVED,Anura
+Mantella baroni,NC_039758.1,CSB-3,2049,2066,8273,8290,putative CSB3,REMOVED: putative annotation (no experimental evidence),Mantellidae,18.0,REMOVED,Anura
+Mantella baroni,NC_039758.1,CSB-2,2055,2073,8279,8297,putative CSB2,REMOVED: putative annotation (no experimental evidence),Mantellidae,19.0,REMOVED,Anura
+Paralichthys olivaceus,NC_002386.1,CSB-2,710,729,16400,16419,putative CSB2 region,REMOVED: putative annotation (no experimental evidence),Paralichthyidae,20.0,REMOVED,Pleuronectiformes
+Paralichthys olivaceus,NC_002386.1,CSB-3,755,773,16445,16463,putative CSB3,REMOVED: putative annotation (no experimental evidence),Paralichthyidae,19.0,REMOVED,Pleuronectiformes
+Paralichthys olivaceus,NC_002386.1,CSB-3,775,789,16465,16479,putative CSB3 region%3B duplicate,REMOVED: putative annotation (no experimental evidence),Paralichthyidae,15.0,REMOVED,Pleuronectiformes
+Scaphiopus holbrookii,NC_037377.1,CSB-1,1144,1149,16665,16670,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Pelobatidae,6.0,REMOVED,Anura
+Scaphiopus holbrookii,NC_037377.1,CSB-2,1223,1240,16744,16761,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Pelobatidae,18.0,REMOVED,Anura
+Scaphiopus holbrookii,NC_037377.1,CSB-3,1272,1289,16793,16810,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Pelobatidae,18.0,REMOVED,Anura
+Pelodytes cf. punctatus II-2011,NC_020000.1,CSB-1,1484,1489,16970,16975,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Pelodytidae,6.0,REMOVED,Anura
+Pelodytes cf. punctatus II-2011,NC_020000.1,CSB-2,1568,1585,17054,17071,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Pelodytidae,18.0,REMOVED,Anura
+Pelodytes cf. punctatus II-2011,NC_020000.1,CSB-3,1616,1633,17102,17119,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Pelodytidae,18.0,REMOVED,Anura
+Hymenochirus boettgeri,NC_015615.1,CSB-1,2133,2138,17613,17618,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Pipidae,6.0,REMOVED,Anura
+Hymenochirus boettgeri,NC_015615.1,CSB-2,2250,2268,17730,17748,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Pipidae,19.0,REMOVED,Anura
+Hymenochirus boettgeri,NC_015615.1,CSB-3,2298,2315,17778,17795,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Pipidae,18.0,REMOVED,Anura
+Pipa carvalhoi,NC_015617.1,CSB-1,2566,2571,18000,18005,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Pipidae,6.0,REMOVED,Anura
+Pipa carvalhoi,NC_015617.1,CSB-2,2652,2670,18086,18104,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Pipidae,19.0,REMOVED,Anura
+Pipa carvalhoi,NC_015617.1,CSB-3,2699,2716,18133,18150,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Pipidae,18.0,REMOVED,Anura
+Pseudhymenochirus merlini,NC_015618.1,CSB-1,2068,2073,17565,17570,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Pipidae,6.0,REMOVED,Anura
+Odorrana ishikawae,NC_015305.1,TAS1,81,119,81,119,putative TAS,REMOVED: putative annotation (no experimental evidence),Ranidae,39.0,REMOVED,Anura
+Odorrana ishikawae,NC_015305.1,CSB-1,2075,2097,2075,2097,putative CSB I,REMOVED: putative annotation (no experimental evidence),Ranidae,23.0,REMOVED,Anura
+Odorrana ishikawae,NC_015305.1,CSB-2,2158,2176,2158,2176,putative CSB II,REMOVED: putative annotation (no experimental evidence),Ranidae,19.0,REMOVED,Anura
+Odorrana ishikawae,NC_015305.1,CSB-3,2261,2279,2261,2279,putative CSB III,REMOVED: putative annotation (no experimental evidence),Ranidae,19.0,REMOVED,Anura
+Rhinophrynus dorsalis,NC_015620.1,CSB-1,958,963,16527,16532,putative conserved sequence block CSB-1,REMOVED: putative annotation (no experimental evidence),Rhinophrynidae,6.0,REMOVED,Anura
+Rhinophrynus dorsalis,NC_015620.1,CSB-2,1054,1072,16623,16641,putative conserved sequence block CSB-2,REMOVED: putative annotation (no experimental evidence),Rhinophrynidae,19.0,REMOVED,Anura
+Rhinophrynus dorsalis,NC_015620.1,CSB-3,1106,1123,16675,16692,putative conserved sequence block CSB-3,REMOVED: putative annotation (no experimental evidence),Rhinophrynidae,18.0,REMOVED,Anura
+Plestiodon egregius,NC_000888.1,CSB-1,1224,1246,16768,16790,putative CSB-1 sequence,REMOVED: putative annotation (no experimental evidence),Scincidae,23.0,REMOVED,Squamata
+Plestiodon egregius,NC_000888.1,CSB-2,1636,1652,17180,17196,putative CSB-2 sequence,REMOVED: putative annotation (no experimental evidence),Scincidae,17.0,REMOVED,Squamata
+Plestiodon egregius,NC_000888.1,CSB-3,1690,1707,17234,17251,putative CSB-3 sequence,REMOVED: putative annotation (no experimental evidence),Scincidae,18.0,REMOVED,Squamata
+Dogania subplana,NC_002780.1,CSB-1,1380,1411,16849,16880,putative CSB-1 sequence,REMOVED: putative annotation (no experimental evidence),Trionychidae,32.0,REMOVED,Testudines
+Dogania subplana,NC_002780.1,CSB-2,1462,1485,16931,16954,putative CSB-2 sequence,REMOVED: putative annotation (no experimental evidence),Trionychidae,24.0,REMOVED,Testudines
+Dogania subplana,NC_002780.1,CSB-3,1515,1530,16984,16999,putative CSB-3 sequence,REMOVED: putative annotation (no experimental evidence),Trionychidae,16.0,REMOVED,Testudines

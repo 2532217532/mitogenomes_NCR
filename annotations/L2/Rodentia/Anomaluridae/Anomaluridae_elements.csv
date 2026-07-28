@@ -1,0 +1,30 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_009056.1,CSB-1,Anomalurus sp. GP-2005,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16152,16172,+,TTTCCATGCTCGATGGACATA,0.015,10.0,l2_hmm,L2,medium,False
+NC_009056.1,CSB-2,Anomalurus sp. GP-2005,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16557,16571,+,TCAAACCCCCCCTCC,4.0,2.3,l2_hmm,L2,medium,False
+NC_009056.1,CSB-3,Anomalurus sp. GP-2005,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16623,16639,+,TGTCAAACCCCAAAAAC,0.037,9.0,l2_hmm,L2,medium,False
+NC_009056.1,TAS1,Anomalurus sp. GP-2005,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,15638,15689,+,CGTATGTATATCGTGCATAATATTATATTCCCCATGCATATAAGCAAGTACA,8.5e-10,31.8,l2_hmm,L2,medium,False
+NC_009056.1,TAS2,Anomalurus sp. GP-2005,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,15957,16034,+,AATAAGACATCTCGATGGACTAATGACTAATCAGCCCATGATCACACATAACTGTGGTGTCATGCATTTGGTATTTTT,0.0014,12.6,l2_hmm,L2,medium,False
+NC_038162.1,CSB-1,Idiurus macrotis,Anomaluridae,Rodentia,Mammalia,Chordata,Idiurus,16220,16239,+,TTCCATGCTTGTTGGACATA,0.0056,11.3,l2_hmm,L2,medium,False
+NC_038162.1,CSB-2,Idiurus macrotis,Anomaluridae,Rodentia,Mammalia,Chordata,Idiurus,16695,16709,+,TCAAACCCCCCCTCC,2.2,3.1,l2_hmm,L2,medium,False
+NC_038162.1,TAS1,Idiurus macrotis,Anomaluridae,Rodentia,Mammalia,Chordata,Idiurus,15626,15682,+,TATGTACTTCGTGCATTAAATTATTTTCCCCATGAATATTAAGCAAGTACATAATAT,3.5e-08,26.6,l2_hmm,L2,medium,False
+NC_038162.1,TAS2,Idiurus macrotis,Anomaluridae,Rodentia,Mammalia,Chordata,Idiurus,15713,15746,+,TAATCAACATAAACTGTATTATAACATGAATATT,5.6,1.1,l2_hmm,L2,medium,False
+NC_038163.1,CSB-1,Zenkerella insignis,Anomaluridae,Rodentia,Mammalia,Chordata,Zenkerella,16115,16134,+,TTCCATGCTTGTTAGACATA,0.0031,12.1,l2_hmm,L2,medium,False
+NC_038163.1,CSB-3,Zenkerella insignis,Anomaluridae,Rodentia,Mammalia,Chordata,Zenkerella,16391,16407,+,TGCCAAACCCCAAAAAC,0.047,8.7,l2_hmm,L2,medium,False
+NC_038163.1,TAS1,Zenkerella insignis,Anomaluridae,Rodentia,Mammalia,Chordata,Zenkerella,15627,15652,+,TATGTATATCGTGCATAATATTATAT,0.14,5.4,l2_hmm,L2,medium,False
+NC_038171.1,CSB-1,Anomalurus beecrofti,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16129,16149,+,TTTCCATGCTCGATGGACATA,0.015,10.0,l2_hmm,L2,medium,False
+NC_038171.1,CSB-2,Anomalurus beecrofti,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16464,16478,+,ATCAAACCCCCCCTC,21.0,0.0,l2_hmm,L2,medium,False
+NC_038171.1,CSB-3,Anomalurus beecrofti,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16521,16537,+,TGCCAAACCCCAAAAAC,0.047,8.7,l2_hmm,L2,medium,False
+NC_038171.1,TAS1,Anomalurus beecrofti,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,15617,15667,+,TATGTATATCGTGCATAATATTATATTCCCCATGCATATAAGCAAGTACAT,2.3e-09,30.4,l2_hmm,L2,medium,False
+NC_038172.1,CSB-1,Anomalurus pelii,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16181,16201,+,TTTCCATGCTCGATGGACATA,0.015,10.0,l2_hmm,L2,medium,False
+NC_038172.1,CSB-2,Anomalurus pelii,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16507,16521,+,TCAAACCCCCCCTCC,4.0,2.3,l2_hmm,L2,medium,False
+NC_038172.1,CSB-3,Anomalurus pelii,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16573,16589,+,TGTCAAACCCCAAAAAC,0.037,9.0,l2_hmm,L2,medium,False
+NC_038172.1,TAS1,Anomalurus pelii,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,15670,15720,+,TATGTATATCGTGCATAATATTATATTCCCCATGCATATAAGCAGGTACAT,1.8e-09,30.7,l2_hmm,L2,medium,False
+NC_038172.1,TAS2,Anomalurus pelii,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,15986,16063,+,AATAAGACATCTCGATGGACTAATGACTAATCAGCCCATGATCACACATAACTGTGGTGTCATGCATTTGGTATTTTT,0.0014,12.6,l2_hmm,L2,medium,False
+NC_038173.1,CSB-1,Anomalurus derbianus,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16187,16207,+,TTTCCATGCTCGATGGACATA,0.015,10.0,l2_hmm,L2,medium,False
+NC_038173.1,CSB-2,Anomalurus derbianus,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16513,16528,+,TCAAACCCCCCCTCCC,1.4,3.7,l2_hmm,L2,medium,False
+NC_038173.1,CSB-3,Anomalurus derbianus,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16576,16592,+,TGCCAAACCCCAAAAAC,0.13,7.3,l2_hmm,L2,medium,False
+NC_038173.1,TAS1,Anomalurus derbianus,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,15675,15726,+,TATATGTATATCGTGCATAATATTATATTCCCCATGCATATAAGCAAGTACA,9.5e-10,31.6,l2_hmm,L2,medium,False
+NC_038174.1,CSB-1,Anomalurus pusillus,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16186,16206,+,TTTCCATGCTCGATGGACATA,0.015,10.0,l2_hmm,L2,medium,False
+NC_038174.1,CSB-2,Anomalurus pusillus,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16408,16422,+,TCAAACCCCCCCTCC,2.9,2.7,l2_hmm,L2,medium,False
+NC_038174.1,CSB-3,Anomalurus pusillus,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,16474,16490,+,TGCCAAACCCCAAAAAC,0.047,8.7,l2_hmm,L2,medium,False
+NC_038174.1,TAS1,Anomalurus pusillus,Anomaluridae,Rodentia,Mammalia,Chordata,Anomalurus,15675,15725,+,TATGTATATCGTGCATAATATTATATTCCCCATGCATATAAGCAAGTACAT,2e-09,30.6,l2_hmm,L2,medium,False

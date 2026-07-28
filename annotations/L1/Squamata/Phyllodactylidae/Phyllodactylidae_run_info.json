@@ -1,0 +1,107 @@
+{
+  "run_id": "Phyllodactylidae_20260717_072316",
+  "family": "Phyllodactylidae",
+  "timestamp": "2026-07-17T07:24:23.292038",
+  "meme_params": {
+    "nmotifs": 20,
+    "minw": 6,
+    "maxw": 30,
+    "mod": "zoops",
+    "dna": true
+  },
+  "n_species_total": 3,
+  "n_species_with_ncr": 3,
+  "n_ref_species": 1,
+  "n_annotated_species": 2,
+  "n_annotated_elements": 6,
+  "motif_to_element": {
+    "MEME-12": "CSB-1",
+    "MEME-19": "CSB-1",
+    "MEME-1": "CSB-2",
+    "MEME-7": "CSB-2",
+    "MEME-4": "CSB-3"
+  },
+  "match_details": [
+    {
+      "reference_accession": "NC_035152.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "1512-1535",
+      "meme_motif": "MEME-12",
+      "fimo_ncr_pos": "1518-1535",
+      "overlap_bp": 17,
+      "fimo_pvalue": 9.16e-11
+    },
+    {
+      "reference_accession": "NC_035152.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "1512-1535",
+      "meme_motif": "MEME-19",
+      "fimo_ncr_pos": "1515-1522",
+      "overlap_bp": 7,
+      "fimo_pvalue": 0.000585
+    },
+    {
+      "reference_accession": "NC_035152.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "1704-1718",
+      "meme_motif": "MEME-1",
+      "fimo_ncr_pos": "1687-1709",
+      "overlap_bp": 5,
+      "fimo_pvalue": 6.38e-15
+    },
+    {
+      "reference_accession": "NC_035152.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "1704-1718",
+      "meme_motif": "MEME-7",
+      "fimo_ncr_pos": "1707-1727",
+      "overlap_bp": 11,
+      "fimo_pvalue": 0.000176
+    },
+    {
+      "reference_accession": "NC_035152.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "1704-1718",
+      "meme_motif": "MEME-1",
+      "fimo_ncr_pos": "1687-1709",
+      "overlap_bp": 5,
+      "fimo_pvalue": 0.000177
+    },
+    {
+      "reference_accession": "NC_035152.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "1704-1718",
+      "meme_motif": "MEME-4",
+      "fimo_ncr_pos": "1697-1716",
+      "overlap_bp": 12,
+      "fimo_pvalue": 0.000382
+    },
+    {
+      "reference_accession": "NC_035152.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "1753-1770",
+      "meme_motif": "MEME-4",
+      "fimo_ncr_pos": "1753-1772",
+      "overlap_bp": 17,
+      "fimo_pvalue": 1.11e-12
+    },
+    {
+      "reference_accession": "NC_035152.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "1753-1770",
+      "meme_motif": "MEME-4",
+      "fimo_ncr_pos": "1752-1771",
+      "overlap_bp": 17,
+      "fimo_pvalue": 0.000127
+    }
+  ],
+  "element_counts": {
+    "CSB-1": 2,
+    "CSB-2": 2,
+    "CSB-3": 2
+  },
+  "confidence_distribution": {
+    "medium": 6
+  },
+  "needs_review_count": 0
+}

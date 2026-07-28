@@ -1,0 +1,10 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_010200.1,TAS1,Hypsiscopus plumbea,Homalopsidae,Squamata,Lepidosauria,Chordata,Hypsiscopus,3696,3732,+,CACTATGTATATAGTACATTAATGATTTGCCTCACGG,2.2e-06,19.5,l2_hmm,L2,medium,False
+NC_010200.1,TAS2,Hypsiscopus plumbea,Homalopsidae,Squamata,Lepidosauria,Chordata,Hypsiscopus,3697,3767,+,ACTATGTATATAGTACATTAATGATTTGCCTCACGGCTAATAAACGGGAATTATACTATAATTATTTATAT,8.1e-08,24.0,l2_hmm,L2,medium,False
+NC_060375.1,CSB-1,Myanophis thanlyinensis,Homalopsidae,Squamata,Lepidosauria,Chordata,Myanophis,4588,4621,+,AAATTCAAACGCCACAACGGACGTAAAAATAAAA,4.6,-6.7,l2_hmm,L2,medium,False
+NC_060375.1,CSB-3,Myanophis thanlyinensis,Homalopsidae,Squamata,Lepidosauria,Chordata,Myanophis,4328,4354,+,GGACAAAGCACATTTTTTTCATCACAT,0.17,3.4,l2_hmm,L2,medium,False
+NC_060375.1,TAS1,Myanophis thanlyinensis,Homalopsidae,Squamata,Lepidosauria,Chordata,Myanophis,3699,3735,+,CACTATGTATATAGTACATTAATGATTTGCCACACGG,1.3e-05,17.0,l2_hmm,L2,medium,False
+NC_060375.1,TAS2,Myanophis thanlyinensis,Homalopsidae,Squamata,Lepidosauria,Chordata,Myanophis,3700,3770,+,ACTATGTATATAGTACATTAATGATTTGCCACACGGCTAATAAACGGGAATTATACTATAATTATTTATAT,1.3e-07,23.4,l2_hmm,L2,medium,False
+NC_072633.1,CSB-3,Myrrophis chinensis,Homalopsidae,Squamata,Lepidosauria,Chordata,Myrrophis,4344,4367,-,TTTACACCACATTTTTTAAAAAAA,1.7,0.2,l2_hmm,L2,medium,False
+NC_072633.1,TAS1,Myrrophis chinensis,Homalopsidae,Squamata,Lepidosauria,Chordata,Myrrophis,3702,3744,+,CATTATGTATATAGTACATTAATGATTTGCCTCACGCCTAATA,4.8e-07,21.6,l2_hmm,L2,medium,False
+NC_072633.1,TAS2,Myrrophis chinensis,Homalopsidae,Squamata,Lepidosauria,Chordata,Myrrophis,3703,3773,+,ATTATGTATATAGTACATTAATGATTTGCCTCACGCCTAATAAACGGGAATTATACTATAATTATTTATAT,1.2e-07,23.5,l2_hmm,L2,medium,False

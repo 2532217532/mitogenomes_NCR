@@ -1,0 +1,7 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_score,fimo_pvalue,fimo_qvalue,struct_valid,struct_score,annotation_method,annotation_layer,confidence,needs_review
+NC_012761.1,CSB-1,Galago senegalensis,Galagidae,Primates,Mammalia,Chordata,Galago,16581,16610,+,ATATATAGCTCATTCTTGCCAAACCCCAAA,-22.4797,1.07e-05,0.0259,True,0.5,l2_cross_family,L2,medium,False
+NC_012761.1,CSB-2,Galago senegalensis,Galagidae,Primates,Mammalia,Chordata,Galago,16560,16589,+,TTACCCCCCAAACGCCAATTTATATATAGC,-28.3577,3.39e-05,0.173,True,0.7,l2_cross_family,L2,medium,False
+NC_012761.1,CSB-3,Galago senegalensis,Galagidae,Primates,Mammalia,Chordata,Galago,16600,16629,-,GTAGTGTTGAGTTCTTGTTTTTGGGGTTTG,-42.9106,0.000356,0.25,True,0.7,l2_cross_family,L2,medium,False
+NC_012762.1,CSB-1,Otolemur crassicaudatus,Galagidae,Primates,Mammalia,Chordata,Otolemur,16610,16639,+,CTCATTCTTGCCAAACCCCAAAAACAAGAA,-24.3984,3.51e-05,0.0563,True,0.6,l2_cross_family,L2,medium,False
+NC_012762.1,CSB-2,Otolemur crassicaudatus,Galagidae,Primates,Mammalia,Chordata,Otolemur,16671,16700,+,CCTTGCAACTACTTCCTGACCTACTTCCAC,-34.9756,8.44e-05,0.139,True,0.8,l2_cross_family,L2,medium,False
+NC_012762.1,CSB-3,Otolemur crassicaudatus,Galagidae,Primates,Mammalia,Chordata,Otolemur,16797,16826,-,CGGGTAAGTTTTAGTTTGTTGTCGGGGGGG,-35.5528,9.33e-05,0.25,True,0.5,l2_cross_family,L2,medium,False

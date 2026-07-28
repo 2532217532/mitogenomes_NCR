@@ -1,0 +1,2 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_035606.1,CSB-1,Mirza zaza,Cheirogaleidae,Primates,Mammalia,Chordata,Mirza,16256,16273,+,ATGCTTGCAGGACATAAT,0.11,8.3,l2_hmm,L2,medium,False

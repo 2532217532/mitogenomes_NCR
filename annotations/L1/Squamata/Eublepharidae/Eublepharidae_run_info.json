@@ -1,0 +1,127 @@
+{
+  "run_id": "Eublepharidae_20260717_081110",
+  "family": "Eublepharidae",
+  "timestamp": "2026-07-17T08:12:07.599692",
+  "meme_params": {
+    "nmotifs": 20,
+    "minw": 6,
+    "maxw": 30,
+    "mod": "zoops",
+    "dna": true
+  },
+  "n_species_total": 7,
+  "n_species_with_ncr": 7,
+  "n_ref_species": 3,
+  "n_annotated_species": 4,
+  "n_annotated_elements": 11,
+  "motif_to_element": {
+    "MEME-6": "CSB-1",
+    "MEME-7": "CSB-1",
+    "MEME-1": "CSB-1",
+    "MEME-2": "CSB-2",
+    "MEME-3": "CSB-2",
+    "MEME-15": "CSB-3"
+  },
+  "match_details": [
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "1240-1263",
+      "meme_motif": "MEME-6",
+      "fimo_ncr_pos": "1223-1249",
+      "overlap_bp": 9,
+      "fimo_pvalue": 7.06e-13
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "1240-1263",
+      "meme_motif": "MEME-7",
+      "fimo_ncr_pos": "1223-1246",
+      "overlap_bp": 6,
+      "fimo_pvalue": 1.6e-05
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "1240-1263",
+      "meme_motif": "MEME-1",
+      "fimo_ncr_pos": "1219-1247",
+      "overlap_bp": 7,
+      "fimo_pvalue": 2.97e-05
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "1240-1263",
+      "meme_motif": "MEME-6",
+      "fimo_ncr_pos": "1224-1250",
+      "overlap_bp": 10,
+      "fimo_pvalue": 0.000146
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "1240-1263",
+      "meme_motif": "MEME-7",
+      "fimo_ncr_pos": "1224-1247",
+      "overlap_bp": 7,
+      "fimo_pvalue": 0.000192
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "1501-1517",
+      "meme_motif": "MEME-2",
+      "fimo_ncr_pos": "1486-1515",
+      "overlap_bp": 14,
+      "fimo_pvalue": 2.4e-17
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "1501-1517",
+      "meme_motif": "MEME-3",
+      "fimo_ncr_pos": "1494-1523",
+      "overlap_bp": 16,
+      "fimo_pvalue": 0.000531
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "1501-1517",
+      "meme_motif": "MEME-2",
+      "fimo_ncr_pos": "1488-1517",
+      "overlap_bp": 16,
+      "fimo_pvalue": 0.000758
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "1551-1568",
+      "meme_motif": "MEME-3",
+      "fimo_ncr_pos": "1548-1577",
+      "overlap_bp": 17,
+      "fimo_pvalue": 4.41e-17
+    },
+    {
+      "reference_accession": "NC_008774.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "1551-1568",
+      "meme_motif": "MEME-15",
+      "fimo_ncr_pos": "1550-1568",
+      "overlap_bp": 17,
+      "fimo_pvalue": 0.000562
+    }
+  ],
+  "element_counts": {
+    "CSB-1": 4,
+    "CSB-2": 4,
+    "CSB-3": 3
+  },
+  "confidence_distribution": {
+    "medium": 8,
+    "low": 3
+  },
+  "needs_review_count": 3
+}

@@ -1,0 +1,67 @@
+=== Elapidae ===
+  Step 5b: MSA 边界修正...
+    MSA: 17 seqs, 8390 columns
+    MSA ref columns CSB-1: raw [660, 4901], padded+2 [658, 4903] (from 7 ref: ['NC_011393.1', 'NC_066232.1', 'NC_066232.1', 'NC_066233.1', 'NC_066234.1', 'NC_066235.1', 'NC_084338.1'])
+    MSA ref columns TAS1: raw [70, 85], padded+2 [68, 87] (from 4 ref: ['NC_066232.1', 'NC_066233.1', 'NC_066234.1', 'NC_066235.1'])
+    MSA ref columns CSB-3: raw [802, 5137], padded+2 [800, 5139] (from 5 ref: ['NC_066232.1', 'NC_066232.1', 'NC_066233.1', 'NC_066234.1', 'NC_066235.1'])
+    MSA ref columns TAS2: raw [4282, 4296], padded+2 [4280, 4298] (from 1 ref: ['NC_066232.1'])
+    MSA 修正: 729/3360 hits (21.7%)
+    MSA 直接提取: 16 hits for {'TAS2'}
+  Step 5c: RNAfold 结构验证...
+  ❌ 处理 Elapidae 时出错: Command '['/home/zengjl/miniforge3/envs/NCR_research/bin/RNAfold', '--noPS']' timed out after 30 seconds
+=== Phrynosomatidae ===
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Phrynosomatidae/Phrynosomatidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 4
+    注释元件数: 11
+      CSB-1: 4 hits, 4 species
+      CSB-2: 4 hits, 4 species
+      CSB-3: 3 hits, 3 species
+    置信度: high=0, medium=8, low=3
+    需人工复核: 3
+=== Pythonidae ===
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Pythonidae/Pythonidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Pythonidae/Pythonidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 4
+    注释元件数: 8
+      CSB-1: 4 hits, 4 species
+      CSB-3: 4 hits, 4 species
+    置信度: high=0, medium=5, low=3
+    需人工复核: 3
+=== Pelobatidae ===
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Pelobatidae/Pelobatidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 3
+    注释元件数: 9
+      CSB-1: 3 hits, 3 species
+      CSB-2: 3 hits, 3 species
+      CSB-3: 3 hits, 3 species
+    置信度: high=0, medium=9, low=0
+    需人工复核: 0
+=== Phyllodactylidae ===
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Phyllodactylidae/Phyllodactylidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 2
+    注释元件数: 6
+      CSB-1: 2 hits, 2 species
+      CSB-2: 2 hits, 2 species
+      CSB-3: 2 hits, 2 species
+    置信度: high=0, medium=6, low=0
+    需人工复核: 0
+=== Sphaerodactylidae ===
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Sphaerodactylidae/Sphaerodactylidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 3
+    注释元件数: 9
+      CSB-1: 3 hits, 3 species
+      CSB-2: 3 hits, 3 species
+      CSB-3: 3 hits, 3 species
+    置信度: high=0, medium=9, low=0
+    需人工复核: 0
+=== ALL DONE ===

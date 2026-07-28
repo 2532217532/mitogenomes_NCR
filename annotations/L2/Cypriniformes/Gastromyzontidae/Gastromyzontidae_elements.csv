@@ -1,0 +1,53 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_001727.1,CSB-2,Formosania lacustris,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Formosania,658,676,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_001727.1,CSB-3,Formosania lacustris,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Formosania,704,721,+,TCAAACCCCGAAACCAAG,0.00056,15.4,l2_hmm,L2,medium,False
+NC_015534.1,CSB-2,Sewellia lineolata,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Sewellia,16288,16306,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_015534.1,CSB-3,Sewellia lineolata,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Sewellia,16329,16350,+,CTTGTCAAACCCCAAAACCAAG,3.8e-05,19.1,l2_hmm,L2,medium,False
+NC_023267.1,CSB-2,Plesiomyzon baotingensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Plesiomyzon,16308,16326,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_023267.1,CSB-3,Plesiomyzon baotingensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Plesiomyzon,16349,16370,+,CTTGTCAAACCCCTAAACCAAG,1.8e-06,23.3,l2_hmm,L2,medium,False
+NC_027291.1,CSB-2,Beaufortia szechuanensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Beaufortia,16325,16343,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_027291.1,CSB-3,Beaufortia szechuanensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Beaufortia,16366,16387,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_029439.1,CSB-2,Pseudogastromyzon myersi,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16328,16346,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_029439.1,CSB-3,Pseudogastromyzon myersi,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16369,16390,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_030335.1,CSB-2,Beaufortia kweichowensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Beaufortia,16340,16353,+,CCCCCTTACCCCCT,4.5,3.7,l2_hmm,L2,medium,False
+NC_030335.1,CSB-3,Beaufortia kweichowensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Beaufortia,16378,16399,+,CTTGTCAAACCCCGAAACCAAG,1.4e-06,23.6,l2_hmm,L2,medium,False
+NC_030634.1,CSB-2,Yaoshania pachychilus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Yaoshania,16330,16348,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_030634.1,CSB-3,Yaoshania pachychilus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Yaoshania,16371,16392,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_030759.1,CSB-2,Pseudogastromyzon fasciatus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16329,16347,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_030759.1,CSB-3,Pseudogastromyzon fasciatus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16370,16391,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_031547.1,CSB-2,Gastromyzon zebrinus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Gastromyzon,16335,16353,+,ACAAACCCCCTTACCCCCT,0.0028,13.7,l2_hmm,L2,medium,False
+NC_031547.1,CSB-3,Gastromyzon zebrinus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Gastromyzon,16376,16397,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_031577.1,CSB-2,Sewellia albisuera,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Sewellia,16295,16313,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_031577.1,CSB-3,Sewellia albisuera,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Sewellia,16336,16357,+,CTTGTCAAACCCCAAAACCAAG,3.8e-05,19.1,l2_hmm,L2,medium,False
+NC_031578.1,CSB-2,Gastromyzon scitulus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Gastromyzon,16336,16354,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_031578.1,CSB-3,Gastromyzon scitulus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Gastromyzon,16377,16398,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_031636.1,CSB-2,Vanmanenia hainanensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Vanmanenia,16315,16333,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_031636.1,CSB-3,Vanmanenia hainanensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Vanmanenia,16356,16377,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_035628.1,CSB-2,Vanmanenia stenosoma,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Vanmanenia,16323,16341,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_035628.1,CSB-3,Vanmanenia stenosoma,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Vanmanenia,16364,16385,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046437.1,CSB-2,Pseudogastromyzon changtingensis changtingensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Labigastromyzon,16333,16349,+,ACAAACCCCCCTACCCC,0.79,6.1,l2_hmm,L2,medium,False
+NC_046437.1,CSB-3,Pseudogastromyzon changtingensis changtingensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Labigastromyzon,16377,16398,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046438.1,CSB-2,Pseudogastromyzon changtingensis tungpeiensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Labigastromyzon,16337,16355,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046438.1,CSB-3,Pseudogastromyzon changtingensis tungpeiensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Labigastromyzon,16380,16401,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046439.1,CSB-2,Pseudogastromyzon cheni,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16333,16351,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046439.1,CSB-3,Pseudogastromyzon cheni,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16374,16395,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046440.1,CSB-2,Pseudogastromyzon fangi,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Labigastromyzon,16335,16353,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046440.1,CSB-3,Pseudogastromyzon fangi,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Labigastromyzon,16378,16399,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046441.1,CSB-2,Pseudogastromyzon fasciatus fasciatus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16327,16345,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046441.1,CSB-3,Pseudogastromyzon fasciatus fasciatus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16368,16389,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046442.1,CSB-2,Pseudogastromyzon fasciatus jiulongjiangensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16326,16344,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046442.1,CSB-3,Pseudogastromyzon fasciatus jiulongjiangensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16367,16388,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046443.1,CSB-2,Pseudogastromyzon laticeps,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16327,16345,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046443.1,CSB-3,Pseudogastromyzon laticeps,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16368,16389,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046444.1,CSB-2,Pseudogastromyzon lianjiangensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16334,16352,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046444.1,CSB-3,Pseudogastromyzon lianjiangensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16375,16396,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046445.1,CSB-2,Pseudogastromyzon meihuashanensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16327,16345,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046445.1,CSB-3,Pseudogastromyzon meihuashanensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16368,16389,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_046446.1,CSB-2,Pseudogastromyzon peristictus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16332,16350,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_046446.1,CSB-3,Pseudogastromyzon peristictus,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Pseudogastromyzon,16373,16394,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_049573.1,CSB-2,Erromyzon sinensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Erromyzon,16326,16344,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_049573.1,CSB-3,Erromyzon sinensis,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Erromyzon,16367,16388,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_065474.1,CSB-2,Formosania galericula,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Formosania,16316,16334,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_065474.1,CSB-3,Formosania galericula,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Formosania,16357,16378,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False
+NC_065475.1,CSB-2,Formosania fasciolata,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Formosania,16311,16329,+,ACAAACCCCCTTACCCCCT,0.0034,13.4,l2_hmm,L2,medium,False
+NC_065475.1,CSB-3,Formosania fasciolata,Gastromyzontidae,Cypriniformes,Actinopteri,Chordata,Formosania,16352,16373,+,CTTGTCAAACCCCGAAACCAAG,2.3e-06,22.9,l2_hmm,L2,medium,False

@@ -1,0 +1,22 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_005794.2,CSB-2,Duttaphrynus melanostictus,Bufonidae,Anura,Amphibia,Chordata,Duttaphrynus,16949,16961,+,CCCCCCTCCCCCC,43.0,0.2,l2_hmm,L2,medium,False
+NC_005794.2,CSB-3,Duttaphrynus melanostictus,Bufonidae,Anura,Amphibia,Chordata,Duttaphrynus,17090,17108,+,TTGTAACCCCCCGGAACCA,0.71,5.9,l2_hmm,L2,medium,False
+NC_008410.1,CSB-2,Bufo gargarizans,Bufonidae,Anura,Amphibia,Chordata,Bufo,16945,16966,+,AACCCCCCCCCTCCCCCCCCAT,14.0,1.7,l2_hmm,L2,medium,False
+NC_008410.1,CSB-3,Bufo gargarizans,Bufonidae,Anura,Amphibia,Chordata,Bufo,16934,16954,+,GTTTTTAGCAAAACCCCCCCC,0.27,7.2,l2_hmm,L2,medium,False
+NC_009886.1,CSB-1,Bufo japonicus,Bufonidae,Anura,Amphibia,Chordata,Bufo,1564,1623,+,TAGTGAATGCTAATTAGACATAAAAATTTTTTGACTTTTACATTCCTCCTATTTCCCCCC,0.017,7.7,l2_hmm,L2,medium,False
+NC_009886.1,CSB-2,Bufo japonicus,Bufonidae,Anura,Amphibia,Chordata,Bufo,1781,1804,+,CAAACCCCCCCCCTCCCCCCCCAT,0.71,5.7,l2_hmm,L2,medium,False
+NC_009886.1,CSB-3,Bufo japonicus,Bufonidae,Anura,Amphibia,Chordata,Bufo,1831,1846,+,AACCCCCCGGAACCAG,0.51,6.4,l2_hmm,L2,medium,False
+NC_020048.1,CSB-3,Bufo tibetanus,Bufonidae,Anura,Amphibia,Chordata,Bufo,17210,17238,+,TAGTTTTCTCTGTAACCCCCCGGAACCAG,0.11,8.4,l2_hmm,L2,medium,False
+NC_027686.1,CSB-2,Bufo stejnegeri,Bufonidae,Anura,Amphibia,Chordata,Bufo,17601,17621,+,ACCCCCCCCCTCCCCCCCCAT,25.0,0.9,l2_hmm,L2,medium,False
+NC_027686.1,CSB-3,Bufo stejnegeri,Bufonidae,Anura,Amphibia,Chordata,Bufo,17645,17663,+,TGTAACCCCCCGGAACCAG,0.31,7.1,l2_hmm,L2,medium,False
+NC_028424.1,CSB-3,Strauchbufo raddei,Bufonidae,Anura,Amphibia,Chordata,Strauchbufo,16892,16916,+,TATGGGTTTTTTCACAACCCCCCCC,0.1,8.5,l2_hmm,L2,medium,False
+NC_028424.1,TAS1,Strauchbufo raddei,Bufonidae,Anura,Amphibia,Chordata,Strauchbufo,15663,15704,-,TCAAATAGAATGAATGATTACCCATATAAAAAGGTATGGTGT,0.19,6.3,l2_hmm,L2,medium,False
+NC_037378.1,CSB-3,Melanophryniscus moreirae,Bufonidae,Anura,Amphibia,Chordata,Melanophryniscus,17035,17061,+,TAACTCCTGTGACCCCCCCGGACCAGG,1.3,5.1,l2_hmm,L2,medium,False
+NC_037378.1,TAS1,Melanophryniscus moreirae,Bufonidae,Anura,Amphibia,Chordata,Melanophryniscus,15448,15477,+,CAATATTATATTAATGTATATAGACATACT,0.2,6.3,l2_hmm,L2,medium,False
+NC_046047.1,CSB-3,Bufotes pseudoraddei,Bufonidae,Anura,Amphibia,Chordata,Bufotes,16856,16879,+,TATGGGTTTTTTGACAACCCCCCC,2.3,4.3,l2_hmm,L2,medium,False
+NC_047225.1,CSB-2,Bufotes pewzowi,Bufonidae,Anura,Amphibia,Chordata,Bufotes,16994,17015,+,AACCCCCCCCCTCCCCCCCCAT,14.0,1.7,l2_hmm,L2,medium,False
+NC_047225.1,CSB-3,Bufotes pewzowi,Bufonidae,Anura,Amphibia,Chordata,Bufotes,17223,17254,+,TAGTTTTCCTCTGTACCCCCCCCCCAACCAGA,0.61,6.1,l2_hmm,L2,medium,False
+NC_050665.1,CSB-2,Bufotes sitibundus,Bufonidae,Anura,Amphibia,Chordata,Bufotes,16568,16589,+,AACCCCCCCCCTCCCCCCCCAT,11.0,2.0,l2_hmm,L2,medium,False
+NC_050665.1,CSB-3,Bufotes sitibundus,Bufonidae,Anura,Amphibia,Chordata,Bufotes,16612,16631,+,CTGTAACCCCCCGGAACCAG,0.81,5.7,l2_hmm,L2,medium,False
+NC_062077.1,CSB-2,Bufotes turanensis,Bufonidae,Anura,Amphibia,Chordata,Bufotes,16557,16578,+,AACCCCCCCCCTCCCCCCCCAT,11.0,2.0,l2_hmm,L2,medium,False
+NC_062077.1,CSB-3,Bufotes turanensis,Bufonidae,Anura,Amphibia,Chordata,Bufotes,16699,16713,+,ACCCCCCGAACCAGA,0.45,6.5,l2_hmm,L2,medium,False

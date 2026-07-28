@@ -1,0 +1,30 @@
+# MEME/FIMO intermediate output (large, reproducible)
+*_meme/
+*_fimo/
+*_3prime_meme/
+fimo_from_*/
+
+# MSA alignment files (large, reproducible)
+msa/
+
+# FASTA files (large, reproducible from data)
+*.fa
+*.fasta
+*.fna
+*.aln
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp
+tmp/
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

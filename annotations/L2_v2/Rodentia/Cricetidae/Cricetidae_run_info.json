@@ -1,0 +1,52 @@
+{
+  "run_id": "L2v2_Cricetidae_20260727_082130",
+  "family": "Cricetidae",
+  "order": "Rodentia",
+  "timestamp": "2026-07-27T08:25:42.299397",
+  "ref_mode": "order",
+  "n_order_ref_species": 2,
+  "n_order_ref_annotations": 10,
+  "meme_params": {
+    "nmotifs": 15,
+    "minw": 6,
+    "maxw": 30,
+    "mod": "zoops",
+    "dna": true
+  },
+  "n_species_total": 93,
+  "n_species_with_ncr": 93,
+  "n_annotated_species": 30,
+  "n_annotated_elements": 128,
+  "motif_to_element": {
+    "MEME-8": "TAS1",
+    "MEME-7": "TAS1",
+    "MEME-6": "TAS1",
+    "MEME-14": "TAS1",
+    "MEME-15": "CSB-3",
+    "MEME-13": "TAS1",
+    "MEME-12": "TAS2",
+    "MEME-9": "CSB-1",
+    "MEME-2": "CSB-1",
+    "MEME-3": "CSB-2",
+    "MEME-1": "TAS1",
+    "MEME-5": "TAS1",
+    "MEME-10": "CSB-1",
+    "MEME-4": "conserved",
+    "MEME-11": "conserved",
+    "CSB-MEME-1": "conserved",
+    "CSB-MEME-2": "conserved",
+    "CSB-MEME-3": "conserved",
+    "CSB-MEME-4": "conserved",
+    "CSB-MEME-5": "conserved",
+    "CSB-MEME-6": "conserved",
+    "CSB-MEME-7": "conserved",
+    "CSB-MEME-8": "conserved"
+  },
+  "element_counts": {
+    "CSB-1": 30,
+    "CSB-2": 24,
+    "CSB-3": 29,
+    "TAS1": 30,
+    "TAS2": 15
+  }
+}

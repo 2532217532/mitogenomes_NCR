@@ -1,0 +1,7 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_050263.1,CSB-1,Hystrix brachyura,Hystricidae,Rodentia,Mammalia,Chordata,Hystrix,16157,16177,+,TTTTAATGCTTGAAGGACATA,0.00018,14.2,l2_hmm,L2,medium,False
+NC_050263.1,CSB-3,Hystrix brachyura,Hystricidae,Rodentia,Mammalia,Chordata,Hystrix,16637,16653,+,TGCCAAACCCCAAAAAC,0.014,8.7,l2_hmm,L2,medium,False
+NC_050263.1,TAS1,Hystrix brachyura,Hystricidae,Rodentia,Mammalia,Chordata,Hystrix,15578,15637,+,CATATTATGTATAATCAACATTAAAATATTTTCCCCACGCATAATAAGCAGGTAATTTAA,5.1e-08,24.3,l2_hmm,L2,medium,False
+NC_069637.1,CSB-1,Hystrix indica,Hystricidae,Rodentia,Mammalia,Chordata,Hystrix,16143,16163,+,TTTTAATGCTTGAAGGACATA,0.00018,14.2,l2_hmm,L2,medium,False
+NC_069637.1,CSB-3,Hystrix indica,Hystricidae,Rodentia,Mammalia,Chordata,Hystrix,16615,16631,+,TGCCAAACCCCAAAAAC,0.014,8.7,l2_hmm,L2,medium,False
+NC_069637.1,TAS1,Hystrix indica,Hystricidae,Rodentia,Mammalia,Chordata,Hystrix,15569,15624,+,CTATGTATAATCAACATTAAAATATTTTCCCCACGCATAATAAGCAGGTAATTTAA,6.4e-08,24.0,l2_hmm,L2,medium,False

@@ -1,0 +1,59 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_005315.1,CSB-1,Nannospalax ehrenbergi,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16091,16113,+,TAAGTTAATGCTTGTCGGACATA,0.0015,13.7,l2_hmm,L2,medium,False
+NC_005315.1,CSB-2,Nannospalax ehrenbergi,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16179,16192,+,CAAACCCCCCTTAC,19.0,0.8,l2_hmm,L2,medium,False
+NC_005315.1,CSB-3,Nannospalax ehrenbergi,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16230,16246,+,TGCCAAACCCCAAAAAC,0.075,8.7,l2_hmm,L2,medium,False
+NC_005315.1,TAS1,Nannospalax ehrenbergi,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,15500,15566,+,ACATAATACATTAATGTATATAGTACATTAAACTATTTACCACTTGCATATAAGCAAGTACAATAAA,7.1e-14,45.5,l2_hmm,L2,medium,False
+NC_018098.1,CSB-2,Eospalax fontanierii baileyi,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16170,16185,+,TACCAAACCCCCCCTC,20.0,0.8,l2_hmm,L2,medium,False
+NC_018098.1,CSB-3,Eospalax fontanierii baileyi,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16198,16214,+,GCCAAACCCCTAAAACG,0.48,6.3,l2_hmm,L2,medium,False
+NC_018098.1,TAS1,Eospalax fontanierii baileyi,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15463,15516,+,ATTTATGTATATAGTACATTAAATTATTTTCCACTAGCATATAAGCATGTACAT,3.8e-13,43.1,l2_hmm,L2,medium,False
+NC_018098.1,TAS2,Eospalax fontanierii baileyi,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15603,15659,+,ATGTTCTAAGACTTTAACCATTAATCCACTAACCAACTAAACAACATGTCTATCCTT,0.00081,13.9,l2_hmm,L2,medium,False
+NC_018535.1,CSB-2,Eospalax rothschildi,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16195,16207,+,TACCAAACCCCCC,12.0,1.5,l2_hmm,L2,medium,False
+NC_018535.1,CSB-3,Eospalax rothschildi,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16226,16242,+,GCCAAACCCCAAAAACG,1.0,5.3,l2_hmm,L2,medium,False
+NC_018535.1,TAS1,Eospalax rothschildi,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15489,15542,+,ATATATGTATATAGTACATTAAATTATTTTCCGCTAGCATATAAGCATGTACAT,5.9e-13,42.5,l2_hmm,L2,medium,False
+NC_018535.1,TAS2,Eospalax rothschildi,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15633,15684,+,TCCAAGACATTAACCATTAATCCATTGTACAGTTATACAACATGAATATTAT,0.0066,11.0,l2_hmm,L2,medium,False
+NC_020754.1,CSB-1,Nannospalax galili,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16093,16114,+,AAGTTAATGCTTGTAGGACATA,0.00052,15.1,l2_hmm,L2,medium,False
+NC_020754.1,CSB-2,Nannospalax galili,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16180,16193,+,CAAACCCCCCTTAC,19.0,0.8,l2_hmm,L2,medium,False
+NC_020754.1,CSB-3,Nannospalax galili,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16231,16247,+,TGCCAAACCCCAAAAAC,0.075,8.7,l2_hmm,L2,medium,False
+NC_020754.1,TAS1,Nannospalax galili,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,15500,15566,+,ACATAATACATTTATGTATATAGTACATTAAATTATCTACCACTAACTTATAAGCAAGTACAATAAA,5.8e-13,42.5,l2_hmm,L2,medium,False
+NC_020755.1,CSB-1,Nannospalax judaei,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16090,16112,+,TAAGTTAATGCTTGTCGGACATA,0.0015,13.7,l2_hmm,L2,medium,False
+NC_020755.1,CSB-2,Nannospalax judaei,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16178,16191,+,CAAACCCCCCTTAC,19.0,0.8,l2_hmm,L2,medium,False
+NC_020755.1,CSB-3,Nannospalax judaei,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16229,16245,+,TGCCAAACCCCAAAAAC,0.075,8.7,l2_hmm,L2,medium,False
+NC_020755.1,TAS1,Nannospalax judaei,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,15500,15566,+,ACATAATACATTAATGTATATAGTACATTAAACTATTTACCACTTGCATATAAGCAAGTACAATAAA,7.1e-14,45.5,l2_hmm,L2,medium,False
+NC_020756.1,CSB-1,Spalax carmeli,Spalacidae,Rodentia,Mammalia,Chordata,Spalax,16092,16113,+,AAGTTAATGCTTGTAGGACATA,0.00052,15.1,l2_hmm,L2,medium,False
+NC_020756.1,CSB-2,Spalax carmeli,Spalacidae,Rodentia,Mammalia,Chordata,Spalax,16179,16192,+,CAAACCCCCCTTAC,19.0,0.8,l2_hmm,L2,medium,False
+NC_020756.1,CSB-3,Spalax carmeli,Spalacidae,Rodentia,Mammalia,Chordata,Spalax,16230,16246,+,TGCCAAACCCCAAAAAC,0.075,8.7,l2_hmm,L2,medium,False
+NC_020756.1,TAS1,Spalax carmeli,Spalacidae,Rodentia,Mammalia,Chordata,Spalax,15499,15566,+,ACATAGTACATTAATGTATATAGTACATTAAATTATTTACCACTAGCATATAAGCAAGTACAATAAAT,1e-15,51.4,l2_hmm,L2,medium,False
+NC_020757.1,CSB-1,Nannospalax golani,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16086,16107,+,AAGTTAATGCTTGTAGGACATA,0.00052,15.1,l2_hmm,L2,medium,False
+NC_020757.1,CSB-2,Nannospalax golani,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16173,16186,+,CAAACCCCCCTTAC,19.0,0.8,l2_hmm,L2,medium,False
+NC_020757.1,CSB-3,Nannospalax golani,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,16224,16240,+,TGCCAAACCCCAAAAAC,0.075,8.7,l2_hmm,L2,medium,False
+NC_020757.1,TAS1,Nannospalax golani,Spalacidae,Rodentia,Mammalia,Chordata,Nannospalax,15493,15560,+,ACATAATACATTAATGTATATAGTACATTAAATTATTCACCACTAGCTTATAAGCAAGTATAATAAAT,7.6e-13,42.2,l2_hmm,L2,medium,False
+NC_021129.1,CSB-2,Eospalax fontanierii cansus,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16173,16188,+,TACCAAACCCCCCCTC,20.0,0.8,l2_hmm,L2,medium,False
+NC_021129.1,CSB-3,Eospalax fontanierii cansus,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16201,16217,+,GCCAAACCCCTAAAACG,0.48,6.3,l2_hmm,L2,medium,False
+NC_021129.1,TAS1,Eospalax fontanierii cansus,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15466,15519,+,ATTTATGTATATAGTACATTAAATTATTTTCCACTAGCATATAAGCATGTACAT,3.7e-13,43.2,l2_hmm,L2,medium,False
+NC_021129.1,TAS2,Eospalax fontanierii cansus,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15605,15658,+,TATGTTCTAAGACATCTACCATTAATCCACTAACCAACCAAACAACATGTCTAT,0.0065,11.0,l2_hmm,L2,medium,False
+NC_021478.1,CSB-2,Rhizomys pruinosus,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,16337,16353,+,TGACAAACCCCCCAACC,40.0,-0.2,l2_hmm,L2,medium,False
+NC_021478.1,CSB-3,Rhizomys pruinosus,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,16412,16426,+,GCCAAACCCCAAAAA,2.3,4.3,l2_hmm,L2,medium,False
+NC_021478.1,TAS1,Rhizomys pruinosus,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,15571,15613,+,TATCGTACATAAAACTCAATTCCACTATAATATAAGCAAGTAC,0.00047,14.0,l2_hmm,L2,medium,False
+NC_026034.1,CSB-2,Myospalax psilurus,Spalacidae,Rodentia,Mammalia,Chordata,Myospalax,16180,16196,+,TACCAAACCCCCCATCC,4.5,2.7,l2_hmm,L2,medium,False
+NC_026034.1,CSB-3,Myospalax psilurus,Spalacidae,Rodentia,Mammalia,Chordata,Myospalax,16209,16225,+,GCCAAACCCCAAAAACG,1.0,5.3,l2_hmm,L2,medium,False
+NC_026034.1,TAS1,Myospalax psilurus,Spalacidae,Rodentia,Mammalia,Chordata,Myospalax,15475,15527,+,ATTTATGTATATCGTACATTAAATTATTTTCCCCTAGCATATAAGCATGTACA,7.7e-15,48.6,l2_hmm,L2,medium,False
+NC_026034.1,TAS2,Myospalax psilurus,Spalacidae,Rodentia,Mammalia,Chordata,Myospalax,15610,15665,+,TTAATGTTTTAAGACATTAAAAGGTTCTTACATAAATAGTAATCCAACATGCATAT,0.11,7.1,l2_hmm,L2,medium,False
+NC_026124.1,CSB-1,Rhizomys sinensis,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,16274,16293,+,ATTAATGCTTTTCGGACATA,0.0072,11.6,l2_hmm,L2,medium,False
+NC_026124.1,CSB-2,Rhizomys sinensis,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,16356,16369,+,TCAAACCCCCCCAA,28.0,0.3,l2_hmm,L2,medium,False
+NC_026124.1,CSB-3,Rhizomys sinensis,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,16410,16425,+,GCCAAACCCCAAAAAC,0.47,6.3,l2_hmm,L2,medium,False
+NC_026124.1,TAS1,Rhizomys sinensis,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,15498,15547,+,TATGTATATAGTACATTTAATTCATGTCCACTAAAATTAAGCATGTAATA,3e-05,17.8,l2_hmm,L2,medium,False
+NC_026915.1,CSB-2,Myospalax aspalax,Spalacidae,Rodentia,Mammalia,Chordata,Myospalax,16262,16279,+,TACCAAACCCCCCTACCC,6.1,2.3,l2_hmm,L2,medium,False
+NC_026915.1,CSB-3,Myospalax aspalax,Spalacidae,Rodentia,Mammalia,Chordata,Myospalax,16289,16305,+,GCCAAACCCCAAAAACG,1.0,5.3,l2_hmm,L2,medium,False
+NC_026915.1,TAS1,Myospalax aspalax,Spalacidae,Rodentia,Mammalia,Chordata,Myospalax,15632,15681,+,TATGTATATCGTACATTAAATTATTTTCCCCTAGCATATAAGCATGTACA,2.9e-14,46.7,l2_hmm,L2,medium,False
+NC_039104.1,CSB-1,Rhizomys sumatrensis,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,16284,16303,+,ATTAATGCTTTTTAGACATA,0.0044,12.2,l2_hmm,L2,medium,False
+NC_039104.1,CSB-2,Rhizomys sumatrensis,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,16380,16390,+,CAAACCCCCCA,34.0,0.0,l2_hmm,L2,medium,False
+NC_039104.1,CSB-3,Rhizomys sumatrensis,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,16423,16437,+,GCCAAACCCCAAAAA,2.3,4.3,l2_hmm,L2,medium,False
+NC_039104.1,TAS1,Rhizomys sumatrensis,Spalacidae,Rodentia,Mammalia,Chordata,Rhizomys,15596,15644,+,TATTGTACATAAACTTCAATTCCACTATAATATAAGCAAGTATTAATAA,0.0002,15.2,l2_hmm,L2,medium,False
+NC_045904.1,CSB-2,Eospalax fontanierii,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16179,16195,+,TACCAAACCCCCCTTAC,10.0,1.6,l2_hmm,L2,medium,False
+NC_045904.1,CSB-3,Eospalax fontanierii,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16219,16235,+,GCCAAACCCCAAAAACG,1.2,5.2,l2_hmm,L2,medium,False
+NC_045904.1,TAS1,Eospalax fontanierii,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15472,15525,+,ATCTATGTATATAGTGCATTAAATTATTTTCCACTAGCATATAAGCATGTACAT,2.2e-12,40.7,l2_hmm,L2,medium,False
+NC_045904.1,TAS2,Eospalax fontanierii,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15614,15666,+,TGATTTAAGACATCAATGACTATTCCACTAGATAACTAGACAACATGGATATT,0.087,7.5,l2_hmm,L2,medium,False
+NC_047427.1,CSB-2,Eospalax rufescens,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16173,16186,+,TACCAAACCCCCCC,17.0,0.9,l2_hmm,L2,medium,False
+NC_047427.1,CSB-3,Eospalax rufescens,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,16203,16219,+,GCCAAACCCCAAAAACG,1.4,4.9,l2_hmm,L2,medium,False
+NC_047427.1,TAS1,Eospalax rufescens,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15467,15522,+,ATATGTATATAGTACATTAAATTATTTTCCACTAGCATATAAGCATGTACATACTA,8.4e-13,42.0,l2_hmm,L2,medium,False
+NC_047427.1,TAS2,Eospalax rufescens,Spalacidae,Rodentia,Mammalia,Chordata,Eospalax,15630,15661,+,TCCACTAAACAGTCAAACAACATGGATATTCT,0.51,5.0,l2_hmm,L2,medium,False

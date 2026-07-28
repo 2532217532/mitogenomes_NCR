@@ -1,0 +1,99 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_008650.1,CSB-2,Aphyocypris chinensis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16366,16384,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_008650.1,CSB-3,Aphyocypris chinensis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16407,16428,+,CTTGTCAAACCCCGAAAGCAAG,1.7e-05,21.1,l2_hmm,L2,medium,False
+NC_008667.1,CSB-2,Ischikauia steenackeri,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Ischikauia,16381,16399,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_008667.1,CSB-3,Ischikauia steenackeri,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Ischikauia,16422,16443,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_008682.1,CSB-2,Xenocypris argentea,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Xenocypris,16388,16406,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_008682.1,CSB-3,Xenocypris argentea,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Xenocypris,16429,16450,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_008683.1,CSB-2,Chanodichthys mongolicus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Chanodichthys,16381,16399,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_008683.1,CSB-3,Chanodichthys mongolicus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Chanodichthys,16422,16443,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_008744.1,CSB-2,Opsariichthys bidens,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Opsariichthys,16370,16387,+,CAAACCCCCCTACCCCCT,1.8,5.9,l2_hmm,L2,medium,False
+NC_008744.1,CSB-3,Opsariichthys bidens,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Opsariichthys,16410,16431,+,CTTGTCAAACCCCGAAAGCAAG,1.7e-05,21.1,l2_hmm,L2,medium,False
+NC_010156.1,CSB-2,Hypophthalmichthys molitrix,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hypophthalmichthys,16378,16396,+,ACAAACCCCCTTACCCCCT,0.0068,13.4,l2_hmm,L2,medium,False
+NC_010156.1,CSB-3,Hypophthalmichthys molitrix,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hypophthalmichthys,16419,16440,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_010194.1,CSB-2,Hypophthalmichthys nobilis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hypophthalmichthys,16380,16398,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_010194.1,CSB-3,Hypophthalmichthys nobilis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hypophthalmichthys,16421,16442,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_010288.1,CSB-2,Ctenopharyngodon idella,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Ctenopharyngodon,16372,16390,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_010288.1,CSB-3,Ctenopharyngodon idella,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Ctenopharyngodon,16413,16434,+,CTTGTCAAACCCCTAAACCAAG,3.5e-06,23.3,l2_hmm,L2,medium,False
+NC_010341.1,CSB-2,Megalobrama amblycephala,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,696,714,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_010341.1,CSB-3,Megalobrama amblycephala,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,737,758,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_011141.1,CSB-2,Mylopharyngodon piceus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Mylopharyngodon,16373,16391,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_011141.1,CSB-3,Mylopharyngodon piceus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Mylopharyngodon,16414,16435,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_011208.1,CSB-2,Distoechodon tumirostris,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Distoechodon,16379,16397,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_011208.1,CSB-3,Distoechodon tumirostris,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Distoechodon,16420,16441,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_013072.1,CSB-2,Xenocypris davidi,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Xenocypris,16389,16407,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_013072.1,CSB-3,Xenocypris davidi,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Xenocypris,16430,16451,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_015538.1,CSB-2,Aphyocypris normalis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16378,16396,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_015538.1,CSB-3,Aphyocypris normalis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16419,16440,+,CTTGTCAAACCCCTAAACCAAG,3.5e-06,23.3,l2_hmm,L2,medium,False
+NC_015540.1,CSB-2,Aphyocypris arcus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16376,16394,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_015540.1,CSB-3,Aphyocypris arcus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16417,16438,+,CTTGTCAAACCCCTAAACCAAG,3.5e-06,23.3,l2_hmm,L2,medium,False
+NC_015548.1,CSB-2,Hemigrammocypris neglecta,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hemigrammocypris,16372,16390,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_015548.1,CSB-3,Hemigrammocypris neglecta,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hemigrammocypris,16414,16435,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_015551.1,CSB-2,Macrochirichthys macrochirus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Macrochirichthys,16359,16377,+,ACAAACCCCCTTACCCCCT,0.0068,13.4,l2_hmm,L2,medium,False
+NC_015551.1,CSB-3,Macrochirichthys macrochirus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Macrochirichthys,16666,16687,+,CTTGTCAAACCCCGAAACCAAG,2.9e-06,23.6,l2_hmm,L2,medium,False
+NC_019621.1,CSB-2,Aphyocypris moltrechti,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16376,16394,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_019621.1,CSB-3,Aphyocypris moltrechti,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16417,16438,+,CTTGTCAAACCCCTAAACCAAG,3.5e-06,23.3,l2_hmm,L2,medium,False
+NC_020013.1,CSB-2,Sinibrama macrops,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Sinibrama,16385,16403,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_020013.1,CSB-3,Sinibrama macrops,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Sinibrama,16426,16447,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_020435.1,CSB-2,Pseudohemiculter dispar,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Pseudohemiculter,16379,16388,+,ACAAACCCCC,15.0,3.1,l2_hmm,L2,medium,False
+NC_020435.1,CSB-3,Pseudohemiculter dispar,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Pseudohemiculter,16421,16442,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_021418.1,CSB-2,Chanodichthys dabryi,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Chanodichthys,16380,16398,+,ACAAACCCCCTTACCCCCT,0.0068,13.4,l2_hmm,L2,medium,False
+NC_021418.1,CSB-3,Chanodichthys dabryi,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Chanodichthys,16421,16442,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_022678.1,CSB-2,Parabramis pekinensis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Parabramis,697,715,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_022678.1,CSB-3,Parabramis pekinensis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Parabramis,738,759,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_022711.1,CSB-2,Plagiognathops microlepis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Plagiognathops,16381,16399,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_022711.1,CSB-3,Plagiognathops microlepis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Plagiognathops,16422,16443,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_022929.1,CSB-2,Hemiculter leucisculus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hemiculter,16380,16398,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_022929.1,CSB-3,Hemiculter leucisculus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hemiculter,16421,16442,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_023105.1,CSB-2,Zacco platypus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Zacco,16370,16387,+,CAAACCCCCCTACCCCCT,1.8,5.9,l2_hmm,L2,medium,False
+NC_023105.1,CSB-3,Zacco platypus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Zacco,16410,16431,+,CTTGTCAAACCCCGAAAGCAAG,1.7e-05,21.1,l2_hmm,L2,medium,False
+NC_023786.1,CSB-2,Parazacco spilurus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Parazacco,16371,16389,+,ACAAACCCCCCTACCCCCT,0.056,10.6,l2_hmm,L2,medium,False
+NC_023786.1,CSB-3,Parazacco spilurus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Parazacco,16413,16434,+,CTTGACAAACCCCGAAAGCAAG,0.0032,14.0,l2_hmm,L2,medium,False
+NC_024277.1,CSB-2,Chanodichthys recurviceps,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Chanodichthys,16382,16400,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_024277.1,CSB-3,Chanodichthys recurviceps,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Chanodichthys,16423,16444,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_024422.1,CSB-2,Megalobrama skolkovii,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,16379,16397,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_024422.1,CSB-3,Megalobrama skolkovii,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,16420,16441,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_024729.1,CSB-2,Metzia longinasus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Metzia,16370,16388,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_024729.1,CSB-3,Metzia longinasus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Metzia,16412,16433,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_024834.1,CSB-2,Elopichthys bambusa,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Elopichthys,16383,16401,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_024834.1,CSB-3,Elopichthys bambusa,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Elopichthys,16424,16445,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_025646.1,CSB-2,Ochetobius elongatus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Ochetobius,16375,16391,+,ACAAACCCCCCTACCCC,2.5,5.5,l2_hmm,L2,medium,False
+NC_025646.1,CSB-3,Ochetobius elongatus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Ochetobius,16417,16438,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_026118.1,CSB-2,Megalobrama amblycephala x Megalobrama hoffmanni,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,16382,16400,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_026118.1,CSB-3,Megalobrama amblycephala x Megalobrama hoffmanni,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,16423,16444,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_026458.1,CSB-2,Megalobrama pellegrini,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,16379,16397,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_026458.1,CSB-3,Megalobrama pellegrini,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,16420,16441,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_026712.1,CSB-2,Pseudolaubuca sinensis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Pseudolaubuca,16383,16401,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_026712.1,CSB-3,Pseudolaubuca sinensis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Pseudolaubuca,16424,16445,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_028173.1,CSB-2,Megalobrama amblycephala x Megalobrama skolkovii,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,696,714,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_028173.1,CSB-3,Megalobrama amblycephala x Megalobrama skolkovii,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,737,758,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_028224.1,CSB-2,Megalobrama amblycephala x Megalobrama pellegrini,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,696,714,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_028224.1,CSB-3,Megalobrama amblycephala x Megalobrama pellegrini,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,737,758,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_028595.1,CSB-2,Opsariichthys acutipinnis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Opsariichthys,16374,16391,+,CAAACCCCCCTACCCCCT,1.8,5.9,l2_hmm,L2,medium,False
+NC_028595.1,CSB-3,Opsariichthys acutipinnis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Opsariichthys,16414,16435,+,CTTGTCAAACCCCTAAAGCAAG,9.6e-06,21.9,l2_hmm,L2,medium,False
+NC_029707.1,CSB-2,Ancherythroculter kurematsui,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Ancherythroculter,16382,16400,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_029707.1,CSB-3,Ancherythroculter kurematsui,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Ancherythroculter,16423,16444,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_029722.1,CSB-2,Chanodichthys ilishaeformis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Chanodichthys,16383,16401,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_029722.1,CSB-3,Chanodichthys ilishaeformis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Chanodichthys,16424,16445,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_031541.1,CSB-2,Metzia lineata,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Metzia,16369,16387,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_031541.1,CSB-3,Metzia lineata,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Metzia,16411,16432,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_033948.1,CSB-2,Opsariichthys evolans,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Opsariichthys,16375,16392,+,CAAACCCCCCTACCCCCT,1.8,5.9,l2_hmm,L2,medium,False
+NC_033948.1,CSB-3,Opsariichthys evolans,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Opsariichthys,16415,16436,+,CTTGTCAAACCCCTAAAGCAAG,9.6e-06,21.9,l2_hmm,L2,medium,False
+NC_033949.1,CSB-2,Opsariichthys pachycephalus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Opsariichthys,16368,16385,+,CAAACCCCCCTACCCCCT,1.8,5.9,l2_hmm,L2,medium,False
+NC_033949.1,CSB-3,Opsariichthys pachycephalus,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Opsariichthys,16408,16429,+,CTTGTCAAACCCCAAAAGCAAG,0.0002,17.8,l2_hmm,L2,medium,False
+NC_034667.1,CSB-2,Hypophthalmichthys nobilis x Hypophthalmichthys molitrix,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hypophthalmichthys,16374,16392,+,ACAAACCCCCTTACCCCCT,0.0068,13.4,l2_hmm,L2,medium,False
+NC_034667.1,CSB-3,Hypophthalmichthys nobilis x Hypophthalmichthys molitrix,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hypophthalmichthys,16415,16436,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_036033.1,CSB-2,Megalobrama amblycephala x (Megalobrama amblycephala x Parabramis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,696,714,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_036033.1,CSB-3,Megalobrama amblycephala x (Megalobrama amblycephala x Parabramis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Megalobrama,737,758,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_036740.1,CSB-2,Hemiculter tchangi,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hemiculter,16379,16397,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_036740.1,CSB-3,Hemiculter tchangi,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Hemiculter,16420,16441,+,CTTGTCAAACCCCAAAACCAAG,7.5e-05,19.1,l2_hmm,L2,medium,False
+NC_037156.1,CSB-2,Candidia barbata,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Candidia,16368,16386,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_037156.1,CSB-3,Candidia barbata,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Candidia,16409,16430,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_050397.1,CSB-2,Megalobrama amblycephala x Elopichthys bambusa,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,,696,714,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_050397.1,CSB-3,Megalobrama amblycephala x Elopichthys bambusa,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,,737,758,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_062821.1,CSB-2,Aphyocypris lini,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16369,16387,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_062821.1,CSB-3,Aphyocypris lini,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Aphyocypris,16411,16432,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False
+NC_068241.1,CSB-2,Anabarilius duoyiheensis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Anabarilius,16375,16393,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_068241.1,CSB-3,Anabarilius duoyiheensis,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Anabarilius,16416,16437,+,CTTGTCAAACCCCTAAACCAAG,3.5e-06,23.3,l2_hmm,L2,medium,False
+NC_068747.1,CSB-2,Sinibrama wui,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Sinibrama,16385,16403,+,ACAAACCCCCCTACCCCCT,0.44,7.8,l2_hmm,L2,medium,False
+NC_068747.1,CSB-3,Sinibrama wui,Xenocyprididae,Cypriniformes,Actinopteri,Chordata,Sinibrama,16426,16447,+,CTTGTCAAACCCCGAAACCAAG,4.7e-06,22.9,l2_hmm,L2,medium,False

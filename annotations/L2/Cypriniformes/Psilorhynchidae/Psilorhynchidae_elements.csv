@@ -1,0 +1,9 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_011210.1,CSB-2,Psilorhynchus homaloptera,Psilorhynchidae,Cypriniformes,Actinopteri,Chordata,Psilorhynchus,16341,16357,+,ACAAACCCCCTTACCCC,0.0022,11.5,l2_hmm,L2,medium,False
+NC_011210.1,CSB-3,Psilorhynchus homaloptera,Psilorhynchidae,Cypriniformes,Actinopteri,Chordata,Psilorhynchus,16382,16403,+,CTTGTCAAACCCCGAAACCAAG,3.6e-07,22.9,l2_hmm,L2,medium,False
+NC_015532.1,CSB-2,Psilorhynchus sucatio,Psilorhynchidae,Cypriniformes,Actinopteri,Chordata,Psilorhynchus,16413,16431,+,ACAAACCCCCTTACCCCCT,0.00052,13.4,l2_hmm,L2,medium,False
+NC_015532.1,CSB-3,Psilorhynchus sucatio,Psilorhynchidae,Cypriniformes,Actinopteri,Chordata,Psilorhynchus,16454,16475,+,CTTGTCAAACCCCTAAACCAGG,5.7e-07,22.3,l2_hmm,L2,medium,False
+NC_031543.1,CSB-2,Psilorhynchus pseudecheneis,Psilorhynchidae,Cypriniformes,Actinopteri,Chordata,Psilorhynchus,16332,16350,+,ACAAACCCCCTTACCCCCT,0.00052,13.4,l2_hmm,L2,medium,False
+NC_031543.1,CSB-3,Psilorhynchus pseudecheneis,Psilorhynchidae,Cypriniformes,Actinopteri,Chordata,Psilorhynchus,16373,16394,+,CTTGTCAAACCCCTAAACCAAG,2.7e-07,23.3,l2_hmm,L2,medium,False
+NC_031632.1,CSB-2,Psilorhynchus balitora,Psilorhynchidae,Cypriniformes,Actinopteri,Chordata,Psilorhynchus,16280,16297,+,CAAACCCCCTTACCCCCT,0.0021,11.5,l2_hmm,L2,medium,False
+NC_031632.1,CSB-3,Psilorhynchus balitora,Psilorhynchidae,Cypriniformes,Actinopteri,Chordata,Psilorhynchus,16321,16342,+,CTTGTCAAACCCCGAAACCAAG,3.5e-07,22.9,l2_hmm,L2,medium,False

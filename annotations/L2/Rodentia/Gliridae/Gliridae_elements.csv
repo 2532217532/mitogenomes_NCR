@@ -1,0 +1,8 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_001892.1,CSB-1,Glis glis,Gliridae,Rodentia,Mammalia,Chordata,Glis,16214,16236,+,TAAATCCATGCTTGTTGGACATA,0.00056,12.8,l2_hmm,L2,medium,False
+NC_001892.1,TAS1,Glis glis,Gliridae,Rodentia,Mammalia,Chordata,Glis,15613,15651,+,CACATGAAACTATTTACCCCATGAATATCAATCAAGTAC,0.0017,10.0,l2_hmm,L2,medium,False
+NC_001892.1,TAS2,Glis glis,Gliridae,Rodentia,Mammalia,Chordata,Glis,15607,15641,+,AATATCCACATGAAACTATTTACCCCATGAATATC,0.38,3.2,l2_hmm,L2,medium,False
+NC_050264.1,TAS1,Muscardinus avellanarius,Gliridae,Rodentia,Mammalia,Chordata,Muscardinus,15619,15656,+,ACATTAATTATTTACCCCATGCATATAAGCCAGTACAT,2.4e-07,22.3,l2_hmm,L2,medium,False
+NC_050264.1,TAS2,Muscardinus avellanarius,Gliridae,Rodentia,Mammalia,Chordata,Muscardinus,15614,15642,+,AATCAACATTAATTATTTACCCCATGCAT,0.98,1.9,l2_hmm,L2,medium,False
+NC_059783.1,CSB-1,Eliomys quercinus,Gliridae,Rodentia,Mammalia,Chordata,Eliomys,16262,16282,+,GTTTAATGCTTGCTAGACATA,0.0014,11.6,l2_hmm,L2,medium,False
+NC_059783.1,TAS2,Eliomys quercinus,Gliridae,Rodentia,Mammalia,Chordata,Eliomys,15799,15837,+,AACACTATTAATCGGACATAGGACATTAATCCCTTAATC,0.046,6.1,l2_hmm,L2,medium,False

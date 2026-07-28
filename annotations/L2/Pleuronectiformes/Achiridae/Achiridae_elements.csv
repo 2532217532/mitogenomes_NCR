@@ -1,0 +1,6 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_023768.1,CSB-1,Achirus lineatus,Achiridae,Pleuronectiformes,Actinopteri,Chordata,Achirus,16141,16157,+,AAGGGGTTTTCTTTTTT,0.002,10.1,l2_hmm,L2,medium,False
+NC_023768.1,CSB-3,Achirus lineatus,Achiridae,Pleuronectiformes,Actinopteri,Chordata,Achirus,16389,16418,+,CCTGTAAACCCCCCGGAAACAGGAAAACCT,3e-09,27.8,l2_hmm,L2,medium,False
+NC_023769.1,CSB-1,Trinectes maculatus,Achiridae,Pleuronectiformes,Actinopteri,Chordata,Trinectes,16110,16128,+,AAGGGGTTTTCCTTTTTTT,0.01,7.8,l2_hmm,L2,medium,False
+NC_023769.1,CSB-2,Trinectes maculatus,Achiridae,Pleuronectiformes,Actinopteri,Chordata,Trinectes,16321,16338,+,ACCCCCCTTCCCCCCTAC,0.1,5.2,l2_hmm,L2,medium,False
+NC_023769.1,CSB-3,Trinectes maculatus,Achiridae,Pleuronectiformes,Actinopteri,Chordata,Trinectes,16360,16385,+,CCTGTAAACCCCCCGGAAACAGGACA,2.6e-08,24.8,l2_hmm,L2,medium,False

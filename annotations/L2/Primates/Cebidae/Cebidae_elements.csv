@@ -1,0 +1,44 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_002763.1,CSB-1,Cebus albifrons,Cebidae,Primates,Mammalia,Chordata,Cebus,16231,16257,+,TTCAGTCAATGGTCTCAGGACATAATA,3e-08,29.6,l2_hmm,L2,medium,False
+NC_012775.1,CSB-1,Saimiri sciureus,Cebidae,Primates,Mammalia,Chordata,Saimiri,16191,16217,+,TTCAGTCAATGGTTTCAGGACATAATA,2.2e-09,33.1,l2_hmm,L2,medium,False
+NC_018096.1,CSB-1,Saimiri boliviensis boliviensis,Cebidae,Primates,Mammalia,Chordata,Saimiri,16190,16216,+,TTCAGTCAATGGTTTCAGGACATAATA,2.2e-09,33.1,l2_hmm,L2,medium,False
+NC_021966.1,CSB-1,Saimiri boliviensis,Cebidae,Primates,Mammalia,Chordata,Saimiri,16188,16214,+,TTCAGTCAATGGTTTCAGGACATAATA,2.2e-09,33.1,l2_hmm,L2,medium,False
+NC_023211.1,CSB-1,Saimiri oerstedii citrinellus,Cebidae,Primates,Mammalia,Chordata,Saimiri,16190,16213,+,TTCAGTCAATGGTTTCAGGACATA,3.2e-08,29.5,l2_hmm,L2,medium,False
+NC_024628.1,CSB-1,Callimico goeldii,Cebidae,Primates,Mammalia,Chordata,Callimico,16197,16221,+,TTCAGTCAATGGTTACAGGACATAA,5.9e-07,25.5,l2_hmm,L2,medium,False
+NC_025586.1,CSB-1,Callithrix jacchus,Cebidae,Primates,Mammalia,Chordata,Callithrix,16190,16214,+,AAGTCCATGGTTTCAGGACATAATA,2.3e-06,23.7,l2_hmm,L2,medium,False
+NC_027658.1,CSB-1,Callithrix kuhlii,Cebidae,Primates,Mammalia,Chordata,Callithrix,16190,16214,+,AAGTCCATGGTTTCAGGACATAATA,2.3e-06,23.7,l2_hmm,L2,medium,False
+NC_027658.1,CSB-2,Callithrix kuhlii,Cebidae,Primates,Mammalia,Chordata,Callithrix,16290,16300,+,AAATTTAAACC,24.0,2.5,l2_hmm,L2,medium,False
+NC_030788.1,CSB-1,Callithrix penicillata,Cebidae,Primates,Mammalia,Chordata,Callithrix,16196,16216,+,CCATGGTTTCAGGACATAATA,3.8e-05,19.8,l2_hmm,L2,medium,False
+NC_037878.1,CSB-1,Leontopithecus chrysopygus,Cebidae,Primates,Mammalia,Chordata,Leontopithecus,16207,16229,+,AGTTAATGGTTACAGGACATGAT,0.0034,13.7,l2_hmm,L2,medium,False
+NC_050682.1,CSB-1,Callithrix aurita,Cebidae,Primates,Mammalia,Chordata,Callithrix,16197,16214,+,CATGGTTTCAGGACATAA,0.00016,17.9,l2_hmm,L2,medium,False
+NC_064164.1,CSB-1,Mico humilis,Cebidae,Primates,Mammalia,Chordata,Mico,16194,16217,+,AGTCAATGGTTTCAGGACATAATA,7.2e-08,28.4,l2_hmm,L2,medium,False
+NC_064165.1,CSB-1,Cebus olivaceus,Cebidae,Primates,Mammalia,Chordata,Cebus,16230,16256,+,TTCAGTCAATGGTCTCAGGACATAATA,3e-08,29.6,l2_hmm,L2,medium,False
+NC_064166.1,CSB-1,Saguinus inustus,Cebidae,Primates,Mammalia,Chordata,Saguinus,16134,16154,+,TAATGGTTACAGGACATAATA,0.00087,15.5,l2_hmm,L2,medium,False
+NC_064167.1,CSB-1,Sapajus apella macrocephalus,Cebidae,Primates,Mammalia,Chordata,Sapajus,16230,16254,+,TTCAGTCAATGGTTTCAGGACATAA,1.1e-08,31.0,l2_hmm,L2,medium,False
+NC_064168.1,CSB-1,Saimiri ustus,Cebidae,Primates,Mammalia,Chordata,Saimiri,16192,16215,+,TTCAGTCAATGGTTTCAGGACATA,3.2e-08,29.5,l2_hmm,L2,medium,False
+NC_064169.1,CSB-1,Cebus unicolor,Cebidae,Primates,Mammalia,Chordata,Cebus,16229,16255,+,TTCAGTCAATGGTCTCAGGACATAATA,3e-08,29.6,l2_hmm,L2,medium,False
+NC_064170.1,CSB-1,Cebuella niveiventris,Cebidae,Primates,Mammalia,Chordata,Cebuella,16194,16216,+,GTCAATGGTTTCAGGACATAATA,4.1e-07,26.0,l2_hmm,L2,medium,False
+NC_064171.1,CSB-1,Leontocebus nigricollis,Cebidae,Primates,Mammalia,Chordata,Leontocebus,16210,16228,+,AATGGTTACAGGACATAAT,0.0018,14.5,l2_hmm,L2,medium,False
+NC_064171.1,CSB-2,Leontocebus nigricollis,Cebidae,Primates,Mammalia,Chordata,Leontocebus,16304,16319,+,AAATTTTATACCACCA,1.8,5.9,l2_hmm,L2,medium,False
+NC_064172.1,CSB-1,Saguinus geoffroyi,Cebidae,Primates,Mammalia,Chordata,Saguinus,16132,16152,+,CCATGGTTACAGGACATAATA,0.0015,14.8,l2_hmm,L2,medium,False
+NC_064173.1,CSB-1,Saimiri oerstedii,Cebidae,Primates,Mammalia,Chordata,Saimiri,16190,16213,+,TTCAGTCAATGGTTTCAGGACATA,3.2e-08,29.5,l2_hmm,L2,medium,False
+NC_064174.1,CSB-1,Mico humeralifer,Cebidae,Primates,Mammalia,Chordata,Mico,16190,16213,+,AGTCAATGGTTTCAGGACATAATA,7.2e-08,28.4,l2_hmm,L2,medium,False
+NC_064174.1,CSB-2,Mico humeralifer,Cebidae,Primates,Mammalia,Chordata,Mico,16243,16257,+,TAAAATTTTAACCAC,2.6,5.3,l2_hmm,L2,medium,False
+NC_064175.1,CSB-1,Mico argentatus,Cebidae,Primates,Mammalia,Chordata,Mico,16190,16212,+,GTCAATGGTTTCAGGACATAATA,4.1e-07,26.0,l2_hmm,L2,medium,False
+NC_064175.1,CSB-2,Mico argentatus,Cebidae,Primates,Mammalia,Chordata,Mico,16243,16257,+,TAAAATTTTAACCAC,3.0,5.2,l2_hmm,L2,medium,False
+NC_064176.1,CSB-1,Saguinus bicolor,Cebidae,Primates,Mammalia,Chordata,Saguinus,16134,16151,+,AATGGTTACAGGACATAA,0.0086,12.4,l2_hmm,L2,medium,False
+NC_064177.1,CSB-1,Leontocebus fuscicollis weddelli,Cebidae,Primates,Mammalia,Chordata,Leontocebus,16206,16224,+,AATGGTTACAGGACATAAT,0.0024,14.2,l2_hmm,L2,medium,False
+NC_064178.1,CSB-1,Saguinus labiatus rufiventer,Cebidae,Primates,Mammalia,Chordata,Saguinus,16136,16156,+,TAATGGTTACAGGACATAATA,0.00087,15.5,l2_hmm,L2,medium,False
+NC_064178.1,CSB-2,Saguinus labiatus rufiventer,Cebidae,Primates,Mammalia,Chordata,Saguinus,16197,16208,+,AAAATTTAAACC,21.0,2.7,l2_hmm,L2,medium,False
+NC_064179.1,CSB-1,Saguinus midas,Cebidae,Primates,Mammalia,Chordata,Saguinus,16132,16152,+,GTTAATGGTTTCAGGACATAA,9.6e-05,18.5,l2_hmm,L2,medium,False
+NC_064180.1,CSB-1,Saguinus mystax,Cebidae,Primates,Mammalia,Chordata,Saguinus,16137,16157,+,TAATGGTTACAGGACATAATA,0.00087,15.5,l2_hmm,L2,medium,False
+NC_064181.1,CSB-1,Leontocebus fuscicollis,Cebidae,Primates,Mammalia,Chordata,Leontocebus,16196,16218,+,AGTTAATGGTTACAGGACATAAT,0.00024,17.3,l2_hmm,L2,medium,False
+NC_064182.1,CSB-1,Saimiri cassiquiarensis,Cebidae,Primates,Mammalia,Chordata,Saimiri,16189,16215,+,TTCAGTCAATGGTTTCAGGACATAATA,2.2e-09,33.1,l2_hmm,L2,medium,False
+NC_064183.1,CSB-1,Saimiri macrodon,Cebidae,Primates,Mammalia,Chordata,Saimiri,16190,16216,+,TTCAGTCAATGGTTTCAGGACATAATA,2.2e-09,33.1,l2_hmm,L2,medium,False
+NC_064184.1,CSB-1,Sapajus apella,Cebidae,Primates,Mammalia,Chordata,Sapajus,16228,16252,+,TTCAGTCAATGGTTTCAGGACATAA,1.1e-08,31.0,l2_hmm,L2,medium,False
+NC_087895.1,CSB-1,Cebus kaapori,Cebidae,Primates,Mammalia,Chordata,Cebus,16227,16253,+,TTCAGTCAATGGTCTCAGGACATAATA,3e-08,29.6,l2_hmm,L2,medium,False
+NC_087896.1,CSB-1,Cebus castaneus,Cebidae,Primates,Mammalia,Chordata,Cebus,16230,16256,+,TTCAGTCAATGGTCTCAGGACATAATA,3e-08,29.6,l2_hmm,L2,medium,False
+NC_087897.1,CSB-1,Cebus imitator,Cebidae,Primates,Mammalia,Chordata,Cebus,16238,16264,+,TTCAGTCAATGGTCTCAGGACATAATA,3e-08,29.6,l2_hmm,L2,medium,False
+NC_087898.1,CSB-1,Sapajus cay,Cebidae,Primates,Mammalia,Chordata,Sapajus,16230,16254,+,TTCAGTCAATGGTTTCAGGACATAA,1.1e-08,31.0,l2_hmm,L2,medium,False
+NC_087899.1,CSB-1,Sapajus libidinosus,Cebidae,Primates,Mammalia,Chordata,Sapajus,16230,16254,+,TTCAGTCAATGGTTTCAGGACATAA,1.1e-08,31.0,l2_hmm,L2,medium,False
+NC_087900.1,CSB-1,Sapajus nigritus,Cebidae,Primates,Mammalia,Chordata,Sapajus,16230,16254,+,TTCAGTCAATGGTTTCAGGACATAA,1.1e-08,31.0,l2_hmm,L2,medium,False

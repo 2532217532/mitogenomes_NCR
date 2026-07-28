@@ -1,0 +1,16 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_score,fimo_pvalue,fimo_qvalue,struct_valid,struct_score,annotation_method,annotation_layer,confidence,needs_review
+NC_002811.1,CSB-1,Cephalopachus bancanus,Tarsiidae,Primates,Mammalia,Chordata,Cephalopachus,16757,16786,+,TAAAATAAATATTAAAAACTATTTTTCAAT,-27.8049,3.13e-05,0.155,True,0.5,l2_cross_family,L2,medium,False
+NC_002811.1,CSB-2,Cephalopachus bancanus,Tarsiidae,Primates,Mammalia,Chordata,Cephalopachus,16214,16243,+,CCCATGCGTACACGCACGTACACCCATGCG,-22.2358,4.19e-05,0.0349,True,0.5,l2_cross_family,L2,medium,False
+NC_002811.1,CSB-3,Cephalopachus bancanus,Tarsiidae,Primates,Mammalia,Chordata,Cephalopachus,16831,16860,-,AGAGGTGGAATTTGGAATGTGGGGGGGGGG,-27.439,1.69e-05,0.239,True,0.6,l2_cross_family,L2,medium,False
+NC_012774.1,CSB-1,Carlito syrichta,Tarsiidae,Primates,Mammalia,Chordata,Carlito,16750,16779,+,ATAGATAACTCACGCATACCTACACCCAAT,-26.7886,1.37e-05,0.155,True,0.87,l2_cross_family,L2,medium,False
+NC_012774.1,CSB-2,Carlito syrichta,Tarsiidae,Primates,Mammalia,Chordata,Carlito,16959,16987,+,CACTAGCTAATACTAACATAATACTTTAA,-27.439,4.53e-05,0.313,True,0.5,l2_cross_family,L2,medium,False
+NC_012774.1,CSB-3,Carlito syrichta,Tarsiidae,Primates,Mammalia,Chordata,Carlito,16652,16681,-,GTAACGGGGGGTAGGGGGGTTTGCGCATAT,-43.935,0.000446,0.314,False,0.2,l2_cross_family,L2,medium,True
+NC_024051.1,CSB-1,Tarsius lariang,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16573,16602,+,TAAAATAATGTATAGGATTTTATCCGCAAA,-35.3333,0.000147,0.23,True,0.5,l2_cross_family,L2,medium,False
+NC_024051.1,CSB-2,Tarsius lariang,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16393,16422,-,TGCGTGTGTATACGCGTACGTGCGGGTTGT,-39.5528,9.39e-05,0.243,True,0.6,l2_cross_family,L2,medium,False
+NC_024051.1,CSB-3,Tarsius lariang,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16648,16677,-,GTCTCTTGTTTTTGGGGTTTGGCAGGAGCG,-37.0976,0.000123,0.314,True,0.67,l2_cross_family,L2,medium,False
+NC_024052.1,CSB-1,Tarsius dentatus,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16836,16865,+,ACCTAAAATTAATTGACACTCAAACACCAA,-27.813,3.4e-05,0.155,True,0.8,l2_cross_family,L2,medium,False
+NC_024052.1,CSB-2,Tarsius dentatus,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16358,16387,-,TGCGTGTGTATACGCGTACGTGCGGGTTGT,-39.5528,9.39e-05,0.243,True,0.6,l2_cross_family,L2,medium,False
+NC_024052.1,CSB-3,Tarsius dentatus,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16648,16677,-,GTCTCTTGTTTTTGGGGTTTGGCAGGAGCG,-37.0976,0.000123,0.314,True,0.5,l2_cross_family,L2,medium,False
+NC_024053.1,CSB-1,Tarsius wallacei,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16828,16857,+,ACCTAAAACTAGTTTATATTTAAATACCAA,-34.5935,7.46e-05,0.23,True,0.5,l2_cross_family,L2,medium,False
+NC_024053.1,CSB-2,Tarsius wallacei,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16712,16741,+,ATCATCGTTTCATTCTGTTACTATTATTAG,-33.6016,0.000402,0.233,True,0.5,l2_cross_family,L2,medium,False
+NC_024053.1,CSB-3,Tarsius wallacei,Tarsiidae,Primates,Mammalia,Chordata,Tarsius,16529,16558,-,GACGTAAGGGGTATACGTGTGGGTTGTGCG,-36.813,0.000119,0.314,True,0.6,l2_cross_family,L2,medium,False

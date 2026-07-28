@@ -1,0 +1,42 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_pvalue,fimo_qvalue,struct_valid,annotation_method,annotation_layer,confidence,needs_review
+NC_005931.1,conserved,Strigops habroptila,Psittacidae,Psittaciformes,Aves,Chordata,Strigops,15559,15588,+,GGGGGAGGGGGAAAGGGAAAGGGGAGGGGA,2.11e-05,0.0248,True,l3_meme_denovo,L3,low,True
+NC_019804.1,CSB-2,Neophema chrysogaster,Psittacidae,Psittaciformes,Aves,Chordata,Neophema,11916,11945,+,AGCTTCAAGGCCATTCTTTCCCCCTACACC,4.52e-17,1.33e-13,True,l3_meme_denovo,L3,low,True
+NC_019804.1,conserved,Neophema chrysogaster,Psittacidae,Psittaciformes,Aves,Chordata,Neophema,10474,10503,+,TATTATTCGTTTAATGGTCGCTGGACATAG,3.14e-13,1e-09,True,l3_meme_denovo,L3,low,True
+NC_020325.1,CSB-2,Thectocercus acuticaudatus acuticaudatus,Psittacidae,Psittaciformes,Aves,Chordata,Thectocercus,16375,16404,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,False,l3_meme_denovo,L3,low,True
+NC_020325.1,conserved,Thectocercus acuticaudatus acuticaudatus,Psittacidae,Psittaciformes,Aves,Chordata,Thectocercus,16277,16306,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_026029.1,CSB-2,Ara glaucogularis,Psittacidae,Psittaciformes,Aves,Chordata,Ara,16352,16381,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_026029.1,conserved,Ara glaucogularis,Psittacidae,Psittaciformes,Aves,Chordata,Ara,16254,16283,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_026031.1,CSB-2,Guaruba guarouba,Psittacidae,Psittaciformes,Aves,Chordata,Guaruba,16372,16401,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_026031.1,conserved,Guaruba guarouba,Psittacidae,Psittaciformes,Aves,Chordata,Guaruba,16274,16303,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_026042.1,CSB-2,Psittacara rubritorquis,Psittacidae,Psittaciformes,Aves,Chordata,Psittacara,16372,16401,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_026042.1,conserved,Psittacara rubritorquis,Psittacidae,Psittaciformes,Aves,Chordata,Psittacara,16274,16303,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_034679.1,CSB-2,Amazona ventralis,Psittacidae,Psittaciformes,Aves,Chordata,Amazona,15794,15823,+,CTGATGCACTTGTAATTACATTTGGTTATG,1.13e-14,3.66e-11,False,l3_meme_denovo,L3,low,True
+NC_034679.1,conserved,Amazona ventralis,Psittacidae,Psittaciformes,Aves,Chordata,Amazona,15694,15723,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_042409.1,CSB-2,Psittacula derbiana,Psittacidae,Psittaciformes,Aves,Chordata,Psittacula,16317,16346,+,CTGATGCACTTTTTCTGACAACTGGTTAAT,4.38e-13,1.28e-09,False,l3_meme_denovo,L3,low,True
+NC_042409.1,conserved,Psittacula derbiana,Psittacidae,Psittaciformes,Aves,Chordata,Psittacula,15935,15964,+,CGAGAAATCACCAACTCGACGTATGTAAGG,1.29e-15,4.21e-12,True,l3_meme_denovo,L3,low,True
+NC_044083.1,CSB-2,Poicephalus senegalus,Psittacidae,Psittaciformes,Aves,Chordata,Poicephalus,15536,15565,+,ATGTACTCCTTGCCTCGTAATCGCGGCATC,3.62e-16,1.93e-12,True,l3_meme_denovo,L3,low,True
+NC_044083.1,conserved,Poicephalus senegalus,Psittacidae,Psittaciformes,Aves,Chordata,Poicephalus,15361,15390,+,CGAGAAATCACCAACTCGACGTAAGTAAGG,3.4e-16,1.25e-12,True,l3_meme_denovo,L3,low,True
+NC_044184.1,CSB-2,Pionites leucogaster,Psittacidae,Psittaciformes,Aves,Chordata,Pionites,15957,15986,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_044184.1,conserved,Pionites leucogaster,Psittacidae,Psittaciformes,Aves,Chordata,Pionites,15910,15939,+,ATAAATTAATGATACGGTTTCAGGTGTGGG,1.65e-18,7.93e-15,True,l3_meme_denovo,L3,low,True
+NC_045076.1,CSB-2,Ara macao,Psittacidae,Psittaciformes,Aves,Chordata,Ara,16337,16366,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_045076.1,conserved,Ara macao,Psittacidae,Psittaciformes,Aves,Chordata,Ara,16239,16268,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_045371.1,CSB-2,Aratinga nenday,Psittacidae,Psittaciformes,Aves,Chordata,Aratinga,16357,16386,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_045371.1,conserved,Aratinga nenday,Psittacidae,Psittaciformes,Aves,Chordata,Aratinga,16259,16288,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_054153.1,CSB-2,Psittacula cyanocephala,Psittacidae,Psittaciformes,Aves,Chordata,Psittacula,16245,16274,+,CTGATGCACTTTTTCTGACAACTGGTTAAT,4.38e-13,1.28e-09,True,l3_meme_denovo,L3,low,True
+NC_054153.1,conserved,Psittacula cyanocephala,Psittacidae,Psittaciformes,Aves,Chordata,Psittacula,15863,15892,+,CGAGAAATCACCAACTCGACGTAAGTAAGG,3.4e-16,1.25e-12,True,l3_meme_denovo,L3,low,True
+NC_068849.1,CSB-2,Pyrrhura cruentata,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16357,16386,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,False,l3_meme_denovo,L3,low,True
+NC_068849.1,conserved,Pyrrhura cruentata,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16473,16502,+,CAGGGGTTACTTAATGCGACGGTTGGAGTA,7.5e-19,6.23e-15,True,l3_meme_denovo,L3,low,True
+NC_068882.1,CSB-2,Pyrrhura griseipectus,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16356,16385,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_068882.1,conserved,Pyrrhura griseipectus,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16258,16287,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_068883.1,CSB-2,Pyrrhura hoematotis,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16357,16386,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,False,l3_meme_denovo,L3,low,True
+NC_068883.1,conserved,Pyrrhura hoematotis,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16259,16288,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_068887.1,CSB-2,Pyrrhura molinae,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16354,16383,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_068887.1,conserved,Pyrrhura molinae,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16256,16285,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_068889.1,CSB-2,Pyrrhura peruviana,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16355,16384,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_068889.1,conserved,Pyrrhura peruviana,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16257,16286,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_068902.1,CSB-2,Pyrrhura egregia,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16357,16386,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,False,l3_meme_denovo,L3,low,True
+NC_068902.1,conserved,Pyrrhura egregia,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16259,16288,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_080983.1,CSB-2,Amazona vinacea,Psittacidae,Psittaciformes,Aves,Chordata,Amazona,15804,15833,+,CTGATGCACTTGTAATTACATTTGGTTATG,1.13e-14,3.66e-11,False,l3_meme_denovo,L3,low,True
+NC_080983.1,conserved,Amazona vinacea,Psittacidae,Psittaciformes,Aves,Chordata,Amazona,15704,15733,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True
+NC_082170.1,CSB-2,Pyrrhura chapmani,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16357,16386,+,CTGATGCACTTGCTCCCCCATTCGGTTATG,6.16e-19,2.57e-15,True,l3_meme_denovo,L3,low,True
+NC_082170.1,conserved,Pyrrhura chapmani,Psittacidae,Psittaciformes,Aves,Chordata,Pyrrhura,16259,16288,+,TGGTTGACATGGACATACAATCCATAGCGA,1.11e-18,4.66e-15,True,l3_meme_denovo,L3,low,True

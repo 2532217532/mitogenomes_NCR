@@ -1,0 +1,163 @@
+{
+  "run_id": "Paralichthyidae_20260717_080956",
+  "family": "Paralichthyidae",
+  "timestamp": "2026-07-17T08:11:09.459509",
+  "meme_params": {
+    "nmotifs": 20,
+    "minw": 6,
+    "maxw": 30,
+    "mod": "zoops",
+    "dna": true
+  },
+  "n_species_total": 10,
+  "n_species_with_ncr": 10,
+  "n_ref_species": 1,
+  "n_annotated_species": 7,
+  "n_annotated_elements": 14,
+  "motif_to_element": {
+    "MEME-8": "CSB-2",
+    "MEME-20": "CSB-2",
+    "MEME-7": "CSB-2",
+    "MEME-9": "CSB-2",
+    "MEME-16": "CSB-2",
+    "MEME-5": "CSB-3",
+    "MEME-2": "CSB-3"
+  },
+  "match_details": [
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-8",
+      "fimo_ncr_pos": "703-732",
+      "overlap_bp": 19,
+      "fimo_pvalue": 4.43e-17
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-8",
+      "fimo_ncr_pos": "702-731",
+      "overlap_bp": 19,
+      "fimo_pvalue": 4.41e-08
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-8",
+      "fimo_ncr_pos": "701-730",
+      "overlap_bp": 19,
+      "fimo_pvalue": 3.88e-07
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-8",
+      "fimo_ncr_pos": "704-733",
+      "overlap_bp": 19,
+      "fimo_pvalue": 4.68e-06
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-20",
+      "fimo_ncr_pos": "720-734",
+      "overlap_bp": 9,
+      "fimo_pvalue": 6.58e-05
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-7",
+      "fimo_ncr_pos": "711-731",
+      "overlap_bp": 18,
+      "fimo_pvalue": 0.000284
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-9",
+      "fimo_ncr_pos": "701-730",
+      "overlap_bp": 19,
+      "fimo_pvalue": 0.000504
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-20",
+      "fimo_ncr_pos": "711-725",
+      "overlap_bp": 14,
+      "fimo_pvalue": 0.000609
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "710-729",
+      "meme_motif": "MEME-16",
+      "fimo_ncr_pos": "723-752",
+      "overlap_bp": 6,
+      "fimo_pvalue": 0.000956
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "755-773",
+      "meme_motif": "MEME-9",
+      "fimo_ncr_pos": "747-776",
+      "overlap_bp": 18,
+      "fimo_pvalue": 7.5e-19
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "755-773",
+      "meme_motif": "MEME-8",
+      "fimo_ncr_pos": "749-778",
+      "overlap_bp": 18,
+      "fimo_pvalue": 0.000172
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "755-773",
+      "meme_motif": "MEME-5",
+      "fimo_ncr_pos": "750-779",
+      "overlap_bp": 18,
+      "fimo_pvalue": 0.00039
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "775-789",
+      "meme_motif": "MEME-16",
+      "fimo_ncr_pos": "770-799",
+      "overlap_bp": 14,
+      "fimo_pvalue": 3.05e-05
+    },
+    {
+      "reference_accession": "NC_002386.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "775-789",
+      "meme_motif": "MEME-2",
+      "fimo_ncr_pos": "774-803",
+      "overlap_bp": 14,
+      "fimo_pvalue": 0.000205
+    }
+  ],
+  "element_counts": {
+    "CSB-2": 7,
+    "CSB-3": 7
+  },
+  "confidence_distribution": {
+    "medium": 9,
+    "low": 5
+  },
+  "needs_review_count": 5
+}

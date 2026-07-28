@@ -1,0 +1,25 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_026047.1,CSB-1,Elseya branderhorsti,Chelidae,Testudines,,Chordata,Elseya,16170,16200,+,GGTATTAGTTAATTAATGCTTATTAGACATA,0.00019,16.9,l2_hmm,L2,medium,False
+NC_026048.1,CSB-1,Emydura subglobosa,Chelidae,Testudines,,Chordata,Emydura,16176,16206,+,GGTATTATTCAGTTAATGCTTGTTAGACATA,1.7e-06,23.4,l2_hmm,L2,medium,False
+NC_026050.1,CSB-1,Platemys platycephala,Chelidae,Testudines,,Chordata,Platemys,16159,16190,+,GTATTAGCTAGTTCATGCTCGCCGGACATAAA,0.00036,16.0,l2_hmm,L2,medium,False
+NC_030217.1,CSB-1,Elusor macrurus,Chelidae,Testudines,,Chordata,Elusor,16199,16229,+,GGTATTATTCAGTTAATGCTTGTTAGACATA,2e-06,23.2,l2_hmm,L2,medium,False
+NC_035731.1,CSB-1,Pseudemydura umbrina,Chelidae,Testudines,,Chordata,Pseudemydura,16162,16193,+,GGTATTATTCAGTTAATGCTCGTTAGACATAA,9.2e-07,24.2,l2_hmm,L2,medium,False
+NC_035748.1,CSB-1,Myuchelys bellii,Chelidae,Testudines,,Chordata,Myuchelys,16180,16210,+,GGTATTATTCAGTTAATGCTTGTTAGACATA,2.2e-06,23.0,l2_hmm,L2,medium,False
+NC_037384.1,CSB-1,Chelodina mccordi,Chelidae,Testudines,,Chordata,Chelodina,16201,16220,+,TTAATGTTTGTAAGACATAT,0.0085,11.6,l2_hmm,L2,medium,False
+NC_037385.1,CSB-1,Chelodina parkeri,Chelidae,Testudines,,Chordata,Chelodina,16196,16227,+,GGTCTATATCAGTTAATGCTTGTAGCACATAT,0.00016,17.1,l2_hmm,L2,medium,False
+NC_037387.1,CSB-1,Chelodina oblonga,Chelidae,Testudines,,Chordata,Chelodina,16177,16197,+,ATTAATGTTTGTAAGACATAT,0.0039,12.7,l2_hmm,L2,medium,False
+NC_041282.1,CSB-1,Elseya irwini,Chelidae,Testudines,,Chordata,Elseya,16181,16211,+,GGTATTAGTTAATTAATGCTTGTTAGACATA,4.3e-07,25.2,l2_hmm,L2,medium,False
+NC_041283.1,CSB-1,Elseya lavarackorum,Chelidae,Testudines,,Chordata,Elseya,16185,16215,+,GGTGTTAACTAGTTAATGTTTATTAGACATA,0.0046,12.5,l2_hmm,L2,medium,False
+NC_041284.1,CSB-1,Chelodina novaeguineae,Chelidae,Testudines,,Chordata,Chelodina,16197,16215,+,TTAATGTTTGTAAGACATA,0.012,11.1,l2_hmm,L2,medium,False
+NC_041285.1,CSB-1,Chelodina burrungandjii,Chelidae,Testudines,,Chordata,Chelodina,16197,16216,+,TTAATGTTTGTAAGACATAT,0.0086,11.6,l2_hmm,L2,medium,False
+NC_041287.1,CSB-1,Elseya albagula,Chelidae,Testudines,,Chordata,Elseya,16163,16193,+,GGTATTAATTAATTAATGCTTGTTAGACATA,1e-08,30.4,l2_hmm,L2,medium,False
+NC_041288.1,CSB-1,Elseya dentata,Chelidae,Testudines,,Chordata,Elseya,16165,16195,+,GGTATTAATCAATTAATGCTTATTAGACATA,1.2e-05,20.6,l2_hmm,L2,medium,False
+NC_041289.1,CSB-1,Elseya novaeguineae,Chelidae,Testudines,,Chordata,Elseya,16168,16199,+,GGTATTAGTCAGTTAATGCTTATTAGACATAA,0.0013,14.2,l2_hmm,L2,medium,False
+NC_041290.1,CSB-1,Elseya schultzei,Chelidae,Testudines,,Chordata,Elseya,16174,16204,+,GGTATTAGTTAATTAATGCTTGTTAGACATA,4.3e-07,25.2,l2_hmm,L2,medium,False
+NC_041292.1,CSB-1,Chelodina steindachneri,Chelidae,Testudines,,Chordata,Chelodina,16212,16231,+,TTAATGCTTGTAAGACATAT,0.00014,17.3,l2_hmm,L2,medium,False
+NC_041302.1,CSB-1,Emydura macquarii,Chelidae,Testudines,,Chordata,Emydura,16176,16207,+,GGTGTTATTTAGTTAATGCTTGTTAGACATAA,1.3e-07,26.9,l2_hmm,L2,medium,False
+NC_042247.1,CSB-1,Rheodytes leukops,Chelidae,Testudines,,Chordata,Rheodytes,16162,16184,+,TCAGTTAATGCTTGTTAGACATA,6.9e-05,18.3,l2_hmm,L2,medium,False
+NC_042473.1,CSB-1,Emydura victoriae,Chelidae,Testudines,,Chordata,Emydura,16180,16210,+,GGTATTATTCAGTTAATGCTTGTTAGACATA,1.7e-06,23.4,l2_hmm,L2,medium,False
+NC_042474.1,CSB-1,Myuchelys georgesi,Chelidae,Testudines,,Chordata,Myuchelys,16185,16215,+,GGTATTATTCAGTTAATGCTTGTTAGACATA,2.8e-06,22.7,l2_hmm,L2,medium,False
+NC_042475.1,CSB-1,Myuchelys latisternum,Chelidae,Testudines,,Chordata,Myuchelys,16179,16209,+,GGTATTATTCAGTTAATGCTTGTTAGACATA,2.1e-06,23.1,l2_hmm,L2,medium,False
+NC_042476.1,CSB-1,Emydura tanybaraga,Chelidae,Testudines,,Chordata,Emydura,16176,16206,+,GGTATTATTCAGTTAATGCTTGTTAGACATA,1.7e-06,23.4,l2_hmm,L2,medium,False

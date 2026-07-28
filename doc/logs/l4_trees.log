@@ -1,0 +1,341 @@
+=== Chamaeleonidae ===
+=== Colubridae ===
+=== Danionidae ===
+=== Dicroglossidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 12 seqs
+    ✓ ND2: 12 seqs
+    ✓ COX1: 12 seqs
+    ✓ COX2: 12 seqs
+    ✓ ATP8: 12 seqs
+    ✓ ATP6: 12 seqs
+    ✓ COX3: 12 seqs
+    ✓ ND3: 12 seqs
+    ✓ ND4L: 12 seqs
+    ✓ ND4: 12 seqs
+    ✓ ND5: 12 seqs
+    ✓ ND6: 12 seqs
+    ✓ CYTB: 12 seqs
+    ✓ 12S: 12 seqs
+    ✓ 16S: 12 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Chamaeleonidae/Chamaeleonidae.treefile
+=== Dipsadidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 20 seqs
+    ✓ ND2: 20 seqs
+    ✓ COX1: 20 seqs
+    ✓ COX2: 20 seqs
+    ✓ ATP8: 20 seqs
+    ✓ ATP6: 20 seqs
+    ✓ COX3: 20 seqs
+    ✓ ND3: 20 seqs
+    ✓ ND4L: 20 seqs
+    ✓ ND4: 20 seqs
+    ✓ ND5: 20 seqs
+    ✓ ND6: 20 seqs
+    ✓ CYTB: 20 seqs
+    ✓ 12S: 20 seqs
+    ✓ 16S: 20 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Anura/Dicroglossidae/Dicroglossidae.treefile
+=== Elapidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 17 seqs
+    ✓ ND2: 17 seqs
+    ✓ COX1: 17 seqs
+    ✓ COX2: 17 seqs
+    ✓ ATP8: 17 seqs
+    ✓ ATP6: 17 seqs
+    ✓ COX3: 17 seqs
+    ✓ ND3: 17 seqs
+    ✓ ND4L: 17 seqs
+    ✓ ND4: 17 seqs
+    ✓ ND5: 17 seqs
+    ✓ ND6: 17 seqs
+    ✓ CYTB: 17 seqs
+    ✓ 12S: 17 seqs
+    ✓ 16S: 17 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Dipsadidae/Dipsadidae.treefile
+=== Gekkonidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 17 seqs
+    ✓ ND2: 17 seqs
+    ✓ COX1: 17 seqs
+    ✓ COX2: 17 seqs
+    ✓ ATP8: 17 seqs
+    ✓ ATP6: 17 seqs
+    ✓ COX3: 17 seqs
+    ✓ ND3: 17 seqs
+    ✓ ND4L: 17 seqs
+    ✓ ND4: 17 seqs
+    ✓ ND5: 17 seqs
+    ✓ ND6: 17 seqs
+    ✓ CYTB: 16 seqs
+    ✓ 12S: 17 seqs
+    ✓ 16S: 17 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Elapidae/Elapidae.treefile
+=== Iguanidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 40 seqs
+    ✓ ND2: 40 seqs
+    ✓ COX1: 40 seqs
+    ✓ COX2: 40 seqs
+    ✓ ATP8: 40 seqs
+    ✓ ATP6: 40 seqs
+    ✓ COX3: 40 seqs
+    ✓ ND3: 40 seqs
+    ✓ ND4L: 40 seqs
+    ✓ ND4: 40 seqs
+    ✓ ND5: 40 seqs
+    ✓ ND6: 40 seqs
+    ✓ CYTB: 40 seqs
+    ✓ 12S: 40 seqs
+    ✓ 16S: 40 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Cypriniformes/Danionidae/Danionidae.treefile
+=== Lacertidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 40 seqs
+    ✓ ND2: 40 seqs
+    ✓ COX1: 40 seqs
+    ✓ COX2: 40 seqs
+    ✓ ATP8: 40 seqs
+    ✓ ATP6: 40 seqs
+    ✓ COX3: 40 seqs
+    ✓ ND3: 40 seqs
+    ✓ ND4L: 40 seqs
+    ✓ ND4: 40 seqs
+    ✓ ND5: 40 seqs
+    ✓ ND6: 40 seqs
+    ✓ CYTB: 40 seqs
+    ✓ 12S: 40 seqs
+    ✓ 16S: 40 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Colubridae/Colubridae.treefile
+=== Osphronemidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 13 seqs
+    ✓ ND2: 13 seqs
+    ✓ COX1: 13 seqs
+    ✓ COX2: 13 seqs
+    ✓ ATP8: 13 seqs
+    ✓ ATP6: 13 seqs
+    ✓ COX3: 13 seqs
+    ✓ ND3: 13 seqs
+    ✓ ND4L: 13 seqs
+    ✓ ND4: 13 seqs
+    ✓ ND5: 13 seqs
+    ✓ ND6: 13 seqs
+    ✓ CYTB: 13 seqs
+    ✓ 12S: 13 seqs
+    ✓ 16S: 13 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Iguanidae/Iguanidae.treefile
+=== Paralichthyidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 22 seqs
+    ✓ ND2: 22 seqs
+    ✓ COX1: 22 seqs
+    ✓ COX2: 22 seqs
+    ✓ ATP8: 22 seqs
+    ✓ ATP6: 22 seqs
+    ✓ COX3: 22 seqs
+    ✓ ND3: 22 seqs
+    ✓ ND4L: 22 seqs
+    ✓ ND4: 22 seqs
+    ✓ ND5: 22 seqs
+    ✓ ND6: 22 seqs
+    ✓ CYTB: 22 seqs
+    ✓ 12S: 22 seqs
+    ✓ 16S: 22 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Gekkonidae/Gekkonidae.treefile
+=== Pipidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 10 seqs
+    ✓ ND2: 10 seqs
+    ✓ COX1: 10 seqs
+    ✓ COX2: 10 seqs
+    ✓ ATP8: 10 seqs
+    ✓ ATP6: 10 seqs
+    ✓ COX3: 10 seqs
+    ✓ ND3: 10 seqs
+    ✓ ND4L: 10 seqs
+    ✓ ND4: 10 seqs
+    ✓ ND5: 10 seqs
+    ✓ ND6: 10 seqs
+    ✓ CYTB: 10 seqs
+    ✓ 12S: 10 seqs
+    ✓ 16S: 10 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Pleuronectiformes/Paralichthyidae/Paralichthyidae.treefile
+=== Pleuronectidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 15 seqs
+    ✓ ND2: 15 seqs
+    ✓ COX1: 15 seqs
+    ✓ COX2: 15 seqs
+    ✓ ATP8: 15 seqs
+    ✓ ATP6: 15 seqs
+    ✓ COX3: 15 seqs
+    ✓ ND3: 15 seqs
+    ✓ ND4L: 15 seqs
+    ✓ ND4: 15 seqs
+    ✓ ND5: 15 seqs
+    ✓ ND6: 15 seqs
+    ✓ CYTB: 15 seqs
+    ✓ 12S: 15 seqs
+    ✓ 16S: 15 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Anabantiformes/Osphronemidae/Osphronemidae.treefile
+=== Ranidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 37 seqs
+    ✓ ND2: 37 seqs
+    ✓ COX1: 37 seqs
+    ✓ COX2: 37 seqs
+    ✓ ATP8: 37 seqs
+    ✓ ATP6: 37 seqs
+    ✓ COX3: 37 seqs
+    ✓ ND3: 37 seqs
+    ✓ ND4L: 37 seqs
+    ✓ ND4: 37 seqs
+    ✓ ND5: 37 seqs
+    ✓ ND6: 37 seqs
+    ✓ CYTB: 37 seqs
+    ✓ 12S: 37 seqs
+    ✓ 16S: 37 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Pleuronectiformes/Pleuronectidae/Pleuronectidae.treefile
+=== Scincidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 34 seqs
+    ✓ ND2: 34 seqs
+    ✓ COX1: 34 seqs
+    ✓ COX2: 34 seqs
+    ✓ ATP8: 34 seqs
+    ✓ ATP6: 34 seqs
+    ✓ COX3: 34 seqs
+    ✓ ND3: 34 seqs
+    ✓ ND4L: 34 seqs
+    ✓ ND4: 34 seqs
+    ✓ ND5: 34 seqs
+    ✓ ND6: 34 seqs
+    ✓ CYTB: 34 seqs
+    ✓ 12S: 34 seqs
+    ✓ 16S: 34 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Anura/Pipidae/Pipidae.treefile
+=== Trionychidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 40 seqs
+    ✓ ND2: 40 seqs
+    ✓ COX1: 40 seqs
+    ✓ COX2: 40 seqs
+    ✓ ATP8: 40 seqs
+    ✓ ATP6: 40 seqs
+    ✓ COX3: 40 seqs
+    ✓ ND3: 40 seqs
+    ✓ ND4L: 40 seqs
+    ✓ ND4: 40 seqs
+    ✓ ND5: 40 seqs
+    ✓ ND6: 40 seqs
+    ✓ CYTB: 40 seqs
+    ✓ 12S: 40 seqs
+    ✓ 16S: 40 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Lacertidae/Lacertidae.treefile
+=== Viperidae ===
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 40 seqs
+    ✓ ND2: 40 seqs
+    ✓ COX1: 40 seqs
+    ✓ COX2: 40 seqs
+    ✓ ATP8: 40 seqs
+    ✓ ATP6: 40 seqs
+    ✓ COX3: 40 seqs
+    ✓ ND3: 40 seqs
+    ✓ ND4L: 40 seqs
+    ✓ ND4: 40 seqs
+    ✓ ND5: 40 seqs
+    ✓ ND6: 40 seqs
+    ✓ CYTB: 40 seqs
+    ✓ 12S: 40 seqs
+    ✓ 16S: 40 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Anura/Ranidae/Ranidae.treefile
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 19 seqs
+    ✓ ND2: 19 seqs
+    ✓ COX1: 19 seqs
+    ✓ COX2: 19 seqs
+    ✓ ATP8: 19 seqs
+    ✓ ATP6: 19 seqs
+    ✓ COX3: 19 seqs
+    ✓ ND3: 19 seqs
+    ✓ ND4L: 19 seqs
+    ✓ ND4: 19 seqs
+    ✓ ND5: 19 seqs
+    ✓ ND6: 19 seqs
+    ✓ CYTB: 18 seqs
+    ✓ 12S: 19 seqs
+    ✓ 16S: 17 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Scincidae/Scincidae.treefile
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 18 seqs
+    ✓ ND2: 17 seqs
+    ✓ COX1: 18 seqs
+    ✓ COX2: 18 seqs
+    ✓ ATP8: 18 seqs
+    ✓ ATP6: 18 seqs
+    ✓ COX3: 18 seqs
+    ✓ ND3: 18 seqs
+    ✓ ND4L: 18 seqs
+    ✓ ND4: 18 seqs
+    ✓ ND5: 18 seqs
+    ✓ ND6: 18 seqs
+    ✓ CYTB: 18 seqs
+    ✓ 12S: 18 seqs
+    ✓ 16S: 18 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Testudines/Trionychidae/Trionychidae.treefile
+  Extracting genes...
+    Genes found: ['ND1', 'ND2', 'COX1', 'COX2', 'ATP8', 'ATP6', 'COX3', 'ND3', 'ND4L', 'ND4', 'ND5', 'ND6', 'CYTB', '12S', '16S']
+    ✓ ND1: 39 seqs
+    ✓ ND2: 39 seqs
+    ✓ COX1: 39 seqs
+    ✓ COX2: 39 seqs
+    ✓ ATP8: 39 seqs
+    ✓ ATP6: 39 seqs
+    ✓ COX3: 39 seqs
+    ✓ ND3: 39 seqs
+    ✓ ND4L: 39 seqs
+    ✓ ND4: 39 seqs
+    ✓ ND5: 39 seqs
+    ✓ ND6: 38 seqs
+    ✓ CYTB: 39 seqs
+    ✓ 12S: 39 seqs
+    ✓ 16S: 39 seqs
+  Running IQ-TREE...
+    ✓ Tree: /home/zengjl/WorkSpace/NCR_research/tree/Squamata/Viperidae/Viperidae.treefile
+=== ALL DONE ===

@@ -1,0 +1,22 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_022446.1,TAS1,Crossorhombus azureus,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Crossorhombus,14843,14875,+,ATGTAATTTCACCATTCAATTATATCAAGCATT,0.096,6.5,l2_hmm,L2,medium,False
+NC_024947.1,CSB-2,Bothus pantherinus,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Bothus,16592,16609,+,CCCCCCTACCCCCCCTAA,1.1,4.6,l2_hmm,L2,medium,False
+NC_024947.1,CSB-3,Bothus pantherinus,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Bothus,16633,16648,+,AAACCCCCGGAAACAG,0.02,8.8,l2_hmm,L2,medium,False
+NC_024947.1,TAS1,Bothus pantherinus,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Bothus,15953,15975,+,ATATGTATTAACACCATAGGTTT,0.0021,11.8,l2_hmm,L2,medium,False
+NC_024951.1,CSB-2,Laeops lanceolata,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Laeops,15568,15585,+,CCCCCCTACCCCCCCTAA,1.1,4.6,l2_hmm,L2,medium,False
+NC_024951.1,CSB-3,Laeops lanceolata,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Laeops,15610,15629,+,AAACCCCCGGAAACAGGAGA,0.00022,15.0,l2_hmm,L2,medium,False
+NC_024951.1,TAS1,Laeops lanceolata,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Laeops,14773,14838,+,CATCTATGTATTTACACCATTAGTTTATTTTGACCATACAGGGAATATTGAGGTCTAAGACGTACC,0.005,10.6,l2_hmm,L2,medium,False
+NC_030367.1,CSB-1,Lophonectes gallus,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Lophonectes,15695,15707,+,GGTTCTCTTTTTT,0.48,5.3,l2_hmm,L2,medium,False
+NC_030367.1,CSB-3,Lophonectes gallus,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Lophonectes,15959,15973,+,AACCCCCGGAAACAG,0.013,9.4,l2_hmm,L2,medium,False
+NC_033392.1,CSB-2,Chascanopsetta lugubris,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Chascanopsetta,15470,15479,+,CCCCTACCCC,19.0,0.8,l2_hmm,L2,medium,False
+NC_033392.1,TAS1,Chascanopsetta lugubris,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Chascanopsetta,14862,14888,+,TATGTATTATCACCATATAGTGAATTT,0.068,7.0,l2_hmm,L2,medium,False
+NC_044493.1,CSB-2,Psettina iijimae,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Psettina,15449,15466,+,CCCCCCTACCCCCCCTAA,1.1,4.6,l2_hmm,L2,medium,False
+NC_044493.1,CSB-3,Psettina iijimae,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Psettina,15490,15505,+,AAACCCCCGGAAACAG,0.015,9.1,l2_hmm,L2,medium,False
+NC_044493.1,TAS1,Psettina iijimae,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Psettina,14801,14837,+,ATGTAATATCACCATTCAATTATCTCGACCATTCAGG,0.028,8.2,l2_hmm,L2,medium,False
+NC_044494.1,CSB-1,Arnoglossus tenuis,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Arnoglossus,15209,15221,+,GGTTCTCTTTTTT,0.23,6.3,l2_hmm,L2,medium,False
+NC_044494.1,TAS1,Arnoglossus tenuis,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Arnoglossus,14789,14823,+,ATATATGTAATATCACCATTCACTTACTTGGACCA,0.01,9.6,l2_hmm,L2,medium,False
+NC_044725.1,CSB-2,Asterorhombus intermedius,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Asterorhombus,16662,16679,+,CCCCCCTACCCCCCCAAA,0.093,7.9,l2_hmm,L2,medium,False
+NC_044725.1,TAS1,Asterorhombus intermedius,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Asterorhombus,15990,16001,+,GTACATGTATGC,1.8,2.4,l2_hmm,L2,medium,False
+NC_066468.1,CSB-2,Laeops kitaharae,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Laeops,15565,15582,+,CCCCCCTACCCCCCCTAA,1.1,4.6,l2_hmm,L2,medium,False
+NC_066468.1,CSB-3,Laeops kitaharae,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Laeops,15607,15626,+,AAACCCCCGGAAACAGGAGA,0.00022,15.0,l2_hmm,L2,medium,False
+NC_066468.1,TAS1,Laeops kitaharae,Bothidae,Pleuronectiformes,Actinopteri,Chordata,Laeops,14770,14835,+,CATCTATGTATTTACACCATTAGTTTATTTTGACCATACAGGGAATATTGAGGTCTAAGACGTACC,0.0043,10.8,l2_hmm,L2,medium,False

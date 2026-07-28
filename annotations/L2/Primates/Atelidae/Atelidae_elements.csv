@@ -1,0 +1,16 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_019800.1,CSB-1,Ateles belzebuth,Atelidae,Primates,Mammalia,Chordata,Ateles,16200,16219,+,AATGGTCACAGGACATAATA,0.0035,12.3,l2_hmm,L2,medium,False
+NC_027825.1,CSB-1,Alouatta seniculus,Atelidae,Primates,Mammalia,Chordata,Alouatta,16203,16229,+,TTCAGTCAATGGTTACAGGACATAATA,3e-08,28.3,l2_hmm,L2,medium,False
+NC_064185.1,CSB-1,Alouatta caraya,Atelidae,Primates,Mammalia,Chordata,Alouatta,16193,16219,+,TTCAGTCAATGGTTACAGGACATAATA,3e-08,28.3,l2_hmm,L2,medium,False
+NC_064186.1,CSB-1,Alouatta guariba clamitans,Atelidae,Primates,Mammalia,Chordata,Alouatta,16261,16285,+,TTCAGTTAATGGTTACAGGACATAA,8.4e-06,20.6,l2_hmm,L2,medium,False
+NC_064187.1,CSB-1,Alouatta macconnelli,Atelidae,Primates,Mammalia,Chordata,Alouatta,16275,16301,+,TTCAGTCAATGGTTACAGGACATAATA,3e-08,28.3,l2_hmm,L2,medium,False
+NC_064188.1,CSB-1,Alouatta seniculus puruensis,Atelidae,Primates,Mammalia,Chordata,Alouatta,16200,16226,+,TTCAGTCAATGGTTACAGGACATAAAT,1.4e-07,26.2,l2_hmm,L2,medium,False
+NC_064189.1,CSB-1,Alouatta discolor,Atelidae,Primates,Mammalia,Chordata,Alouatta,16262,16286,+,TTCAGTCAATGGTTACAGGACATAA,2.3e-07,25.5,l2_hmm,L2,medium,False
+NC_064190.1,CSB-1,Ateles chamek,Atelidae,Primates,Mammalia,Chordata,Ateles,16175,16194,+,AATGGTTACAGGACATAATA,0.00037,15.4,l2_hmm,L2,medium,False
+NC_064191.1,CSB-1,Ateles paniscus,Atelidae,Primates,Mammalia,Chordata,Ateles,16174,16193,+,AATGGTTACAGGACATAATA,0.00037,15.4,l2_hmm,L2,medium,False
+NC_064192.1,CSB-1,Ateles marginatus,Atelidae,Primates,Mammalia,Chordata,Ateles,16175,16194,+,AATGGTTACAGGACATAATA,0.00037,15.4,l2_hmm,L2,medium,False
+NC_064193.1,CSB-1,Alouatta palliata,Atelidae,Primates,Mammalia,Chordata,Alouatta,16201,16227,+,TTCAGTCAATGGTTACAGGACATAATA,3e-08,28.3,l2_hmm,L2,medium,False
+NC_064194.1,CSB-1,Ateles geoffroyi,Atelidae,Primates,Mammalia,Chordata,Ateles,16204,16223,+,AATGGTTACAGGACATAATA,0.00037,15.4,l2_hmm,L2,medium,False
+NC_064194.1,CSB-2,Ateles geoffroyi,Atelidae,Primates,Mammalia,Chordata,Ateles,16239,16247,+,ATTTTAAAC,4.0,3.6,l2_hmm,L2,medium,False
+NC_064195.1,CSB-1,Alouatta belzebul,Atelidae,Primates,Mammalia,Chordata,Alouatta,16259,16283,+,TTCAGTCAATGGTTACAGGACATAA,2.3e-07,25.5,l2_hmm,L2,medium,False
+NC_064196.1,CSB-1,Alouatta juara,Atelidae,Primates,Mammalia,Chordata,Alouatta,16203,16229,+,TTCAGTCAATGGTTACAGGACATAATA,3e-08,28.3,l2_hmm,L2,medium,False

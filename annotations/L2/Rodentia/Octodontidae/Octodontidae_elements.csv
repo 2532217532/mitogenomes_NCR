@@ -1,0 +1,10 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_020660.1,CSB-3,Spalacopus cyanus,Octodontidae,Rodentia,Mammalia,Chordata,Spalacopus,16632,16648,+,TGCCAAACCCCAAAAAC,0.02,8.7,l2_hmm,L2,medium,False
+NC_020660.1,TAS1,Spalacopus cyanus,Octodontidae,Rodentia,Mammalia,Chordata,Spalacopus,15604,15631,+,GCCCCATGCATATAAGCCAGTACTATTA,0.0009,11.3,l2_hmm,L2,medium,False
+NC_020660.1,TAS2,Spalacopus cyanus,Octodontidae,Rodentia,Mammalia,Chordata,Spalacopus,15646,15698,+,TAAGACATAGCTCTTATAATCCAAGGAAAATCCCAAACAATACGAATATTATT,0.78,2.6,l2_hmm,L2,medium,False
+NC_020661.1,CSB-3,Octodon degus,Octodontidae,Rodentia,Mammalia,Chordata,Octodon,16607,16623,+,TGCCAAACCCCAAAAAC,0.02,8.7,l2_hmm,L2,medium,False
+NC_020661.1,TAS1,Octodon degus,Octodontidae,Rodentia,Mammalia,Chordata,Octodon,15576,15626,+,TATGTTTAATCAACATATAAACCTTAGCCCCATGCATATAAGCCAGTACTA,0.00018,13.5,l2_hmm,L2,medium,False
+NC_020661.1,TAS2,Octodon degus,Octodontidae,Rodentia,Mammalia,Chordata,Octodon,15581,15613,+,TTAATCAACATATAAACCTTAGCCCCATGCATA,0.26,4.1,l2_hmm,L2,medium,False
+NC_020792.1,CSB-3,Tympanoctomys barrerae,Octodontidae,Rodentia,Mammalia,Chordata,Tympanoctomys,16648,16664,+,TGCCAAACCCCAAAAAC,0.02,8.7,l2_hmm,L2,medium,False
+NC_020792.1,TAS1,Tympanoctomys barrerae,Octodontidae,Rodentia,Mammalia,Chordata,Tympanoctomys,15615,15640,+,GCCCCATGCATATAAGCCAGTACTAT,0.0015,10.6,l2_hmm,L2,medium,False
+NC_020792.1,TAS2,Tympanoctomys barrerae,Octodontidae,Rodentia,Mammalia,Chordata,Tympanoctomys,15592,15626,+,GTTTAATCAACATAATAACCCCAGCCCCATGCATA,0.024,7.4,l2_hmm,L2,medium,False

@@ -1,0 +1,76 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_pvalue,fimo_qvalue,struct_valid,annotation_method,annotation_layer,confidence,needs_review
+NC_000860.1,CSB-2,Salvelinus fontinalis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,441,470,+,CTTAAGAAACCAGCCCCTGAAAGCCGAATG,1.5e-18,3.93e-15,True,l3_meme_denovo,L3,low,True
+NC_000860.1,CSB-3,Salvelinus fontinalis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,689,718,+,CAAGTGCATAAAGTCTAATATTCACTTCAC,0.000704,0.175,False,l3_meme_denovo,L3,low,True
+NC_000860.1,conserved,Salvelinus fontinalis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,519,548,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_002646.1,CSB-2,Coregonus lavaretus,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16444,16473,+,TCCTGTCAAACCCCAAAACCAGGAAGTCTC,4.69e-18,1.36e-14,True,l3_meme_denovo,L3,low,True
+NC_002646.1,CSB-3,Coregonus lavaretus,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16323,16352,+,GAATTGCATAATTGATATCAAGTGCATAAG,0.000176,0.0886,False,l3_meme_denovo,L3,low,True
+NC_002646.1,conserved,Coregonus lavaretus,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16172,16201,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_002980.1,CSB-2,Oncorhynchus tshawytscha,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,754,783,+,CGCGGTAAACCCCCCTACCCCCCTACGCTG,2.3e-19,3.81e-15,True,l3_meme_denovo,L3,low,True
+NC_002980.1,CSB-3,Oncorhynchus tshawytscha,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,829,858,+,AATCAGCATGATATTTTTTATATACATTAA,0.000147,0.0811,True,l3_meme_denovo,L3,low,True
+NC_002980.1,conserved,Oncorhynchus tshawytscha,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,345,374,+,GTAGGCATACTCTTATTGATGGTCAGGGGC,7.5e-19,4.09e-15,True,l3_meme_denovo,L3,low,True
+NC_008746.1,CSB-2,Oncorhynchus masou ishikawae,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,784,813,+,TCCTGTTAAACCCCTAAACCAGGAAGTCTC,1.66e-18,1.02e-14,True,l3_meme_denovo,L3,low,True
+NC_008746.1,CSB-3,Oncorhynchus masou ishikawae,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,894,923,+,GTACACTTTCATAATTAAAGTATACATTAA,0.000627,0.175,True,l3_meme_denovo,L3,low,True
+NC_008746.1,conserved,Oncorhynchus masou ishikawae,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,514,543,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_008747.1,CSB-2,Oncorhynchus masou masou,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,784,813,+,TCCTGTTAAACCCCTAAACCAGGAAGTCTC,1.66e-18,1.02e-14,True,l3_meme_denovo,L3,low,True
+NC_008747.1,CSB-3,Oncorhynchus masou masou,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,894,923,+,GTACACTTTCATAATTAAAGTATACATTAA,0.000627,0.175,True,l3_meme_denovo,L3,low,True
+NC_008747.1,conserved,Oncorhynchus masou masou,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,514,543,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_009263.1,CSB-2,Oncorhynchus kisutch,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,742,771,+,CGCGGTAAACCCCCCTACCCCCCTACGCTG,2.3e-19,3.81e-15,True,l3_meme_denovo,L3,low,True
+NC_009263.1,CSB-3,Oncorhynchus kisutch,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,817,846,+,AATCAGCATGATATTTTTTATATACATTAA,0.000147,0.0811,True,l3_meme_denovo,L3,low,True
+NC_009263.1,conserved,Oncorhynchus kisutch,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,515,544,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_017838.1,CSB-2,Oncorhynchus keta,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,16442,16471,+,TCCTGTTAAACCCCTAAACCAGGAAGTCTC,1.66e-18,1.02e-14,True,l3_meme_denovo,L3,low,True
+NC_017838.1,CSB-3,Oncorhynchus keta,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,16552,16581,+,GTATAATTTCATAATTAAAGTATACATTAA,0.000157,0.0852,False,l3_meme_denovo,L3,low,True
+NC_017838.1,conserved,Oncorhynchus keta,Salmonidae,Salmoniformes,Actinopteri,Chordata,Oncorhynchus,16170,16199,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_020761.1,CSB-2,Stenodus leucichthys,Salmonidae,Salmoniformes,Actinopteri,Chordata,Stenodus,16447,16476,+,TCCTGTCAAACCCCGAAACCAGGAAGCCTC,6.14e-17,1.38e-13,True,l3_meme_denovo,L3,low,True
+NC_020761.1,CSB-3,Stenodus leucichthys,Salmonidae,Salmoniformes,Actinopteri,Chordata,Stenodus,16326,16355,+,GAATTGCATAATTGATATCAAGTGCATAAG,0.000176,0.0886,False,l3_meme_denovo,L3,low,True
+NC_020761.1,conserved,Stenodus leucichthys,Salmonidae,Salmoniformes,Actinopteri,Chordata,Stenodus,16174,16203,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_022844.1,CSB-2,Salvelinus leucomaenis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,750,779,+,CGCGGTAAACCCCCCTACCCCCCTACACCG,1.58e-18,7.84e-15,True,l3_meme_denovo,L3,low,True
+NC_022844.1,CSB-3,Salvelinus leucomaenis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,691,720,+,CAAGTGCATAAAGTCTAATATTCACTTCAC,0.000704,0.175,True,l3_meme_denovo,L3,low,True
+NC_022844.1,conserved,Salvelinus leucomaenis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,521,550,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_024032.1,CSB-2,Salmo trutta,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salmo,16409,16438,+,CGCGGTAAACCCCCCTACCCCCCTACGCTG,2.3e-19,3.81e-15,True,l3_meme_denovo,L3,low,True
+NC_024032.1,CSB-3,Salmo trutta,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salmo,16607,16636,-,CTAAATTTTATAACATTTAGCACCGACTCC,9.7e-05,0.0642,True,l3_meme_denovo,L3,low,True
+NC_024032.1,conserved,Salmo trutta,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salmo,16221,16250,+,TTTTTTCCTTTCAGCTTGCATATACAAGTG,2.01e-18,5.44e-15,True,l3_meme_denovo,L3,low,True
+NC_024585.1,CSB-2,Salvelinus curilus,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,749,778,+,CGCGGTAAACCCCCCTACCCCCCTACACCG,1.58e-18,7.84e-15,True,l3_meme_denovo,L3,low,True
+NC_024585.1,CSB-3,Salvelinus curilus,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,843,872,+,ATATTACATTAATAAACTTATGCACTTTAT,0.000406,0.138,False,l3_meme_denovo,L3,low,True
+NC_024585.1,conserved,Salvelinus curilus,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,520,549,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_025576.1,CSB-2,Coregonus peled,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16443,16472,+,TCCTGTCAAACCCCAAAACCAGGAAGTCTC,4.69e-18,1.36e-14,True,l3_meme_denovo,L3,low,True
+NC_025576.1,CSB-3,Coregonus peled,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16322,16351,+,GAATTGCATAATTGATATCAAGTGCATAAG,0.000176,0.0886,False,l3_meme_denovo,L3,low,True
+NC_025576.1,conserved,Coregonus peled,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16172,16201,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_025589.1,CSB-2,Hucho hucho,Salmonidae,Salmoniformes,Actinopteri,Chordata,Hucho,780,809,+,TCCTGTCAAACCCCTAAACCAGGAGGTCTC,2.28e-18,1.25e-14,True,l3_meme_denovo,L3,low,True
+NC_025589.1,CSB-3,Hucho hucho,Salmonidae,Salmoniformes,Actinopteri,Chordata,Hucho,861,890,+,TTATGGCATTTGGCACCGACAACACTGTCA,0.000812,0.471,True,l3_meme_denovo,L3,low,True
+NC_025589.1,conserved,Hucho hucho,Salmonidae,Salmoniformes,Actinopteri,Chordata,Hucho,508,537,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_025648.1,CSB-2,Coregonus ussuriensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16444,16473,+,TCCTGTCAAACCCCAAAACCAGGAAGTCTC,4.69e-18,1.36e-14,True,l3_meme_denovo,L3,low,True
+NC_025648.1,CSB-3,Coregonus ussuriensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16323,16352,+,GAATTGCATAATTGATATCAAGTGCATAAG,0.000176,0.0886,False,l3_meme_denovo,L3,low,True
+NC_025648.1,conserved,Coregonus ussuriensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16174,16203,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_027410.1,CSB-2,Thymallus yaluensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16392,16421,+,CGCGGCAAACCCCCCTACCCCCCTACGCTG,1.12e-18,7.84e-15,True,l3_meme_denovo,L3,low,True
+NC_027410.1,CSB-3,Thymallus yaluensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16449,16478,+,CTAAACCAGGAAGTCTCGATTAGCGCTATA,9.76e-05,0.145,True,l3_meme_denovo,L3,low,True
+NC_027410.1,conserved,Thymallus yaluensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16167,16196,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_028593.1,CSB-2,Coregonus muksun,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16444,16473,+,TCCTGTCAAACCCCAAAACCAGGAAGTCTC,4.69e-18,1.36e-14,True,l3_meme_denovo,L3,low,True
+NC_028593.1,CSB-3,Coregonus muksun,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16323,16352,+,GAATTGCATAATTGATATCAAGTGCATAAG,0.000176,0.0886,False,l3_meme_denovo,L3,low,True
+NC_028593.1,conserved,Coregonus muksun,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16173,16202,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_029877.1,CSB-2,Salvelinus kuznetzovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,748,777,+,CGCGGTAAACCCCCCTACCCCCCTACACCG,1.58e-18,7.84e-15,True,l3_meme_denovo,L3,low,True
+NC_029877.1,CSB-3,Salvelinus kuznetzovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,805,834,+,CTAAACCAGGAGATCTAAAATCAGCATTAA,0.000142,0.0811,True,l3_meme_denovo,L3,low,True
+NC_029877.1,conserved,Salvelinus kuznetzovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,519,548,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_034294.1,CSB-2,Thymallus baicalolenensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,780,809,+,TCCTGTCAAACCCCTAAACCAGGAAGTTTC,3.94e-18,1.36e-14,True,l3_meme_denovo,L3,low,True
+NC_034294.1,CSB-3,Thymallus baicalolenensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,793,822,+,CTAAACCAGGAAGTTTCGATTAGCGCTATA,9.76e-05,0.145,False,l3_meme_denovo,L3,low,True
+NC_034294.1,conserved,Thymallus baicalolenensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,510,539,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_037502.1,CSB-2,Salvelinus malma,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,16453,16482,+,TCCTGTTAAACCCCTAAACCAGGAAGTCCC,2.02e-17,4.98e-14,True,l3_meme_denovo,L3,low,True
+NC_037502.1,CSB-3,Salvelinus malma,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,16582,16611,-,TTAATTTTAAAAAACCTTATAATGCCTGTA,0.00069,0.175,False,l3_meme_denovo,L3,low,True
+NC_037502.1,conserved,Salvelinus malma,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,16180,16209,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_045226.1,CSB-2,Coregonus baicalensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16444,16473,+,TCCTGTCAAACCCCGAAACCAGGAAGTCTC,7.33e-18,1.9e-14,True,l3_meme_denovo,L3,low,True
+NC_045226.1,CSB-3,Coregonus baicalensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16323,16352,+,GAACTGCATAATTGATATCAAGTGCATAAG,0.000176,0.0886,False,l3_meme_denovo,L3,low,True
+NC_045226.1,conserved,Coregonus baicalensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Coregonus,16211,16240,+,TTTTTTCCTTTCAGCTTGCATATACAAGTG,2.01e-18,5.44e-15,True,l3_meme_denovo,L3,low,True
+NC_046709.1,CSB-2,Salvethymus svetovidovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvethymus,16410,16439,+,CGCGGTAAACCCCCCTACCCCCCTACACCG,1.58e-18,7.84e-15,True,l3_meme_denovo,L3,low,True
+NC_046709.1,CSB-3,Salvethymus svetovidovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvethymus,16503,16532,-,TATATTACATTAATAAACTTAATGCACTTT,0.000208,0.0913,False,l3_meme_denovo,L3,low,True
+NC_046709.1,conserved,Salvethymus svetovidovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvethymus,16220,16249,+,TTTTTTCCTTTCAGCTTGCATATACAAGTG,2.01e-18,5.44e-15,True,l3_meme_denovo,L3,low,True
+NC_056306.1,CSB-2,Thymallus baicalensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16439,16468,+,TCCTGTCAAACCCCTAAACCAGGAAGTTTC,3.94e-18,1.36e-14,True,l3_meme_denovo,L3,low,True
+NC_056306.1,CSB-3,Thymallus baicalensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16283,16312,-,CTGATGTTGAATGTTGTAATGATATTATAT,0.000202,0.0913,False,l3_meme_denovo,L3,low,True
+NC_056306.1,conserved,Thymallus baicalensis,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16167,16196,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_056308.1,CSB-2,Thymallus nikolskyi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16438,16467,+,TCCTGTCAAACCCCTAAACCAGGAAGTTTC,3.94e-18,1.36e-14,True,l3_meme_denovo,L3,low,True
+NC_056308.1,CSB-3,Thymallus nikolskyi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16283,16312,-,CTGATGTTGAATGTTGAAATGATATTATAT,4.54e-05,0.0409,False,l3_meme_denovo,L3,low,True
+NC_056308.1,conserved,Thymallus nikolskyi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16167,16196,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_056309.1,CSB-2,Thymallus svetovidovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16437,16466,+,TCCTGTCAAACCCCTAAACCAGGAAGTTTC,3.94e-18,1.36e-14,True,l3_meme_denovo,L3,low,True
+NC_056309.1,CSB-3,Thymallus svetovidovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16282,16311,-,CTGATGTTGAATGTTGAAATGATATTATAT,4.54e-05,0.0409,False,l3_meme_denovo,L3,low,True
+NC_056309.1,conserved,Thymallus svetovidovi,Salmonidae,Salmoniformes,Actinopteri,Chordata,Thymallus,16167,16196,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True
+NC_065762.1,CSB-2,Salvelinus drjagini,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,16408,16437,+,CGCGGTAAACCCCCCTACCCCCCTACACCG,1.58e-18,7.84e-15,True,l3_meme_denovo,L3,low,True
+NC_065762.1,CSB-3,Salvelinus drjagini,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,16465,16494,+,CTAAACCAGGAGATCTAAAATCAGCATTAA,0.000142,0.0811,True,l3_meme_denovo,L3,low,True
+NC_065762.1,conserved,Salvelinus drjagini,Salmonidae,Salmoniformes,Actinopteri,Chordata,Salvelinus,16179,16208,+,GCCGGGCGTTCTCTTATATGCATAGGGTTC,6.16e-19,1.46e-15,True,l3_meme_denovo,L3,low,True

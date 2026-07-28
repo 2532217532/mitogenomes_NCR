@@ -1,0 +1,94 @@
+=== [Agamidae] ===
+    MSA 修正: 141/5218 hits (2.7%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 2502/5218 通过
+  📊 摘要:
+=== [Aotidae] ===
+    MSA 修正: 36/485 hits (7.4%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 410/485 通过
+  📊 摘要:
+=== [Colubridae] ===
+    ⚠️ MEME 未捕获的元件类型: {'CSB-3'} (将尝试从 MSA 直接提取)
+    MSA 修正: 89/2996 hits (3.0%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 2829/3019 通过
+  📊 摘要:
+=== [Danionidae] ===
+    MSA 修正: 156/3662 hits (4.3%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 3387/3662 通过
+  📊 摘要:
+=== [Dicroglossidae] ===
+    ⚠️ MEME 未捕获的元件类型: {'CSB-3'} (将尝试从 MSA 直接提取)
+    MSA 修正: 267/4001 hits (6.7%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 3362/4020 通过
+  📊 摘要:
+=== [Eublepharidae] ===
+    MSA 修正: 15/1100 hits (1.4%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 804/1100 通过
+  📊 摘要:
+=== [Gekkonidae] ===
+    MSA 修正: 221/6727 hits (3.3%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 4629/6727 通过
+  📊 摘要:
+=== [Iguanidae] ===
+    MSA 修正: 431/2219 hits (19.4%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 1648/2219 通过
+  📊 摘要:
+=== [Lacertidae] ===
+    MSA 修正: 498/7680 hits (6.5%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 5357/7680 通过
+  📊 摘要:
+=== [Muridae] ===
+    ⚠️ MEME 未捕获的元件类型: {'CSB-3'} (将尝试从 MSA 直接提取)
+    MSA 修正: 455/2123 hits (21.4%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 1503/2142 通过
+  📊 摘要:
+=== [Osphronemidae] ===
+    MSA 修正: 180/2895 hits (6.2%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 2207/2895 通过
+  📊 摘要:
+=== [Paralichthyidae] ===
+    MSA 修正: 74/860 hits (8.6%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 795/860 通过
+  📊 摘要:
+=== [Pipidae] ===
+    MSA 修正: 446/6389 hits (7.0%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 4869/6389 通过
+  📊 摘要:
+=== [Pleuronectidae] ===
+    MSA 修正: 399/2139 hits (18.7%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 1794/2139 通过
+  📊 摘要:
+=== [Ranidae] ===
+    MSA 修正: 1808/7208 hits (25.1%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 4750/7208 通过
+  📊 摘要:
+=== [Scincidae] ===
+    MSA 修正: 119/2937 hits (4.1%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 2470/2937 通过
+  📊 摘要:
+=== [Trionychidae] ===
+    MSA 修正: 201/3621 hits (5.6%)
+  Step 5c: RNAfold 结构验证...
+    结构验证: 2924/3621 通过
+  📊 摘要:
+=== [Viperidae] ===
+    ⚠️ 无 MSA 参考列（参考物种可能在 MSA 中无对应）
+  Step 5c: RNAfold 结构验证...
+    结构验证: 2909/2909 通过
+  ⚠️ 没有生成任何注释
+=== ALL DONE ===

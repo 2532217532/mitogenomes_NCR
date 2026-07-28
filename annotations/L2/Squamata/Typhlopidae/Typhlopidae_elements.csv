@@ -1,0 +1,11 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_010196.1,CSB-1,Indotyphlops braminus,Typhlopidae,Squamata,Lepidosauria,Chordata,Indotyphlops,15706,15796,+,CCCTTTCCAAGGCCGCTGGTTACACCTTCAGGTCCATATCGACGAACTGGAACCATCCCGCTATACTTGCCCTTTCCGAGGCCTATGGTTG,5.1e-08,21.0,l2_hmm,L2,medium,False
+NC_010196.1,CSB-3,Indotyphlops braminus,Typhlopidae,Squamata,Lepidosauria,Chordata,Indotyphlops,16125,16137,+,TTTTTTTAAAAAT,2.4,0.1,l2_hmm,L2,medium,False
+NC_010196.1,TAS1,Indotyphlops braminus,Typhlopidae,Squamata,Lepidosauria,Chordata,Indotyphlops,15199,15237,+,TATGTACTCGTGCATAAATTTATTTACCCCATGTCTATT,0.00015,13.9,l2_hmm,L2,medium,False
+NC_010196.1,TAS2,Indotyphlops braminus,Typhlopidae,Squamata,Lepidosauria,Chordata,Indotyphlops,15207,15238,+,CGTGCATAAATTTATTTACCCCATGTCTATTA,1.8e-05,16.8,l2_hmm,L2,medium,False
+NC_010971.1,CSB-1,Amerotyphlops reticulatus,Typhlopidae,Squamata,Lepidosauria,Chordata,Amerotyphlops,15892,16173,+,CTTTCCAAGGCCGCTGGTTACACTCTCAAGGTCGGCTTAATGTACTGGAACCATCCCTCATTTTCTCACTCTTTCCAAGACCTTTGGTTGCACCCCTTATATGGTACCCGTATCTCATGTTCTGGTCACCCGTTCTCTTCCTCATTTGGTTTGTTTTTAATCTCTTTGCCCTTCGCCATACACCCATATACGCTTGCTTCCCACGTTCATCCACTCCGTACATGTGTATATATCACTAACTAACCAGTAATTGACATTCATTTAATGCTAGAGTACATACCC,1.3e-11,32.8,l2_hmm,L2,medium,False
+NC_010971.1,TAS1,Amerotyphlops reticulatus,Typhlopidae,Squamata,Lepidosauria,Chordata,Amerotyphlops,15390,15433,+,ACTATGTATAATCATACATAAATTTATTTGCCCCATGTCTATTA,0.00052,12.2,l2_hmm,L2,medium,False
+NC_010971.1,TAS2,Amerotyphlops reticulatus,Typhlopidae,Squamata,Lepidosauria,Chordata,Amerotyphlops,15319,15363,+,GTATAATCATACATAAATTTATTTGCCCCATGTCTATTAAGCACG,1.5e-06,20.3,l2_hmm,L2,medium,False
+NC_044967.1,CSB-3,Xerotyphlops vermicularis,Typhlopidae,Squamata,Lepidosauria,Chordata,Xerotyphlops,16129,16175,+,AGAGTTCCTTGAACATCAACCCTTTTTTTCAAGAATTTTTTTCCAAA,0.045,5.6,l2_hmm,L2,medium,False
+NC_044967.1,TAS1,Xerotyphlops vermicularis,Typhlopidae,Squamata,Lepidosauria,Chordata,Xerotyphlops,15247,15281,+,TATGTATATCGTGCATAAATTTATCTACCCCATAC,2e-06,19.9,l2_hmm,L2,medium,False
+NC_044967.1,TAS2,Xerotyphlops vermicularis,Typhlopidae,Squamata,Lepidosauria,Chordata,Xerotyphlops,15248,15286,+,ATGTATATCGTGCATAAATTTATCTACCCCATACTATTA,1.5e-05,17.1,l2_hmm,L2,medium,False

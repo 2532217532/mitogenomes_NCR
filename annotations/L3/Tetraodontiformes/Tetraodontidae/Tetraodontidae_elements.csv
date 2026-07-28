@@ -1,0 +1,97 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_pvalue,fimo_qvalue,struct_valid,annotation_method,annotation_layer,confidence,needs_review
+NC_004299.1,CSB-2,Takifugu rubripes,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16079,16108,+,CATGCCGGGCGTTCTCTCCACAGGGGTCAG,1.13e-18,2.17e-15,True,l3_meme_denovo,L3,low,True
+NC_004299.1,CSB-3,Takifugu rubripes,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16232,16261,+,AGAATTACATTACTGATATCAAGGACATAA,2.98e-18,1.68e-14,False,l3_meme_denovo,L3,low,True
+NC_004299.1,TAS,Takifugu rubripes,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15632,15661,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_004299.1,conserved,Takifugu rubripes,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15880,15909,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_010979.1,CSB-2,Canthigaster rivulata,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Canthigaster,16078,16107,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_010979.1,CSB-3,Canthigaster rivulata,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Canthigaster,16229,16258,+,GAATTACATTAAAGGAAGTCAAGAGCATAA,1.14e-05,0.0129,True,l3_meme_denovo,L3,low,True
+NC_010979.1,TAS,Canthigaster rivulata,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Canthigaster,15630,15659,+,CATATATGTAATATCACCATACATATATAT,5.05e-17,7.95e-14,True,l3_meme_denovo,L3,low,True
+NC_010979.1,conserved,Canthigaster rivulata,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Canthigaster,15878,15907,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_011621.1,CSB-2,Takifugu poecilonotus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16076,16105,+,CATGCCGGGCGTTCTCTCCACAGGGGTCAG,1.13e-18,2.17e-15,False,l3_meme_denovo,L3,low,True
+NC_011621.1,CSB-3,Takifugu poecilonotus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16229,16258,+,AGAATTACATTACTGATATCAAGGACATAA,2.98e-18,1.68e-14,False,l3_meme_denovo,L3,low,True
+NC_011621.1,TAS,Takifugu poecilonotus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15631,15660,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_011621.1,conserved,Takifugu poecilonotus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15877,15906,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_011625.1,CSB-2,Takifugu alboplumbeus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16079,16108,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,True,l3_meme_denovo,L3,low,True
+NC_011625.1,CSB-3,Takifugu alboplumbeus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16231,16260,+,AGAGTTGCATTATTGATATCAAGGACATAA,8.27e-16,1.67e-12,False,l3_meme_denovo,L3,low,True
+NC_011625.1,TAS,Takifugu alboplumbeus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15631,15660,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_011625.1,conserved,Takifugu alboplumbeus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15880,15909,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_011626.1,CSB-2,Takifugu obscurus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16079,16108,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_011626.1,CSB-3,Takifugu obscurus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16231,16260,+,AGAATTACATTATTGATATCAAGGACATAA,1.2e-17,2.83e-14,False,l3_meme_denovo,L3,low,True
+NC_011626.1,TAS,Takifugu obscurus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15632,15661,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_011626.1,conserved,Takifugu obscurus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15880,15909,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_011628.1,CSB-2,Takifugu porphyreus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16079,16108,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_011628.1,CSB-3,Takifugu porphyreus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16232,16261,+,AGAATTACATTACTGATATCAAGGACATAA,2.98e-18,1.68e-14,True,l3_meme_denovo,L3,low,True
+NC_011628.1,TAS,Takifugu porphyreus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15631,15660,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_011628.1,conserved,Takifugu porphyreus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15880,15909,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_011632.1,CSB-2,Takifugu xanthopterus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16076,16105,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_011632.1,CSB-3,Takifugu xanthopterus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16228,16257,+,AGAATTACATTACTGATATCAAGGACATAA,2.98e-18,1.68e-14,True,l3_meme_denovo,L3,low,True
+NC_011632.1,TAS,Takifugu xanthopterus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15630,15659,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_011632.1,conserved,Takifugu xanthopterus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15877,15906,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_011634.1,CSB-2,Takifugu oblongus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16078,16107,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_011634.1,CSB-3,Takifugu oblongus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16231,16260,+,AGAATTACATTACTGATATCAAGGACATAA,2.98e-18,1.68e-14,True,l3_meme_denovo,L3,low,True
+NC_011634.1,TAS,Takifugu oblongus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15631,15660,+,CATATATGTATTATCCCCATTCATACATAT,9.53e-17,1.35e-13,True,l3_meme_denovo,L3,low,True
+NC_011634.1,conserved,Takifugu oblongus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15879,15908,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_013087.1,CSB-2,Takifugu fasciatus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16079,16108,+,CATGCCGAGCGTTCTCTCCACAGGGGTCAG,6.21e-19,1.4e-15,True,l3_meme_denovo,L3,low,True
+NC_013087.1,CSB-3,Takifugu fasciatus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16230,16259,+,AGAATTACATTATTGATATCAAGGACATAA,1.2e-17,2.83e-14,True,l3_meme_denovo,L3,low,True
+NC_013087.1,TAS,Takifugu fasciatus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15632,15661,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_013087.1,conserved,Takifugu fasciatus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15880,15909,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_015340.1,CSB-2,Lagocephalus sceleratus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Lagocephalus,16084,16113,+,CATGCCGAGCATTCTCTCCACAGGGATCAG,4.3e-17,7.16e-14,True,l3_meme_denovo,L3,low,True
+NC_015340.1,CSB-3,Lagocephalus sceleratus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Lagocephalus,16232,16261,+,AGAAATACATAAATGATATATCGTACATAC,2.37e-11,3.17e-08,False,l3_meme_denovo,L3,low,True
+NC_015340.1,TAS,Lagocephalus sceleratus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Lagocephalus,15663,15692,+,CATATATGTATTATCACCATACATTTATAT,5.49e-17,8.19e-14,True,l3_meme_denovo,L3,low,True
+NC_015340.1,conserved,Lagocephalus sceleratus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Lagocephalus,15885,15914,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_015344.1,CSB-2,Sphoeroides annulatus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Sphoeroides,16086,16115,+,CATGCCGAGCGTTCTTTCCACAGGGGTCAG,5.4e-18,9.4e-15,False,l3_meme_denovo,L3,low,True
+NC_015344.1,CSB-3,Sphoeroides annulatus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Sphoeroides,16236,16265,+,AGAATTGCATAACTGATATCAAGAGCATAA,1.56e-16,3.39e-13,True,l3_meme_denovo,L3,low,True
+NC_015344.1,TAS,Sphoeroides annulatus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Sphoeroides,15639,15668,+,CATATATGTATTATCACCATACATATATAT,1.61e-17,2.68e-14,True,l3_meme_denovo,L3,low,True
+NC_015344.1,conserved,Sphoeroides annulatus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Sphoeroides,15887,15916,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_015346.1,CSB-2,Sphoeroides testudineus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Sphoeroides,16083,16112,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_015346.1,CSB-3,Sphoeroides testudineus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Sphoeroides,16234,16263,+,AGAATTGCATAACTGATGTCAAGAGCATAA,2.83e-15,5.31e-12,True,l3_meme_denovo,L3,low,True
+NC_015346.1,TAS,Sphoeroides testudineus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Sphoeroides,15637,15666,+,CATATATGTATTATCACCATACATATATAT,1.61e-17,2.68e-14,True,l3_meme_denovo,L3,low,True
+NC_015346.1,conserved,Sphoeroides testudineus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Sphoeroides,15884,15913,+,TGTAGTAAGAACCGACCATCAGTTGATTCC,2.47e-18,3.69e-15,True,l3_meme_denovo,L3,low,True
+NC_015347.1,CSB-2,Tetractenos glaber,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetractenos,16032,16061,+,TTCCTGGCATTTGGTTCCTACTTCAGGGCC,6.16e-19,1.07e-15,True,l3_meme_denovo,L3,low,True
+NC_015347.1,CSB-3,Tetractenos glaber,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetractenos,16291,16320,+,AGAATTACATAACTGATATCAAGGACATAA,5.96e-18,2.8e-14,False,l3_meme_denovo,L3,low,True
+NC_015347.1,TAS,Tetractenos glaber,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetractenos,15652,15681,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_015347.1,conserved,Tetractenos glaber,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetractenos,15943,15972,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_015348.1,CSB-2,Auriglobus modestus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Auriglobus,16503,16532,+,CATGCCGAGCGTTCTCTCCACAGGGGTCAG,6.21e-19,1.4e-15,False,l3_meme_denovo,L3,low,True
+NC_015348.1,CSB-3,Auriglobus modestus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Auriglobus,16654,16683,+,AGAATTGCATAACTCGTATTCAAGAGCATA,8.46e-05,0.0555,True,l3_meme_denovo,L3,low,True
+NC_015348.1,TAS,Auriglobus modestus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Auriglobus,16055,16084,+,GGTATATGTATTATCACCATACACTTATAT,3.22e-14,3.38e-11,False,l3_meme_denovo,L3,low,True
+NC_015348.1,conserved,Auriglobus modestus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Auriglobus,16304,16333,+,TGTAGTAAGAACCGACCATCAGTTGATTCC,2.47e-18,3.69e-15,True,l3_meme_denovo,L3,low,True
+NC_015352.1,CSB-2,Carinotetraodon salivator,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Carinotetraodon,16068,16097,+,CATGCCGGGCGTTCTCTCCACAGGGGTCAG,1.13e-18,2.17e-15,True,l3_meme_denovo,L3,low,True
+NC_015352.1,CSB-3,Carinotetraodon salivator,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Carinotetraodon,16218,16247,+,AGAATAACATAAGTGATATCAAGTACATAA,7.96e-15,1.32e-11,True,l3_meme_denovo,L3,low,True
+NC_015352.1,TAS,Carinotetraodon salivator,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Carinotetraodon,15624,15653,+,CATATATGTATTATCACCATGAATATATAT,2.59e-16,3.34e-13,True,l3_meme_denovo,L3,low,True
+NC_015352.1,conserved,Carinotetraodon salivator,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Carinotetraodon,15869,15898,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_015361.1,CSB-2,Tetraodon miurus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,16097,16126,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_015361.1,CSB-3,Tetraodon miurus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,16247,16276,+,AAAATTGCATAACATATATCAAGAGCATAA,2.84e-14,4.45e-11,True,l3_meme_denovo,L3,low,True
+NC_015361.1,TAS,Tetraodon miurus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,15650,15679,+,CATATATGTAATATCACCATATATTTATGT,7.51e-15,8.19e-12,True,l3_meme_denovo,L3,low,True
+NC_015361.1,conserved,Tetraodon miurus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,15898,15927,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_015363.1,CSB-2,Tetraodon mbu,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,16142,16171,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_015363.1,CSB-3,Tetraodon mbu,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,16291,16320,+,GAAACTGCATAAGATATATCAAGAGCATAA,8.87e-13,1.25e-09,True,l3_meme_denovo,L3,low,True
+NC_015363.1,TAS,Tetraodon mbu,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,15693,15722,+,CATATATGTAATATCACCATATATTTATAT,1.07e-15,1.27e-12,True,l3_meme_denovo,L3,low,True
+NC_015363.1,conserved,Tetraodon mbu,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,15943,15972,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_015369.1,CSB-2,Chelonodontops pleurospilus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Chelonodontops,16102,16131,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,True,l3_meme_denovo,L3,low,True
+NC_015369.1,CSB-3,Chelonodontops pleurospilus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Chelonodontops,16252,16281,+,GAAACTGCATAACATATATCAAGAGCATAA,4.26e-13,6.32e-10,False,l3_meme_denovo,L3,low,True
+NC_015369.1,TAS,Chelonodontops pleurospilus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Chelonodontops,15655,15684,+,CATATATGTAATATCACCATGAATATATAT,6.3e-16,7.77e-13,True,l3_meme_denovo,L3,low,True
+NC_015369.1,conserved,Chelonodontops pleurospilus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Chelonodontops,15903,15932,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_024199.1,CSB-2,Takifugu flavidus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16083,16112,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_024199.1,CSB-3,Takifugu flavidus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16236,16265,+,AGAATTACATTATTGATATCAAGGACATAA,1.2e-17,2.83e-14,True,l3_meme_denovo,L3,low,True
+NC_024199.1,TAS,Takifugu flavidus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15636,15665,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_024199.1,conserved,Takifugu flavidus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15884,15913,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_026194.2,CSB-2,Lagocephalus spadiceus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Lagocephalus,16026,16055,+,TTCCTGGCATTTGGTTCCTACTTCAGGGCC,6.16e-19,1.07e-15,True,l3_meme_denovo,L3,low,True
+NC_026194.2,CSB-3,Lagocephalus spadiceus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Lagocephalus,16283,16312,+,AGAATTGCATAAGTGAGATCAAGAGCATAA,7.48e-15,1.32e-11,False,l3_meme_denovo,L3,low,True
+NC_026194.2,TAS,Lagocephalus spadiceus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Lagocephalus,15694,15723,+,TATATATGTGTTATCACCATACATATATAT,1.79e-15,2.03e-12,True,l3_meme_denovo,L3,low,True
+NC_026194.2,conserved,Lagocephalus spadiceus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Lagocephalus,15933,15962,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_031325.1,CSB-2,Tetraodon nigroviridis,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,16085,16114,+,CATGCCGGGCCTTCACTCCACAGGGGTCAG,7.82e-17,1.25e-13,True,l3_meme_denovo,L3,low,True
+NC_031325.1,CSB-3,Tetraodon nigroviridis,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,16234,16263,+,AAATTGCATGAAGATATATCATGAGCATAA,1.71e-05,0.0179,False,l3_meme_denovo,L3,low,True
+NC_031325.1,TAS,Tetraodon nigroviridis,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,15642,15671,+,CATATATGTAATATCACCATGCATATATAT,1.03e-16,1.38e-13,True,l3_meme_denovo,L3,low,True
+NC_031325.1,conserved,Tetraodon nigroviridis,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Tetraodon,15885,15914,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_034005.1,CSB-2,Takifugu rubripes x Takifugu flavidus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16079,16108,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_034005.1,CSB-3,Takifugu rubripes x Takifugu flavidus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16232,16261,+,AGAATTACATTATTGATATCAAGGACATAA,1.2e-17,2.83e-14,True,l3_meme_denovo,L3,low,True
+NC_034005.1,TAS,Takifugu rubripes x Takifugu flavidus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15632,15661,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_034005.1,conserved,Takifugu rubripes x Takifugu flavidus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15880,15909,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_043900.1,CSB-2,Takifugu obscurus x Takifugu rubripes,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16079,16108,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_043900.1,CSB-3,Takifugu obscurus x Takifugu rubripes,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16229,16258,+,AGAATTACATTATTGATATCAAGGACATAA,1.2e-17,2.83e-14,True,l3_meme_denovo,L3,low,True
+NC_043900.1,TAS,Takifugu obscurus x Takifugu rubripes,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15632,15661,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_043900.1,conserved,Takifugu obscurus x Takifugu rubripes,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15880,15909,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True
+NC_063510.1,CSB-2,Takifugu pseudommus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16080,16109,+,CATGCCGAGCGTTCTCTCCACGGGGGTCAG,2.8e-19,7.67e-16,False,l3_meme_denovo,L3,low,True
+NC_063510.1,CSB-3,Takifugu pseudommus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,16233,16262,+,AGAATTACATTATTGATATCAAGGACATAA,1.2e-17,2.83e-14,False,l3_meme_denovo,L3,low,True
+NC_063510.1,TAS,Takifugu pseudommus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15633,15662,+,CATATATGTATTATCCCCATTCATATATAT,3.63e-18,6.86e-15,True,l3_meme_denovo,L3,low,True
+NC_063510.1,conserved,Takifugu pseudommus,Tetraodontidae,Tetraodontiformes,Actinopteri,Chordata,Takifugu,15881,15910,+,TGTAGTAAGAACCGACCATCAGTTGATTTC,1.35e-18,2.21e-15,True,l3_meme_denovo,L3,low,True

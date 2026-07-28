@@ -1,0 +1,4 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_002765.1,CSB-1,Nycticebus coucang,Lorisidae,Primates,Mammalia,Chordata,Nycticebus,16202,16225,+,TCAGTTAATGCTTTCAGGACATAA,8.6e-06,19.3,l2_hmm,L2,medium,False
+NC_033381.1,CSB-1,Xanthonycticebus pygmaeus,Lorisidae,Primates,Mammalia,Chordata,Xanthonycticebus,16210,16226,+,AATGGTTTCAGGACATA,8.5e-05,16.2,l2_hmm,L2,medium,False
+NC_040292.1,CSB-1,Nycticebus coucang insularis,Lorisidae,Primates,Mammalia,Chordata,Nycticebus,16203,16225,+,TCAGTTAATGCTTTCAGGACATA,4.3e-05,17.1,l2_hmm,L2,medium,False

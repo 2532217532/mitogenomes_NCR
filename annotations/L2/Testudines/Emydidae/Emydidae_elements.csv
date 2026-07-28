@@ -1,0 +1,28 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_002073.3,CSB-1,Chrysemys picta,Emydidae,Testudines,,Chordata,Chrysemys,16414,16447,+,GGTATTATTTAATTAATGCTAGTAGGACATAAAA,2.1e-09,31.2,l2_hmm,L2,medium,False
+NC_002073.3,CSB-2,Chrysemys picta,Emydidae,Testudines,,Chordata,Chrysemys,16511,16534,+,CTAAACCCCCCTACCCCCCATAAA,1.6e-05,18.9,l2_hmm,L2,medium,False
+NC_002073.3,CSB-3,Chrysemys picta,Emydidae,Testudines,,Chordata,Chrysemys,16567,16586,+,TCGTCAAACCCCTAAATCCG,0.0002,15.7,l2_hmm,L2,medium,False
+NC_011573.1,CSB-1,Trachemys scripta,Emydidae,Testudines,,Chordata,Trachemys,16497,16530,+,GGTATTATTTAATTAATGCTAGTAGGACATAAAA,2.1e-09,31.2,l2_hmm,L2,medium,False
+NC_011573.1,CSB-2,Trachemys scripta,Emydidae,Testudines,,Chordata,Trachemys,16594,16617,+,CTAAACCCCCCTACCCCCCATATA,2.4e-05,18.3,l2_hmm,L2,medium,False
+NC_011573.1,CSB-3,Trachemys scripta,Emydidae,Testudines,,Chordata,Trachemys,16650,16669,+,TCGTCAAACCCCTAAATCCG,0.0002,15.7,l2_hmm,L2,medium,False
+NC_023890.1,CSB-1,Chrysemys picta bellii,Emydidae,Testudines,,Chordata,Chrysemys,16418,16451,+,GGTATTATTTAATTAATGCTAGTAGGACATAAAA,2.1e-09,31.2,l2_hmm,L2,medium,False
+NC_023890.1,CSB-2,Chrysemys picta bellii,Emydidae,Testudines,,Chordata,Chrysemys,16515,16538,+,CTAAACCCCCCTACCCCCCATAAA,1.6e-05,18.9,l2_hmm,L2,medium,False
+NC_023890.1,CSB-3,Chrysemys picta bellii,Emydidae,Testudines,,Chordata,Chrysemys,16571,16590,+,TCGTCAAACCCCTAAATCCG,0.0002,15.7,l2_hmm,L2,medium,False
+NC_031300.1,CSB-1,Malaclemys terrapin terrapin,Emydidae,Testudines,,Chordata,Malaclemys,11162,11195,+,GGTATTATTTAATTAATGCTAGTAGGACATAAAA,2.1e-09,31.2,l2_hmm,L2,medium,False
+NC_031300.1,CSB-2,Malaclemys terrapin terrapin,Emydidae,Testudines,,Chordata,Malaclemys,11259,11282,+,CTAAACCCCCCTACCCCCCATAAA,1.6e-05,18.9,l2_hmm,L2,medium,False
+NC_031300.1,CSB-3,Malaclemys terrapin terrapin,Emydidae,Testudines,,Chordata,Malaclemys,11315,11334,+,TCGTCAAACCCCTAAATCCG,0.0002,15.7,l2_hmm,L2,medium,False
+NC_063095.1,CSB-1,Pseudemys concinna,Emydidae,Testudines,,Chordata,Pseudemys,16435,16468,+,GGTATTATTTAATTAATGCTAGTAGGACATAAAA,2.1e-09,31.2,l2_hmm,L2,medium,False
+NC_063095.1,CSB-2,Pseudemys concinna,Emydidae,Testudines,,Chordata,Pseudemys,16531,16556,+,CTAAACCCCCCTACCCCCCATAAAAC,4.9e-06,20.5,l2_hmm,L2,medium,False
+NC_063095.1,CSB-3,Pseudemys concinna,Emydidae,Testudines,,Chordata,Pseudemys,16588,16604,+,GTCAAACCCCTAAATCC,0.017,9.7,l2_hmm,L2,medium,False
+NC_063096.1,CSB-1,Pseudemys peninsularis,Emydidae,Testudines,,Chordata,Pseudemys,16440,16473,+,GGTATTATTTAATTAATGCTAGTAGGACATAAAA,2.1e-09,31.2,l2_hmm,L2,medium,False
+NC_063096.1,CSB-2,Pseudemys peninsularis,Emydidae,Testudines,,Chordata,Pseudemys,16536,16561,+,CTAAACCCCCCTACCCCCCATAAAAC,4.9e-06,20.5,l2_hmm,L2,medium,False
+NC_063096.1,CSB-3,Pseudemys peninsularis,Emydidae,Testudines,,Chordata,Pseudemys,16593,16609,+,GTCAAACCCCTAAATCC,0.017,9.7,l2_hmm,L2,medium,False
+NC_069631.1,CSB-1,Terrapene carolina,Emydidae,Testudines,,Chordata,Terrapene,16490,16521,+,GGTATTATTTAATTAATGCTTGTAAGACATAT,2.8e-08,27.6,l2_hmm,L2,medium,False
+NC_069631.1,CSB-2,Terrapene carolina,Emydidae,Testudines,,Chordata,Terrapene,16586,16611,+,CTAAACCCCCCTACCCCCCATAAAAC,4.9e-06,20.5,l2_hmm,L2,medium,False
+NC_069631.1,CSB-3,Terrapene carolina,Emydidae,Testudines,,Chordata,Terrapene,16641,16660,+,TCGTCAAACCCCTAAATCCG,0.0002,15.7,l2_hmm,L2,medium,False
+NC_071766.1,CSB-1,Graptemys ouachitensis,Emydidae,Testudines,,Chordata,Graptemys,16401,16434,+,GGTATTATTTAATTAATGCTAGTAGGACATAAAA,2.1e-09,31.2,l2_hmm,L2,medium,False
+NC_071766.1,CSB-2,Graptemys ouachitensis,Emydidae,Testudines,,Chordata,Graptemys,16498,16521,+,CTAAACCCCCCTACCCCCCATAAA,1.6e-05,18.9,l2_hmm,L2,medium,False
+NC_071766.1,CSB-3,Graptemys ouachitensis,Emydidae,Testudines,,Chordata,Graptemys,16554,16573,+,TCGTCAAACCCCTAAATCCG,0.0002,15.7,l2_hmm,L2,medium,False
+NC_082232.1,CSB-1,Chrysemys dorsalis,Emydidae,Testudines,,Chordata,Chrysemys,16773,16806,+,GGTATTATTTAATTAATGCTAGTAGGACATAAAA,2.1e-09,31.2,l2_hmm,L2,medium,False
+NC_082232.1,CSB-2,Chrysemys dorsalis,Emydidae,Testudines,,Chordata,Chrysemys,16870,16893,+,CTAAACCCCCCTACCCCCCATAAA,1.6e-05,18.9,l2_hmm,L2,medium,False
+NC_082232.1,CSB-3,Chrysemys dorsalis,Emydidae,Testudines,,Chordata,Chrysemys,16926,16945,+,TCGTCAAACCCCTAAATCCG,0.0002,15.7,l2_hmm,L2,medium,False

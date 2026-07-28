@@ -1,0 +1,52 @@
+{
+  "run_id": "L2v2_Dipodidae_20260727_082549",
+  "family": "Dipodidae",
+  "order": "Rodentia",
+  "timestamp": "2026-07-27T08:27:57.043718",
+  "ref_mode": "order",
+  "n_order_ref_species": 2,
+  "n_order_ref_annotations": 10,
+  "meme_params": {
+    "nmotifs": 15,
+    "minw": 6,
+    "maxw": 30,
+    "mod": "zoops",
+    "dna": true
+  },
+  "n_species_total": 10,
+  "n_species_with_ncr": 10,
+  "n_annotated_species": 12,
+  "n_annotated_elements": 53,
+  "motif_to_element": {
+    "MEME-6": "TAS2",
+    "MEME-9": "TAS1",
+    "MEME-4": "TAS1",
+    "MEME-14": "TAS1",
+    "MEME-7": "CSB-2",
+    "MEME-5": "TAS2",
+    "MEME-12": "CSB-1",
+    "MEME-11": "CSB-2",
+    "MEME-15": "CSB-3",
+    "MEME-1": "conserved",
+    "MEME-2": "conserved",
+    "MEME-3": "conserved",
+    "MEME-8": "conserved",
+    "MEME-10": "conserved",
+    "MEME-13": "conserved",
+    "CSB-MEME-1": "conserved",
+    "CSB-MEME-2": "conserved",
+    "CSB-MEME-3": "conserved",
+    "CSB-MEME-4": "conserved",
+    "CSB-MEME-5": "conserved",
+    "CSB-MEME-6": "conserved",
+    "CSB-MEME-7": "conserved",
+    "CSB-MEME-8": "conserved"
+  },
+  "element_counts": {
+    "CSB-1": 8,
+    "CSB-2": 12,
+    "CSB-3": 9,
+    "TAS1": 12,
+    "TAS2": 12
+  }
+}

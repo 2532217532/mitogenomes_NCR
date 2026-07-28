@@ -1,0 +1,351 @@
+=== [GROUP1] Processing Muridae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Muridae
+============================================================
+  总物种: 134, 有D-loop: 128, 有参考: 2
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 21 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 10 条参考注释
+    TAS元件: ['TAS1', 'TAS2']
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 2123 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 15 个 motif→元件映射:
+      MEME-1 → CSB-1 (E=1.5e-238)
+      MEME-10 → TAS2 (E=1.9e-156)
+      MEME-11 → TAS1 (E=2.8e-117)
+      MEME-12 → TAS2 (E=7.1e-101)
+      MEME-13 → CSB-1 (E=7.5e-100)
+      MEME-14 → CSB-2 (E=1.0e-96)
+      MEME-15 → TAS1 (E=2.7e-96)
+      MEME-16 → CSB-1 (E=1.7e-85)
+      MEME-17 → TAS1 (E=5.8e-58)
+      MEME-19 → TAS2 (E=2.8e-39)
+      MEME-20 → TAS1 (E=3.2e-39)
+      MEME-5 → TAS2 (E=2.7e-175)
+      MEME-7 → CSB-2 (E=4.0e-171)
+      MEME-8 → CSB-2 (E=6.0e-171)
+      MEME-9 → TAS1 (E=1.5e-156)
+    ⚠️ MEME 未捕获的元件类型: {'CSB-3'} (将尝试从 MSA 直接提取)
+  Step 5b: MSA 边界修正...
+    MSA: 21 seqs, 1124 columns
+    MSA ref columns TAS1: raw [77, 139], padded+2 [75, 141] (from 2 ref: ['NC_005089.1', 'NC_012387.1'])
+    MSA ref columns TAS2: raw [145, 194], padded+2 [143, 196] (from 2 ref: ['NC_005089.1', 'NC_012387.1'])
+    MSA ref columns CSB-1: raw [751, 790], padded+2 [749, 792] (from 2 ref: ['NC_005089.1', 'NC_012387.1'])
+    MSA ref columns CSB-2: raw [845, 861], padded+2 [843, 863] (from 2 ref: ['NC_005089.1', 'NC_012387.1'])
+    MSA ref columns CSB-3: raw [880, 897], padded+2 [878, 899] (from 2 ref: ['NC_005089.1', 'NC_012387.1'])
+    MSA 修正: 455/2123 hits (21.4%)
+    MSA 直接提取: 19 hits for {'CSB-3'}
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Muridae/Muridae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Muridae/Muridae_run_info.json
+
+  📊 摘要:
+    注释物种数: 21
+    注释元件数: 103
+      CSB-1: 21 hits, 21 species
+      CSB-2: 21 hits, 21 species
+      CSB-3: 19 hits, 19 species
+      TAS1: 21 hits, 21 species
+      TAS2: 21 hits, 21 species
+    置信度: high=58, medium=6, low=39
+    需人工复核: 39
+=== [GROUP1] Done Muridae (exit: 0) ===
+=== [GROUP1] Processing Colubridae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Colubridae
+============================================================
+  总物种: 41, 有D-loop: 20, 有参考: 1
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 25 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 6 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 2996 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 9 个 motif→元件映射:
+      MEME-11 → CSB-1 (E=1.8e-207)
+      MEME-12 → CSB-2 (E=5.2e-187)
+      MEME-13 → CSB-1 (E=1.1e-174)
+      MEME-14 → CSB-1 (E=1.0e-164)
+      MEME-18 → CSB-1 (E=1.4e-109)
+      MEME-4 → CSB-1 (E=5.8e-268)
+      MEME-6 → CSB-2 (E=7.6e-260)
+      MEME-8 → CSB-2 (E=7.2e-226)
+      MEME-9 → CSB-1 (E=6.9e-230)
+    ⚠️ MEME 未捕获的元件类型: {'CSB-3'} (将尝试从 MSA 直接提取)
+  Step 5b: MSA 边界修正...
+    MSA: 25 seqs, 2140 columns
+    MSA ref columns CSB-1: raw [806, 1863], padded+2 [804, 1865] (from 2 ref: ['NC_001945.1', 'NC_001945.1'])
+    MSA ref columns CSB-2: raw [954, 1863], padded+2 [952, 1865] (from 2 ref: ['NC_001945.1', 'NC_001945.1'])
+    MSA ref columns CSB-3: raw [970, 1863], padded+2 [968, 1865] (from 2 ref: ['NC_001945.1', 'NC_001945.1'])
+    MSA 修正: 373/2996 hits (12.4%)
+    MSA 直接提取: 19 hits for {'CSB-3'}
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Colubridae/Colubridae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Colubridae/Colubridae_run_info.json
+
+  📊 摘要:
+    注释物种数: 25
+    注释元件数: 69
+      CSB-1: 25 hits, 25 species
+      CSB-2: 25 hits, 25 species
+      CSB-3: 19 hits, 19 species
+    置信度: high=0, medium=37, low=32
+    需人工复核: 32
+=== [GROUP1] Done Colubridae (exit: 0) ===
+=== [GROUP1] Processing Agamidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Agamidae
+============================================================
+  总物种: 27, 有D-loop: 16, 有参考: 4
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 24 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 5 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 5218 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 20 个 motif→元件映射:
+      MEME-1 → CSB-3 (E=2.0e-115)
+      MEME-10 → CSB-3 (E=4.0e-34)
+      MEME-11 → CSB-1 (E=5.1e-30)
+      MEME-12 → CSB-1 (E=2.9e-32)
+      MEME-13 → CSB-3 (E=9.1e-20)
+      MEME-14 → CSB-3 (E=2.8e-19)
+      MEME-15 → CSB-3 (E=2.8e-18)
+      MEME-16 → CSB-1 (E=2.3e-15)
+      MEME-17 → CSB-1 (E=2.0e-16)
+      MEME-18 → CSB-1 (E=2.9e-12)
+      MEME-19 → CSB-1 (E=7.4e-11)
+      MEME-2 → CSB-3 (E=9.7e-101)
+      MEME-20 → CSB-3 (E=3.1e-10)
+      MEME-3 → CSB-1 (E=1.3e-102)
+      MEME-4 → CSB-1 (E=2.1e-86)
+      MEME-5 → CSB-1 (E=1.7e-80)
+      MEME-6 → CSB-3 (E=2.8e-79)
+      MEME-7 → CSB-1 (E=8.0e-64)
+      MEME-8 → CSB-3 (E=1.2e-43)
+      MEME-9 → CSB-3 (E=2.6e-35)
+  Step 5b: MSA 边界修正...
+    MSA: 24 seqs, 3497 columns
+    MSA ref columns CSB-1: raw [0, 3445], padded+2 [0, 3447] (from 4 ref: ['NC_006922.1', 'NC_006922.1', 'NC_009683.1', 'NC_014182.1'])
+    MSA ref columns CSB-3: raw [235, 3496], padded+2 [233, 3498] (from 1 ref: ['NC_014178.1'])
+    MSA 修正: 3039/5218 hits (58.2%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Agamidae/Agamidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Agamidae/Agamidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 24
+    注释元件数: 48
+      CSB-1: 24 hits, 24 species
+      CSB-3: 24 hits, 24 species
+    置信度: high=45, medium=0, low=3
+    需人工复核: 3
+=== [GROUP1] Done Agamidae (exit: 0) ===
+=== [GROUP1] Processing Trionychidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Trionychidae
+============================================================
+  总物种: 18, 有D-loop: 15, 有参考: 2
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 17 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 6 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 3621 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 14 个 motif→元件映射:
+      MEME-11 → CSB-2 (E=1.2e-109)
+      MEME-12 → CSB-1 (E=1.4e-99)
+      MEME-13 → CSB-1 (E=5.9e-96)
+      MEME-14 → CSB-1 (E=4.3e-87)
+      MEME-16 → CSB-1 (E=7.4e-78)
+      MEME-18 → CSB-1 (E=1.1e-72)
+      MEME-2 → CSB-1 (E=7.8e-170)
+      MEME-20 → CSB-1 (E=8.0e-66)
+      MEME-3 → CSB-1 (E=6.6e-165)
+      MEME-4 → CSB-1 (E=5.1e-164)
+      MEME-5 → CSB-3 (E=1.0e-153)
+      MEME-6 → CSB-2 (E=5.7e-119)
+      MEME-7 → CSB-2 (E=9.2e-118)
+      MEME-8 → CSB-1 (E=1.4e-115)
+  Step 5b: MSA 边界修正...
+    MSA: 17 seqs, 3198 columns
+    MSA ref columns CSB-1: raw [1546, 1577], padded+2 [1544, 1579] (from 2 ref: ['NC_002780.1', 'NC_012833.1'])
+    MSA ref columns CSB-2: raw [2082, 2106], padded+2 [2080, 2108] (from 2 ref: ['NC_002780.1', 'NC_012833.1'])
+    MSA ref columns CSB-3: raw [2138, 2153], padded+2 [2136, 2155] (from 2 ref: ['NC_002780.1', 'NC_012833.1'])
+    MSA 修正: 201/3621 hits (5.6%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Trionychidae/Trionychidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Trionychidae/Trionychidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 17
+    注释元件数: 51
+      CSB-1: 17 hits, 17 species
+      CSB-2: 17 hits, 17 species
+      CSB-3: 17 hits, 17 species
+    置信度: high=49, medium=2, low=0
+    需人工复核: 0
+=== [GROUP1] Done Trionychidae (exit: 0) ===
+=== [GROUP1] Processing Iguanidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Iguanidae
+============================================================
+  总物种: 13, 有D-loop: 6, 有参考: 5
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 12 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 15 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 2219 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 16 个 motif→元件映射:
+      MEME-10 → CSB-1 (E=1.7e-70)
+      MEME-11 → CSB-1 (E=5.3e-70)
+      MEME-12 → CSB-1 (E=4.4e-68)
+      MEME-13 → CSB-1 (E=8.9e-61)
+      MEME-14 → CSB-1 (E=7.0e-50)
+      MEME-16 → CSB-3 (E=5.3e-47)
+      MEME-18 → CSB-1 (E=3.6e-38)
+      MEME-19 → CSB-1 (E=4.0e-29)
+      MEME-2 → CSB-1 (E=9.0e-103)
+      MEME-3 → CSB-1 (E=1.6e-100)
+      MEME-4 → CSB-2 (E=1.1e-97)
+      MEME-5 → CSB-3 (E=1.8e-95)
+      MEME-6 → CSB-2 (E=2.0e-84)
+      MEME-7 → CSB-3 (E=5.0e-84)
+      MEME-8 → CSB-2 (E=3.0e-80)
+      MEME-9 → CSB-1 (E=1.0e-73)
+  Step 5b: MSA 边界修正...
+    MSA: 12 seqs, 2695 columns
+    MSA ref columns CSB-1: raw [1674, 2347], padded+2 [1672, 2349] (from 7 ref: ['NC_012827.1', 'NC_012829.1', 'NC_012831.1', 'NC_012834.1', 'NC_012834.1', 'NC_012834.1', 'NC_012836.1'])
+    MSA ref columns CSB-2: raw [2274, 2290], padded+2 [2272, 2292] (from 4 ref: ['NC_012827.1', 'NC_012829.1', 'NC_012831.1', 'NC_012836.1'])
+    MSA ref columns CSB-3: raw [2330, 2347], padded+2 [2328, 2349] (from 4 ref: ['NC_012827.1', 'NC_012829.1', 'NC_012831.1', 'NC_012836.1'])
+    MSA 修正: 431/2219 hits (19.4%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Iguanidae/Iguanidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Iguanidae/Iguanidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 12
+    注释元件数: 36
+      CSB-1: 12 hits, 12 species
+      CSB-2: 12 hits, 12 species
+      CSB-3: 12 hits, 12 species
+    置信度: high=35, medium=1, low=0
+    需人工复核: 0
+=== [GROUP1] Done Iguanidae (exit: 0) ===
+=== [GROUP1] Processing Aotidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Aotidae
+============================================================
+  总物种: 6, 有D-loop: 5, 有参考: 2
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 5 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 6 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 485 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 11 个 motif→元件映射:
+      MEME-1 → CSB-3 (E=2.2e-46)
+      MEME-10 → CSB-2 (E=2.0e-28)
+      MEME-13 → CSB-2 (E=7.6e-26)
+      MEME-14 → CSB-1 (E=5.6e-25)
+      MEME-18 → CSB-2 (E=2.1e-20)
+      MEME-19 → CSB-1 (E=1.5e-19)
+      MEME-2 → CSB-2 (E=4.5e-39)
+      MEME-20 → CSB-2 (E=1.3e-18)
+      MEME-4 → CSB-1 (E=8.9e-37)
+      MEME-6 → CSB-1 (E=7.4e-35)
+      MEME-9 → CSB-1 (E=2.3e-30)
+  Step 5b: MSA 边界修正...
+    MSA: 5 seqs, 1179 columns
+    MSA ref columns CSB-1: raw [830, 853], padded+2 [828, 855] (from 2 ref: ['NC_018115.1', 'NC_018116.1'])
+    MSA ref columns CSB-2: raw [903, 917], padded+2 [901, 919] (from 2 ref: ['NC_018115.1', 'NC_018116.1'])
+    MSA ref columns CSB-3: raw [925, 935], padded+2 [923, 937] (from 2 ref: ['NC_018115.1', 'NC_018116.1'])
+    MSA 修正: 36/485 hits (7.4%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Aotidae/Aotidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Aotidae/Aotidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 5
+    注释元件数: 15
+      CSB-1: 5 hits, 5 species
+      CSB-2: 5 hits, 5 species
+      CSB-3: 5 hits, 5 species
+    置信度: high=5, medium=4, low=6
+    需人工复核: 6
+=== [GROUP1] Done Aotidae (exit: 0) ===
+=== [GROUP1] Processing Pelobatidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Pelobatidae
+============================================================
+  总物种: 3, 有D-loop: 2, 有参考: 1
+  ⚠️ 有 NCR 的物种不足 3 个，跳过
+=== [GROUP1] Done Pelobatidae (exit: 0) ===
+=== [GROUP1] ALL DONE ===

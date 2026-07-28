@@ -1,0 +1,18 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_score,fimo_pvalue,fimo_qvalue,struct_valid,struct_score,annotation_method,annotation_layer,confidence,needs_review
+NC_010300.1,CSB-1,Eulemur mongoz,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16541,16570,+,ATCAATATAATATTAATAATTAACCCCAAC,-27.5203,2.57e-05,0.126,True,1.0,l2_cross_family,L2,medium,False
+NC_010300.1,CSB-2,Eulemur mongoz,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16535,16563,+,AACTTAATCAATATAATATTAATAATTAA,-40.0488,0.000627,0.322,True,1.0,l2_cross_family,L2,medium,False
+NC_010300.1,CSB-3,Eulemur mongoz,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16452,16481,-,ATTATTGGGTTCAGGATTTTGGGGGGGGGG,-20.5285,3.99e-06,0.0422,True,1.0,l2_cross_family,L2,medium,False
+NC_012766.1,CSB-1,Eulemur fulvus fulvus,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16980,17009,+,TCAACGTAATAATTAATAATTAAACCCCAA,-35.0407,0.000113,0.17,True,1.0,l2_cross_family,L2,medium,False
+NC_012766.1,CSB-2,Eulemur fulvus fulvus,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16896,16925,+,CCCTAAAATCCTGAACCCAATAATTACTAG,-37.7967,0.000151,0.333,True,0.8,l2_cross_family,L2,medium,False
+NC_012766.1,CSB-3,Eulemur fulvus fulvus,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16890,16919,-,ATTATTGGGTTCAGGATTTTAGGGGGGGGG,-26.0325,9.61e-06,0.0422,True,0.83,l2_cross_family,L2,medium,False
+NC_012769.1,CSB-1,Eulemur fulvus mayottensis,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16972,17001,+,TCAACGTAATAATTAATAATTAAACCCAAT,-20.0,5.13e-06,0.0782,True,1.0,l2_cross_family,L2,medium,False
+NC_012769.1,CSB-2,Eulemur fulvus mayottensis,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16888,16917,+,CCCTAAAATCCTGAACCCAATAATTACTAG,-37.7967,0.000151,0.333,True,0.8,l2_cross_family,L2,medium,False
+NC_012769.1,CSB-3,Eulemur fulvus mayottensis,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16882,16911,-,ATTATTGGGTTCAGGATTTTAGGGGGGGGG,-26.0325,9.61e-06,0.0422,True,1.0,l2_cross_family,L2,medium,False
+NC_012771.1,CSB-1,Eulemur macaco macaco,Lemuridae,Primates,Mammalia,Chordata,Eulemur,17092,17121,+,TAAAATTAAACACTAATATTTTCACCTAAA,-27.8049,3.13e-05,0.126,True,1.0,l2_cross_family,L2,medium,False
+NC_012771.1,CSB-2,Eulemur macaco macaco,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16902,16930,+,CCCTCCAAAATCCTGAACTCAATATTTAC,-35.9837,0.000226,0.322,True,0.5,l2_cross_family,L2,medium,False
+NC_012771.1,CSB-3,Eulemur macaco macaco,Lemuridae,Primates,Mammalia,Chordata,Eulemur,16898,16927,-,AATATTGAGTTCAGGATTTTGGAGGGGGGG,-36.1382,0.000107,0.156,True,0.5,l2_cross_family,L2,medium,False
+NC_012773.1,CSB-1,Varecia variegata variegata,Lemuridae,Primates,Mammalia,Chordata,Varecia,16542,16571,+,ACATTTAAATACCCAGTTATTTTACGCAAA,-35.0407,0.000113,0.17,True,0.63,l2_cross_family,L2,medium,False
+NC_012773.1,CSB-2,Varecia variegata variegata,Lemuridae,Primates,Mammalia,Chordata,Varecia,16525,16554,+,TACACACACGCACGCATACATTTAAATACC,-28.1789,0.000149,0.17,True,0.93,l2_cross_family,L2,medium,False
+NC_084385.1,CSB-1,Varecia rubra,Lemuridae,Primates,Mammalia,Chordata,Varecia,16578,16607,+,ATATTTATATACCCAGTTATTTTACGCAAA,-35.0407,0.000113,0.17,True,1.0,l2_cross_family,L2,medium,False
+NC_084385.1,CSB-2,Varecia rubra,Lemuridae,Primates,Mammalia,Chordata,Varecia,16407,16435,+,CATATACGCACACGCATATACACGCATAC,-30.8943,0.000105,0.322,True,0.5,l2_cross_family,L2,medium,False
+NC_084385.1,CSB-3,Varecia rubra,Lemuridae,Primates,Mammalia,Chordata,Varecia,16883,16912,-,TGTGCCTGGAGTATGTTTTAAGGATTGTAT,-34.6992,7.01e-05,0.154,True,0.7,l2_cross_family,L2,medium,False

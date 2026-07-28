@@ -1,0 +1,87 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_004695.1,CSB-2,Cobitis striata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16329,16345,+,ACAAACCCCCCTACCCC,2.1,5.5,l2_hmm,L2,medium,False
+NC_004695.1,CSB-3,Cobitis striata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16372,16393,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_008669.1,CSB-2,Acantopsis choirorhynchos,Cobitidae,Cypriniformes,Actinopteri,Chordata,Acantopsis,16357,16375,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_008669.1,CSB-3,Acantopsis choirorhynchos,Cobitidae,Cypriniformes,Actinopteri,Chordata,Acantopsis,16398,16419,+,CTTGTCAAACCCCAAAACCAAG,6.3e-05,19.1,l2_hmm,L2,medium,False
+NC_008675.1,CSB-2,Pangio anguillaris,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16356,16374,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_008675.1,CSB-3,Pangio anguillaris,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16398,16419,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_008678.1,CSB-2,Misgurnus nikolskyi,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16322,16337,+,CAAACCCCCCTACCCC,7.4,3.8,l2_hmm,L2,medium,False
+NC_008678.1,CSB-3,Misgurnus nikolskyi,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16364,16385,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_010649.2,CSB-2,Cobitis choii,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16327,16345,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_010649.2,CSB-3,Cobitis choii,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16369,16390,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_011209.1,CSB-2,Misgurnus anguillicaudatus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16325,16343,+,ACAAACCCCCCTACCCCCT,0.37,7.8,l2_hmm,L2,medium,False
+NC_011209.1,CSB-3,Misgurnus anguillicaudatus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16367,16388,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_015306.1,CSB-2,Cobitis takatsuensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16398,16412,+,AAACCCCCCTACCCC,6.7,3.9,l2_hmm,L2,medium,False
+NC_015306.1,CSB-3,Cobitis takatsuensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16438,16459,+,CTTGTCAAACCCCAAAACCAAG,2.9e-05,20.2,l2_hmm,L2,medium,False
+NC_015307.1,CSB-2,Cobitis delicata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16330,16348,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_015307.1,CSB-3,Cobitis delicata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16372,16393,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_015798.1,CSB-2,Koreocobitis naktongensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Koreocobitis,16326,16344,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_015798.1,CSB-3,Koreocobitis naktongensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Koreocobitis,16368,16389,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_018755.1,CSB-2,Koreocobitis rotundicaudata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Koreocobitis,16331,16349,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_018755.1,CSB-3,Koreocobitis rotundicaudata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Koreocobitis,16373,16394,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_022712.1,CSB-2,Misgurnus mohoity,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16322,16337,+,CAAACCCCCCTACCCC,7.4,3.8,l2_hmm,L2,medium,False
+NC_022712.1,CSB-3,Misgurnus mohoity,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16364,16385,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_022717.1,CSB-2,Cobitis lutheri,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16396,16414,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_022717.1,CSB-3,Cobitis lutheri,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16438,16459,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_022854.1,CSB-2,Misgurnus bipartitus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16400,16417,+,CAAACCCCCCTACCCCCT,1.5,5.9,l2_hmm,L2,medium,False
+NC_022854.1,CSB-3,Misgurnus bipartitus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16441,16462,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_023473.1,CSB-2,Cobitis melanoleuca granoei,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16395,16413,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_023473.1,CSB-3,Cobitis melanoleuca granoei,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16437,16458,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_023803.1,CSB-2,Paramisgurnus dabryanus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Paramisgurnus,16330,16348,+,ACAAACCCCCCTACCCCCT,0.37,7.8,l2_hmm,L2,medium,False
+NC_023803.1,CSB-3,Paramisgurnus dabryanus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Paramisgurnus,16372,16393,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_027166.1,CSB-2,Kichulchoia multifasciata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Kichulchoia,16328,16346,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_027166.1,CSB-3,Kichulchoia multifasciata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Kichulchoia,16370,16391,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_027448.1,CSB-2,Misgurnus anguillicaudatus x Paramisgurnus dabryanus,Cobitidae,Cypriniformes,Actinopteri,Chordata,,16407,16424,+,CAAACCCCCCTACCCCCT,1.5,5.9,l2_hmm,L2,medium,False
+NC_027448.1,CSB-3,Misgurnus anguillicaudatus x Paramisgurnus dabryanus,Cobitidae,Cypriniformes,Actinopteri,Chordata,,16448,16469,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_027663.1,CSB-2,Cobitis biwae,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16396,16414,+,ACAAACCCCCCTACCCCCT,0.37,7.8,l2_hmm,L2,medium,False
+NC_027663.1,CSB-3,Cobitis biwae,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16437,16458,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_027849.1,CSB-2,Iksookimia koreensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Iksookimia,16323,16338,+,CAAACCCCCCTACCCC,7.4,3.8,l2_hmm,L2,medium,False
+NC_027849.1,CSB-3,Iksookimia koreensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Iksookimia,16365,16386,+,CTTGTCAAACCCCGAAACCAAG,4e-06,22.9,l2_hmm,L2,medium,False
+NC_027850.1,CSB-2,Iksookimia longicorpa,Cobitidae,Cypriniformes,Actinopteri,Chordata,Iksookimia,16383,16401,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_027850.1,CSB-3,Iksookimia longicorpa,Cobitidae,Cypriniformes,Actinopteri,Chordata,Iksookimia,16425,16446,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_029438.1,CSB-2,Aperioptus gracilentus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Aperioptus,16357,16375,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_029438.1,CSB-3,Aperioptus gracilentus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Aperioptus,16399,16420,+,CTTGTCAAACCCCAAAACCAAG,6.3e-05,19.1,l2_hmm,L2,medium,False
+NC_029441.1,CSB-2,Cobitis matsubarae,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16331,16349,+,ACAAACCCCCTACCCCCTT,0.2,8.6,l2_hmm,L2,medium,False
+NC_029441.1,CSB-3,Cobitis matsubarae,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16373,16394,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_031545.1,CSB-2,Sabanejewia radnensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Sabanejewia,16338,16356,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_031545.1,CSB-3,Sabanejewia radnensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Sabanejewia,16380,16401,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_031576.1,CSB-2,Canthophrys gongota,Cobitidae,Cypriniformes,Actinopteri,Chordata,Canthophrys,16320,16338,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_031576.1,CSB-3,Canthophrys gongota,Cobitidae,Cypriniformes,Actinopteri,Chordata,Canthophrys,16361,16382,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_031592.1,CSB-2,Pangio oblonga,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16355,16373,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_031592.1,CSB-3,Pangio oblonga,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16397,16418,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_031593.1,CSB-2,Lepidocephalichthys guntea,Cobitidae,Cypriniformes,Actinopteri,Chordata,Lepidocephalichthys,16331,16347,+,AAACCCCCCTACCCCCT,3.4,4.8,l2_hmm,L2,medium,False
+NC_031593.1,CSB-3,Lepidocephalichthys guntea,Cobitidae,Cypriniformes,Actinopteri,Chordata,Lepidocephalichthys,16371,16392,+,CTTGTCAAACCCCGAAACCAAG,2.4e-06,23.6,l2_hmm,L2,medium,False
+NC_031594.1,CSB-2,Pangio cuneovirgata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16352,16370,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_031594.1,CSB-3,Pangio cuneovirgata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16394,16415,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_031595.1,CSB-2,Lepidocephalichthys micropogon,Cobitidae,Cypriniformes,Actinopteri,Chordata,Lepidocephalichthys,16335,16349,+,AAACCCCCCTACCCC,11.0,3.3,l2_hmm,L2,medium,False
+NC_031595.1,CSB-3,Lepidocephalichthys micropogon,Cobitidae,Cypriniformes,Actinopteri,Chordata,Lepidocephalichthys,16376,16397,+,CTTGTCAAACCCCAAAACCAAG,2.9e-05,20.2,l2_hmm,L2,medium,False
+NC_031596.1,CSB-2,Lepidocephalus macrochir,Cobitidae,Cypriniformes,Actinopteri,Chordata,Lepidocephalus,16306,16324,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_031596.1,CSB-3,Lepidocephalus macrochir,Cobitidae,Cypriniformes,Actinopteri,Chordata,Lepidocephalus,16347,16368,+,CTTGTCAAACCCCAAAACCAAG,6.3e-05,19.1,l2_hmm,L2,medium,False
+NC_031597.1,CSB-2,Kottelatlimia pristes,Cobitidae,Cypriniformes,Actinopteri,Chordata,Kottelatlimia,16349,16367,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_031597.1,CSB-3,Kottelatlimia pristes,Cobitidae,Cypriniformes,Actinopteri,Chordata,Kottelatlimia,16390,16412,+,CTTGCCAAACCCCGAAACACAAG,9.3e-06,21.7,l2_hmm,L2,medium,False
+NC_031598.1,CSB-2,Pangio cf. anguillaris CBM ZF 11605,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16353,16371,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_031598.1,CSB-3,Pangio cf. anguillaris CBM ZF 11605,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16395,16416,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_031599.1,CSB-2,Pangio kuhlii,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16354,16372,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_031599.1,CSB-3,Pangio kuhlii,Cobitidae,Cypriniformes,Actinopteri,Chordata,Pangio,16396,16417,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_038151.1,CSB-2,Misgurnus mizolepis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16330,16346,+,ACAAACCCCCCTACCCC,2.1,5.5,l2_hmm,L2,medium,False
+NC_038151.1,CSB-3,Misgurnus mizolepis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16373,16394,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_042396.1,CSB-2,Cobitis nalbanti,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16383,16401,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_042396.1,CSB-3,Cobitis nalbanti,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16425,16446,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_043847.1,CSB-2,Misgurnus anguillicaudatus x Misgurnus bipartitus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16407,16424,+,CAAACCCCCCTACCCCCT,1.5,5.9,l2_hmm,L2,medium,False
+NC_043847.1,CSB-3,Misgurnus anguillicaudatus x Misgurnus bipartitus,Cobitidae,Cypriniformes,Actinopteri,Chordata,Misgurnus,16448,16469,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_045225.1,CSB-2,Iksookimia yongdokensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Iksookimia,16401,16419,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_045225.1,CSB-3,Iksookimia yongdokensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Iksookimia,16443,16464,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_056386.1,CSB-2,Kichulchoia brevifasciata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Kichulchoia,16399,16417,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_056386.1,CSB-3,Kichulchoia brevifasciata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Kichulchoia,16441,16462,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_057493.1,CSB-2,Cobitis macrostigma,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16395,16413,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_057493.1,CSB-3,Cobitis macrostigma,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16437,16458,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_058020.1,CSB-2,Cobitis hankugensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16403,16421,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_058020.1,CSB-3,Cobitis hankugensis,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16445,16466,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_059060.1,CSB-2,Iksookimia pacifica,Cobitidae,Cypriniformes,Actinopteri,Chordata,Iksookimia,16322,16340,+,ACAAACCCCCCTACCCCCT,0.37,7.8,l2_hmm,L2,medium,False
+NC_059060.1,CSB-3,Iksookimia pacifica,Cobitidae,Cypriniformes,Actinopteri,Chordata,Iksookimia,16364,16385,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_064387.1,CSB-2,Cobitis nigrolinea,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16326,16344,+,ACAAACCCCCTTACCCCCT,0.0058,13.4,l2_hmm,L2,medium,False
+NC_064387.1,CSB-3,Cobitis nigrolinea,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16368,16389,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False
+NC_068240.1,CSB-2,Paralepidocephalus yui,Cobitidae,Cypriniformes,Actinopteri,Chordata,Paralepidocephalus,16370,16388,+,ACAAACCCCCTTACCCCCT,0.0042,13.8,l2_hmm,L2,medium,False
+NC_068240.1,CSB-3,Paralepidocephalus yui,Cobitidae,Cypriniformes,Actinopteri,Chordata,Paralepidocephalus,16411,16432,+,CTTGTCAAACCCCGAAACCAAG,3.8e-06,22.9,l2_hmm,L2,medium,False
+NC_088430.1,CSB-2,Cobitis tetralineata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16382,16398,+,ACAAACCCCCCTACCCC,2.1,5.5,l2_hmm,L2,medium,False
+NC_088430.1,CSB-3,Cobitis tetralineata,Cobitidae,Cypriniformes,Actinopteri,Chordata,Cobitis,16425,16446,+,CTTGTCAAACCCCGAAACCAAG,3.9e-06,22.9,l2_hmm,L2,medium,False

@@ -1,0 +1,21 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_018785.1,CSB-1,Megophrys shapingensis,Megophryidae,Anura,Amphibia,Chordata,Megophrys,17201,17228,+,AGCCGTGAATGCTCGATTGACATGATCC,0.0011,11.4,l2_hmm,L2,medium,False
+NC_018785.1,CSB-2,Megophrys shapingensis,Megophryidae,Anura,Amphibia,Chordata,Megophrys,17296,17317,+,GGTAAACCCCCCCTACCCCCCC,0.02,10.3,l2_hmm,L2,medium,False
+NC_018785.1,CSB-3,Megophrys shapingensis,Megophryidae,Anura,Amphibia,Chordata,Megophrys,17342,17359,+,CTTGTCAAACCCCCGAAA,0.62,5.9,l2_hmm,L2,medium,False
+NC_020610.1,CSB-3,Leptobrachella oshanensis,Megophryidae,Anura,Amphibia,Chordata,Leptobrachella,5166,5187,+,ATTTCTTGTAAACCCCCGAAAA,0.29,6.9,l2_hmm,L2,medium,False
+NC_020610.1,TAS1,Leptobrachella oshanensis,Megophryidae,Anura,Amphibia,Chordata,Leptobrachella,4147,4183,+,TTATGTATAATCAACATTCTTGTACTTTCCCCAATAG,0.87,4.0,l2_hmm,L2,medium,False
+NC_024427.1,CSB-2,Leptobrachium boringii,Megophryidae,Anura,Amphibia,Chordata,Leptobrachium,16891,16915,+,GTTAAACCCCCCCTACCCCCCAGTG,0.009,11.4,l2_hmm,L2,medium,False
+NC_030605.1,CSB-2,Oreolalax major,Megophryidae,Anura,Amphibia,Chordata,Oreolalax,17171,17189,+,ATAAACCCCCCTACCCCCC,0.85,5.2,l2_hmm,L2,medium,False
+NC_030605.1,CSB-3,Oreolalax major,Megophryidae,Anura,Amphibia,Chordata,Oreolalax,17210,17232,+,TATATCTTGTTAAACCCCCGAAA,0.4,6.5,l2_hmm,L2,medium,False
+NC_030605.1,TAS1,Oreolalax major,Megophryidae,Anura,Amphibia,Chordata,Oreolalax,15780,15812,+,ATATATAATCATTCTACATCGTCACTGATCTAT,0.16,6.3,l2_hmm,L2,medium,False
+NC_030627.1,CSB-2,Oreolalax lichuanensis,Megophryidae,Anura,Amphibia,Chordata,Oreolalax,17378,17397,+,GCTAAACCCCCCTACCCCCC,0.69,5.5,l2_hmm,L2,medium,False
+NC_031411.1,CSB-2,Leptobrachium leishanense,Megophryidae,Anura,Amphibia,Chordata,Leptobrachium,16955,16975,+,GTTAAACCCCCCTTACCCCCC,0.0025,13.1,l2_hmm,L2,medium,False
+NC_031426.1,CSB-2,Scutiger ningshanensis,Megophryidae,Anura,Amphibia,Chordata,Scutiger,17059,17079,+,GCTAAACCCCCCCTACCCCCC,0.15,7.6,l2_hmm,L2,medium,False
+NC_031426.1,CSB-3,Scutiger ningshanensis,Megophryidae,Anura,Amphibia,Chordata,Scutiger,17102,17122,+,TTTCTTGTTAAACCCCCGAAA,0.37,6.6,l2_hmm,L2,medium,False
+NC_031426.1,TAS1,Scutiger ningshanensis,Megophryidae,Anura,Amphibia,Chordata,Scutiger,16096,16132,+,ATAAACCATAGATGCTCGATGTACTATATATGTATAA,0.9,3.9,l2_hmm,L2,medium,False
+NC_057468.1,CSB-2,Leptobrachium liui,Megophryidae,Anura,Amphibia,Chordata,Leptobrachium,16805,16825,+,GTTAAACCCCCCTTACCCCCC,0.0025,13.1,l2_hmm,L2,medium,False
+NC_060625.1,CSB-2,Megophrys sp. HW-2022,Megophryidae,Anura,Amphibia,Chordata,Megophrys,16662,16679,+,AAACCCCCCCTACCCCCC,0.51,5.9,l2_hmm,L2,medium,False
+NC_060625.1,TAS1,Megophrys sp. HW-2022,Megophryidae,Anura,Amphibia,Chordata,Megophrys,15974,16012,+,ACATGAATATCTTTATCCATTATTTACTCTTAGTTCCCT,1.6,3.1,l2_hmm,L2,medium,False
+NC_081000.1,CSB-2,Boulenophrys baishanzuensis,Megophryidae,Anura,Amphibia,Chordata,Boulenophrys,16588,16603,+,AACCCCCCCTACCCCC,6.5,2.5,l2_hmm,L2,medium,False
+NC_081000.1,CSB-3,Boulenophrys baishanzuensis,Megophryidae,Anura,Amphibia,Chordata,Boulenophrys,16585,16596,+,CGGAACCCCCCC,11.0,2.0,l2_hmm,L2,medium,False
+NC_088425.1,TAS1,Leptobrachella alpina,Megophryidae,Anura,Amphibia,Chordata,Leptobrachella,15777,15813,+,ACTATGTATAATCAACATTCCTCTACTTTCCCCAAGA,2.7,2.4,l2_hmm,L2,medium,False

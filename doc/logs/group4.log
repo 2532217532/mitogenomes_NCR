@@ -1,0 +1,273 @@
+=== [GROUP4] Processing Lacertidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Lacertidae
+============================================================
+  总物种: 50, 有D-loop: 45, 有参考: 1
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 24 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 5 条参考注释
+    TAS元件: ['TAS1', 'TAS2']
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 7680 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 14 个 motif→元件映射:
+      MEME-10 → CSB-2 (E=1.7e-196)
+      MEME-11 → CSB-2 (E=2.5e-182)
+      MEME-12 → TAS1 (E=2.4e-187)
+      MEME-13 → TAS2 (E=1.9e-161)
+      MEME-14 → TAS2 (E=5.3e-131)
+      MEME-16 → TAS1 (E=1.6e-136)
+      MEME-19 → TAS2 (E=2.3e-121)
+      MEME-20 → CSB-3 (E=7.6e-114)
+      MEME-3 → CSB-2 (E=3.1e-290)
+      MEME-4 → CSB-1 (E=1.4e-270)
+      MEME-5 → TAS2 (E=2.7e-246)
+      MEME-7 → CSB-1 (E=1.0e-222)
+      MEME-8 → TAS1 (E=4.2e-209)
+      MEME-9 → TAS1 (E=1.0e-208)
+  Step 5b: MSA 边界修正...
+    MSA: 24 seqs, 8055 columns
+    MSA ref columns TAS1: raw [3463, 3487], padded+2 [3461, 3489] (from 1 ref: ['NC_008328.1'])
+    MSA ref columns TAS2: raw [3617, 3626], padded+2 [3615, 3628] (from 1 ref: ['NC_008328.1'])
+    MSA ref columns CSB-1: raw [4244, 4282], padded+2 [4242, 4284] (from 1 ref: ['NC_008328.1'])
+    MSA ref columns CSB-2: raw [4561, 4578], padded+2 [4559, 4580] (from 1 ref: ['NC_008328.1'])
+    MSA ref columns CSB-3: raw [4616, 4635], padded+2 [4614, 4637] (from 1 ref: ['NC_008328.1'])
+    MSA 修正: 498/7680 hits (6.5%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Lacertidae/Lacertidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Lacertidae/Lacertidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 24
+    注释元件数: 118
+      CSB-1: 23 hits, 23 species
+      CSB-2: 23 hits, 23 species
+      CSB-3: 24 hits, 24 species
+      TAS1: 24 hits, 24 species
+      TAS2: 24 hits, 24 species
+    置信度: high=0, medium=82, low=36
+    需人工复核: 36
+=== [GROUP4] Done Lacertidae (exit: 0) ===
+=== [GROUP4] Processing Pipidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Pipidae
+============================================================
+  总物种: 34, 有D-loop: 34, 有参考: 4
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 25 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 12 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 6389 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 13 个 motif→元件映射:
+      MEME-1 → CSB-3 (E=9.1e-252)
+      MEME-12 → CSB-1 (E=1.5e-141)
+      MEME-13 → CSB-2 (E=1.4e-139)
+      MEME-14 → CSB-3 (E=4.6e-129)
+      MEME-17 → CSB-1 (E=1.2e-110)
+      MEME-18 → CSB-1 (E=2.5e-105)
+      MEME-2 → CSB-2 (E=7.4e-237)
+      MEME-4 → CSB-2 (E=3.9e-200)
+      MEME-5 → CSB-1 (E=1.0e-181)
+      MEME-6 → CSB-3 (E=3.5e-180)
+      MEME-7 → CSB-1 (E=5.7e-167)
+      MEME-8 → CSB-1 (E=4.8e-162)
+      MEME-9 → CSB-3 (E=4.3e-156)
+  Step 5b: MSA 边界修正...
+    MSA: 25 seqs, 4721 columns
+    MSA ref columns CSB-1: raw [3094, 3100], padded+1 [3093, 3101] (from 4 ref: ['NC_001573.1', 'NC_015615.1', 'NC_015617.1', 'NC_015618.1'])
+    MSA ref columns CSB-2: raw [3218, 4673], padded+2 [3216, 4675] (from 4 ref: ['NC_001573.1', 'NC_015615.1', 'NC_015617.1', 'NC_015618.1'])
+    MSA ref columns CSB-3: raw [3275, 4673], padded+2 [3273, 4675] (from 4 ref: ['NC_001573.1', 'NC_015615.1', 'NC_015617.1', 'NC_015618.1'])
+    MSA 修正: 582/6389 hits (9.1%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Pipidae/Pipidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Pipidae/Pipidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 25
+    注释元件数: 75
+      CSB-1: 25 hits, 25 species
+      CSB-2: 25 hits, 25 species
+      CSB-3: 25 hits, 25 species
+    置信度: high=41, medium=33, low=1
+    需人工复核: 1
+=== [GROUP4] Done Pipidae (exit: 0) ===
+=== [GROUP4] Processing Scincidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Scincidae
+============================================================
+  总物种: 19, 有D-loop: 15, 有参考: 1
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 16 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 3 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 2937 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 9 个 motif→元件映射:
+      MEME-10 → CSB-1 (E=3.4e-86)
+      MEME-12 → CSB-2 (E=1.5e-72)
+      MEME-13 → CSB-1 (E=2.6e-82)
+      MEME-18 → CSB-1 (E=2.7e-64)
+      MEME-2 → CSB-3 (E=1.1e-118)
+      MEME-3 → CSB-1 (E=5.9e-109)
+      MEME-5 → CSB-2 (E=2.0e-92)
+      MEME-6 → CSB-2 (E=1.6e-91)
+      MEME-7 → CSB-1 (E=2.5e-91)
+  Step 5b: MSA 边界修正...
+    MSA: 16 seqs, 3064 columns
+    MSA ref columns CSB-1: raw [1821, 1843], padded+2 [1819, 1845] (from 1 ref: ['NC_000888.1'])
+    MSA ref columns CSB-2: raw [2717, 2734], padded+2 [2715, 2736] (from 1 ref: ['NC_000888.1'])
+    MSA ref columns CSB-3: raw [2774, 2791], padded+2 [2772, 2793] (from 1 ref: ['NC_000888.1'])
+    MSA 修正: 119/2937 hits (4.1%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Scincidae/Scincidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Scincidae/Scincidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 16
+    注释元件数: 47
+      CSB-1: 16 hits, 16 species
+      CSB-2: 16 hits, 16 species
+      CSB-3: 15 hits, 15 species
+    置信度: high=0, medium=45, low=2
+    需人工复核: 2
+=== [GROUP4] Done Scincidae (exit: 0) ===
+=== [GROUP4] Processing Osphronemidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Osphronemidae
+============================================================
+  总物种: 15, 有D-loop: 12, 有参考: 2
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 13 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 6 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 2895 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 8 个 motif→元件映射:
+      MEME-1 → CSB-3 (E=2.0e-139)
+      MEME-10 → CSB-1 (E=1.1e-82)
+      MEME-12 → CSB-3 (E=4.2e-69)
+      MEME-16 → CSB-1 (E=1.8e-37)
+      MEME-17 → CSB-1 (E=4.6e-38)
+      MEME-19 → CSB-1 (E=1.6e-32)
+      MEME-2 → CSB-2 (E=1.0e-127)
+      MEME-5 → CSB-1 (E=1.9e-116)
+  Step 5b: MSA 边界修正...
+    MSA: 13 seqs, 1286 columns
+    MSA ref columns CSB-1: raw [945, 967], padded+2 [943, 969] (from 2 ref: ['NC_026581.1', 'NC_051547.1'])
+    MSA ref columns CSB-2: raw [1042, 1059], padded+2 [1040, 1061] (from 2 ref: ['NC_026581.1', 'NC_051547.1'])
+    MSA ref columns CSB-3: raw [1096, 1113], padded+2 [1094, 1115] (from 2 ref: ['NC_026581.1', 'NC_051547.1'])
+    MSA 修正: 180/2895 hits (6.2%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Osphronemidae/Osphronemidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Osphronemidae/Osphronemidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 13
+    注释元件数: 39
+      CSB-1: 13 hits, 13 species
+      CSB-2: 13 hits, 13 species
+      CSB-3: 13 hits, 13 species
+    置信度: high=39, medium=0, low=0
+    需人工复核: 0
+=== [GROUP4] Done Osphronemidae (exit: 0) ===
+=== [GROUP4] Processing Eublepharidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Eublepharidae
+============================================================
+  总物种: 7, 有D-loop: 4, 有参考: 3
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 5 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 9 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 1100 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 6 个 motif→元件映射:
+      MEME-1 → CSB-1 (E=5.7e-06)
+      MEME-15 → CSB-3 (E=3.0e+02)
+      MEME-2 → CSB-2 (E=2.2e-06)
+      MEME-3 → CSB-2 (E=3.6e-04)
+      MEME-6 → CSB-1 (E=3.0e+00)
+      MEME-7 → CSB-1 (E=6.1e-01)
+  Step 5b: MSA 边界修正...
+    MSA: 5 seqs, 2229 columns
+    MSA ref columns CSB-1: raw [1263, 1286], padded+2 [1261, 1288] (from 1 ref: ['NC_008774.1'])
+    MSA ref columns CSB-2: raw [1748, 1765], padded+2 [1746, 1767] (from 1 ref: ['NC_008774.1'])
+    MSA ref columns CSB-3: raw [1800, 1817], padded+2 [1798, 1819] (from 1 ref: ['NC_008774.1'])
+    MSA 修正: 15/1100 hits (1.4%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Eublepharidae/Eublepharidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Eublepharidae/Eublepharidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 4
+    注释元件数: 11
+      CSB-1: 4 hits, 4 species
+      CSB-2: 4 hits, 4 species
+      CSB-3: 3 hits, 3 species
+    置信度: high=0, medium=8, low=3
+    需人工复核: 3
+=== [GROUP4] Done Eublepharidae (exit: 0) ===
+=== [GROUP4] Processing Boidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Boidae
+============================================================
+  总物种: 3, 有D-loop: 1, 有参考: 1
+  ⚠️ 有 NCR 的物种不足 3 个，跳过
+=== [GROUP4] Done Boidae (exit: 0) ===
+=== [GROUP4] ALL DONE ===

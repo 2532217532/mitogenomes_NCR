@@ -1,0 +1,7 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_030054.1,CSB-1,Anomaloglossus baeobatrachus,Aromobatidae,Anura,Amphibia,Chordata,Anomaloglossus,16678,16755,+,GCCCCTTAAATGAATGCTTATTAGACATAGTAATTTTTAGCTCTGTCCTAATTACCCACTATTTCTATTTTCCCCCCT,0.0016,9.5,l2_hmm,L2,medium,False
+NC_030054.1,CSB-3,Anomaloglossus baeobatrachus,Aromobatidae,Anura,Amphibia,Chordata,Anomaloglossus,16851,16871,+,AAATTTTGCGCAACCCCCCCC,0.56,4.8,l2_hmm,L2,medium,False
+NC_030054.1,TAS1,Anomaloglossus baeobatrachus,Aromobatidae,Anura,Amphibia,Chordata,Anomaloglossus,15567,15612,+,ATAATGATATTATACATTCTATGTATAATAGAGCATTCATATTATT,0.21,4.6,l2_hmm,L2,medium,False
+NC_037854.1,CSB-3,Anomaloglossus surinamensis,Aromobatidae,Anura,Amphibia,Chordata,Anomaloglossus,16785,16796,+,CCCCCCCCTAAA,5.2,1.8,l2_hmm,L2,medium,False
+NC_037855.1,TAS1,Anomaloglossus dewynteri,Aromobatidae,Anura,Amphibia,Chordata,Anomaloglossus,15836,15894,+,TACATTCTATGTATAATAGAGCATTCATTTTATGTCCACAAGCATATCTTTACCCACGG,0.099,5.7,l2_hmm,L2,medium,False
+NC_037856.1,CSB-3,Anomaloglossus degranvillei,Aromobatidae,Anura,Amphibia,Chordata,Anomaloglossus,16883,16902,+,CTCTTGTAACCCCCCGGAAT,0.45,5.1,l2_hmm,L2,medium,False

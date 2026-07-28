@@ -1,0 +1,11 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_score,fimo_pvalue,fimo_qvalue,struct_valid,struct_score,annotation_method,annotation_layer,confidence,needs_review
+NC_082080.1,TAS1,Ptychadena anchietae,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,11870,11899,+,AAAATTAAGTTGAAGTTGTGCCACCCTTTT,-52.051,0.000918,1.0,True,0.5,l2_cross_family,L2,medium,False
+NC_082083.1,CSB-1,Ptychadena amharensis,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,702,731,+,TATATAAATCAGACCTAAAATATTCTAGAG,-1.90816,1.5e-05,0.0356,True,0.5,l2_cross_family,L2,medium,False
+NC_082083.1,CSB-2,Ptychadena amharensis,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,835,864,+,GTATTTACCTAATCTTTAAGATACCCCCAC,-14.6429,0.000133,0.0841,True,0.5,l2_cross_family,L2,medium,False
+NC_082083.1,CSB-3,Ptychadena amharensis,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,814,843,-,GGTAAATACAGGGTTACGATCTTGGGGTGG,-7.57143,4.62e-05,0.117,True,0.5,l2_cross_family,L2,medium,False
+NC_082083.1,TAS1,Ptychadena amharensis,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,286,314,-,ACTATATAAACTAAGCCATAAAATAGCTC,-37.4694,0.000555,0.252,True,0.7,l2_cross_family,L2,medium,False
+NC_082084.1,CSB-1,Ptychadena cooperi,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,191,220,+,AGCCTTAAAATATGCTTTCTAATGGGAGAA,-17.8571,0.000132,0.315,True,0.5,l2_cross_family,L2,medium,False
+NC_082084.1,CSB-2,Ptychadena cooperi,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,248,277,+,TCTCTCGGTGCAAGTCCAAGTCAAGTGAAA,-37.8265,0.000196,0.278,True,0.5,l2_cross_family,L2,medium,False
+NC_082084.1,TAS1,Ptychadena cooperi,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,104,133,+,GTCTATTGTAAAACGTTGGCCTTATGAGTC,-43.1735,0.000282,0.701,False,0.1,l2_cross_family,L2,medium,True
+NC_082090.1,CSB-3,Ptychadena doro,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,11930,11958,-,TAGATTGGAATTTTGGGGAAGGGCAGCAT,-51.0408,0.000594,0.389,True,0.76,l2_cross_family,L2,medium,False
+NC_082091.1,CSB-3,Ptychadena delphina,Ptychadenidae,Anura,Amphibia,Chordata,Ptychadena,11952,11980,-,TTGACCAGAATAGATTAGAATTTTGGGGA,-52.8265,0.000778,0.389,True,0.5,l2_cross_family,L2,medium,False

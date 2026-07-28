@@ -1,0 +1,10 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,fimo_score,fimo_pvalue,fimo_qvalue,struct_valid,struct_score,annotation_method,annotation_layer,confidence,needs_review
+NC_011053.1,CSB-1,Propithecus coquereli,Indriidae,Primates,Mammalia,Chordata,Propithecus,16785,16814,+,TTAACTACTAAATCAGTATTGTAAAATTAT,-36.187,0.000213,0.354,True,0.73,l2_cross_family,L2,medium,False
+NC_011053.1,CSB-2,Propithecus coquereli,Indriidae,Primates,Mammalia,Chordata,Propithecus,16350,16379,+,TACACGCATACACGCATACACGTATACACG,-33.3984,0.000389,0.0442,True,0.63,l2_cross_family,L2,medium,False
+NC_011053.1,CSB-3,Propithecus coquereli,Indriidae,Primates,Mammalia,Chordata,Propithecus,16972,17001,-,TGATTCTGGGGTAGTGTTTTGGGTTAGCTG,-27.8862,1.96e-05,0.0913,True,1.0,l2_cross_family,L2,medium,False
+NC_027740.1,CSB-1,Propithecus tattersalli,Indriidae,Primates,Mammalia,Chordata,Propithecus,16805,16834,+,ATTACTAACCTACCCAACTTTTTCAAAAAT,-42.3984,0.00035,0.354,True,0.9,l2_cross_family,L2,medium,False
+NC_027740.1,CSB-2,Propithecus tattersalli,Indriidae,Primates,Mammalia,Chordata,Propithecus,17058,17087,+,ACATGACACCCAAGACCCCACCACGACTAG,-23.9106,6.97e-06,0.013,True,0.5,l2_cross_family,L2,medium,False
+NC_027740.1,CSB-3,Propithecus tattersalli,Indriidae,Primates,Mammalia,Chordata,Propithecus,16967,16996,-,TGATTCTGGGGTAGTGTTTTGGGTTAGCTG,-27.8862,1.96e-05,0.0913,True,1.0,l2_cross_family,L2,medium,False
+NC_028210.1,CSB-1,Propithecus verreauxi,Indriidae,Primates,Mammalia,Chordata,Propithecus,16720,16749,+,TTCGCTCCTGCCAAACCCCAAAAACAAGAG,-29.6667,9.88e-05,0.33,True,0.63,l2_cross_family,L2,medium,False
+NC_028210.1,CSB-2,Propithecus verreauxi,Indriidae,Primates,Mammalia,Chordata,Propithecus,16347,16376,+,TACACGCATACACGCATACACGTATACACG,-33.3984,0.000389,0.0442,True,0.63,l2_cross_family,L2,medium,False
+NC_028210.1,CSB-3,Propithecus verreauxi,Indriidae,Primates,Mammalia,Chordata,Propithecus,16971,17000,-,GATTCTGGGGGTAGTGTTTTGGGTGAACTG,-35.4065,8.98e-05,0.114,True,0.73,l2_cross_family,L2,medium,False

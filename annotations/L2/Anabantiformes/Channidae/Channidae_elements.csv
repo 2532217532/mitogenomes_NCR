@@ -1,0 +1,44 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_015191.1,CSB-1,Channa argus,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16276,16299,+,CATTTTAGGTTATCAAGAGCATAA,0.0012,14.1,l2_hmm,L2,medium,False
+NC_015191.1,CSB-2,Channa argus,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16354,16374,+,GTTAAACCCCCCTACCCCCCT,8.5e-05,17.8,l2_hmm,L2,medium,False
+NC_015191.1,CSB-3,Channa argus,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16398,16419,+,CCTGTAAACCCCCCGGAAACAG,3.2e-06,22.0,l2_hmm,L2,medium,False
+NC_020011.1,CSB-1,Channa maculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16276,16299,+,CATTTTAGGTTATCAAGAGCATAA,0.0012,14.1,l2_hmm,L2,medium,False
+NC_020011.1,CSB-2,Channa maculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16354,16374,+,GTTAAACCCCCCTACCCCCCT,8.5e-05,17.8,l2_hmm,L2,medium,False
+NC_020011.1,CSB-3,Channa maculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16398,16419,+,CCTGTAAACCCCCCGGAAACAG,3.2e-06,22.0,l2_hmm,L2,medium,False
+NC_020012.1,CSB-1,Channa argus x Channa maculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16275,16298,+,CATTTTAGGTTATCAAGAGCATAA,0.0012,14.1,l2_hmm,L2,medium,False
+NC_020012.1,CSB-2,Channa argus x Channa maculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16353,16373,+,GTTAAACCCCCCTACCCCCCT,8.5e-05,17.8,l2_hmm,L2,medium,False
+NC_020012.1,CSB-3,Channa argus x Channa maculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16397,16418,+,CCTGCAAACCCCCCGGAAACAG,1e-06,23.6,l2_hmm,L2,medium,False
+NC_022480.1,CSB-1,Parachanna insignis,Channidae,Anabantiformes,Actinopteri,Chordata,Parachanna,16301,16326,+,GCATAACTGATATCAAGAGCATAAAG,1.8e-05,19.9,l2_hmm,L2,medium,False
+NC_022480.1,CSB-2,Parachanna insignis,Channidae,Anabantiformes,Actinopteri,Chordata,Parachanna,16379,16397,+,GTAAAACCCCCCTTACCCC,0.067,8.7,l2_hmm,L2,medium,False
+NC_022480.1,CSB-3,Parachanna insignis,Channidae,Anabantiformes,Actinopteri,Chordata,Parachanna,16424,16445,+,CCTGAAAACCCCCCGGAAACAG,7.4e-07,24.0,l2_hmm,L2,medium,False
+NC_022713.1,CSB-1,Channa marulius,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16275,16299,+,GCATGTTACAATGTCAAGAGCATAA,0.00015,17.0,l2_hmm,L2,medium,False
+NC_022713.1,CSB-2,Channa marulius,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16356,16374,+,GTTAAACCCCCCTACCCCC,0.00015,17.0,l2_hmm,L2,medium,False
+NC_022713.1,CSB-3,Channa marulius,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16400,16421,+,CCTGTAAACCCCCCGGAAACAG,3.2e-06,22.0,l2_hmm,L2,medium,False
+NC_025225.1,CSB-1,Channa asiatica,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16270,16296,+,GCATTTTATTATATCAAGAGCATAAAG,2.4e-05,19.5,l2_hmm,L2,medium,False
+NC_025225.1,CSB-2,Channa asiatica,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16348,16369,+,CGTTAAACCCCCCTACCCCCCT,3.3e-05,19.1,l2_hmm,L2,medium,False
+NC_025225.1,CSB-3,Channa asiatica,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16393,16414,+,CCTGTAAACCCCCCGGAAACAG,3.1e-06,22.0,l2_hmm,L2,medium,False
+NC_032037.1,CSB-2,Channa striata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16332,16352,+,GTTAAACCCCCCTACCCCCCT,8.5e-05,17.8,l2_hmm,L2,medium,False
+NC_032037.1,CSB-3,Channa striata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16376,16397,+,CCTGCAAACCCCCCGGAAACAG,9.8e-07,23.6,l2_hmm,L2,medium,False
+NC_036948.1,CSB-1,Channa gachua,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16264,16287,+,CATTTTAGGTTATCAAGAGCATAA,0.0012,14.1,l2_hmm,L2,medium,False
+NC_036948.1,CSB-2,Channa gachua,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16342,16362,+,GTTAAACCCCCCTACCCCCCT,8.5e-05,17.8,l2_hmm,L2,medium,False
+NC_036948.1,CSB-3,Channa gachua,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16386,16407,+,CCTGTAAACCCCCCGGAAACAG,3.2e-06,22.0,l2_hmm,L2,medium,False
+NC_042213.1,CSB-1,Channa punctata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16250,16276,+,GCATATGTTAATATCAAGAGCATAAAG,1.8e-07,26.2,l2_hmm,L2,medium,False
+NC_071893.1,CSB-2,Channa pulchra,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16364,16376,+,CCCCCCTACCCCC,2.4,3.8,l2_hmm,L2,medium,False
+NC_071893.1,CSB-3,Channa pulchra,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16401,16423,+,CCTGCAAACCCCCCCGGAAACAG,0.00012,17.0,l2_hmm,L2,medium,False
+NC_071894.1,CSB-2,Channa ornatipinnis,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16315,16334,+,GTAAACCCCCCTACCCCCCT,0.00047,15.5,l2_hmm,L2,medium,False
+NC_071894.1,CSB-3,Channa ornatipinnis,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16356,16377,+,CCTGCAAACCCCCCGGAAACAG,9.5e-07,23.7,l2_hmm,L2,medium,False
+NC_071938.1,CSB-1,Channa andrao,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16280,16301,+,ATAATCGATATCTAGAGCATAA,0.1,8.0,l2_hmm,L2,medium,False
+NC_071938.1,CSB-2,Channa andrao,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16357,16375,+,GTAAACCCCCCCTACCCCC,0.13,7.8,l2_hmm,L2,medium,False
+NC_071938.1,CSB-3,Channa andrao,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16400,16422,+,CCTGCAAACCCCCCCGGAAACAG,0.00012,17.0,l2_hmm,L2,medium,False
+NC_071939.1,CSB-1,Channa stewartii,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16268,16291,+,GCATAATTGAGATCAAGAGCATAA,0.0098,11.3,l2_hmm,L2,medium,False
+NC_071939.1,CSB-2,Channa stewartii,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16347,16365,+,GTAAACCCCCCCTACCCCC,0.14,7.7,l2_hmm,L2,medium,False
+NC_071939.1,CSB-3,Channa stewartii,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16423,16445,+,CCTGCAAACCCCCCCGGAAACAG,0.00012,17.0,l2_hmm,L2,medium,False
+NC_072609.1,CSB-1,Channa burmanica,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16269,16293,+,GCATAATCGATATCTAGAGCATAAA,0.009,11.4,l2_hmm,L2,medium,False
+NC_072609.1,CSB-2,Channa burmanica,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16348,16366,+,GTAAACCCCCCCTACCCCC,0.13,7.8,l2_hmm,L2,medium,False
+NC_072609.1,CSB-3,Channa burmanica,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16392,16414,+,CCTGCAAACCCCCCCGGAAACAG,0.00012,17.0,l2_hmm,L2,medium,False
+NC_072726.1,CSB-1,Channa aurantimaculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16271,16292,+,ATAACTGATATCTAGAGCATAA,0.084,8.3,l2_hmm,L2,medium,False
+NC_072726.1,CSB-2,Channa aurantimaculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16348,16366,+,GTAAACCCCCCCTACCCCC,0.13,7.8,l2_hmm,L2,medium,False
+NC_072726.1,CSB-3,Channa aurantimaculata,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16395,16412,+,CAAACCCCCCCGGAAGCA,0.4,5.9,l2_hmm,L2,medium,False
+NC_082225.1,CSB-1,Channa bleheri,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16271,16295,+,GCATAATTGATATCTAGAGCATAAA,0.0054,12.1,l2_hmm,L2,medium,False
+NC_082225.1,CSB-2,Channa bleheri,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16350,16368,+,GTAAACCCCCCCTACCCCC,0.13,7.8,l2_hmm,L2,medium,False
+NC_082225.1,CSB-3,Channa bleheri,Channidae,Anabantiformes,Actinopteri,Chordata,Channa,16396,16413,+,GCAAACCCCCCCGGAAGC,0.57,5.5,l2_hmm,L2,medium,False

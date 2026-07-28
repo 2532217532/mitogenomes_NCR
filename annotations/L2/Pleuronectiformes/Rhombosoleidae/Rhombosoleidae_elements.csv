@@ -1,0 +1,15 @@
+accession,element_type,species_name,family,order,class,phylum,genus,start,end,strand,motif_sequence,hmm_evalue,hmm_score,annotation_method,annotation_layer,confidence,needs_review
+NC_023447.1,CSB-1,Colistium nudipinnis,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Colistium,16175,16191,+,AGGGGTTCTCTTTTTTT,0.00013,15.0,l2_hmm,L2,medium,False
+NC_023447.1,CSB-2,Colistium nudipinnis,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Colistium,16375,16394,+,ACCCCCCTACCCCCCTAAAC,0.00051,13.6,l2_hmm,L2,medium,False
+NC_023447.1,CSB-3,Colistium nudipinnis,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Colistium,16415,16445,+,CTGAAAACCCCCCGGAAACAGAAAAACCTCT,3.8e-08,25.5,l2_hmm,L2,medium,False
+NC_023447.1,TAS1,Colistium nudipinnis,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Colistium,15695,15743,+,TACATATATGTAATATCACCATACATTTCATTTAACCATTTCATATGAT,3.3e-07,22.5,l2_hmm,L2,medium,False
+NC_023448.1,CSB-2,Peltorhamphus novaezeelandiae,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Peltorhamphus,16379,16398,+,ACCCCCCTACCCCCCTAAAC,0.00051,13.6,l2_hmm,L2,medium,False
+NC_023448.1,CSB-3,Peltorhamphus novaezeelandiae,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Peltorhamphus,16419,16439,+,CTGAAAACCCCCCGGAAACAG,7.5e-07,21.4,l2_hmm,L2,medium,False
+NC_023448.1,TAS1,Peltorhamphus novaezeelandiae,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Peltorhamphus,15704,15757,+,GTACATATATGTATAATCACCATACATTTAATTTAACCATTTCCTATGATGTAA,2.9e-07,22.7,l2_hmm,L2,medium,False
+NC_024953.1,CSB-1,Neoachiropsetta milfordi,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Neoachiropsetta,16179,16197,+,AAGGGGTTCTCTTTTTTTT,3.2e-06,20.1,l2_hmm,L2,medium,False
+NC_024953.1,CSB-2,Neoachiropsetta milfordi,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Neoachiropsetta,16391,16410,+,ACCCCCCTACCCCCCTAAAC,0.00051,13.6,l2_hmm,L2,medium,False
+NC_024953.1,CSB-3,Neoachiropsetta milfordi,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Neoachiropsetta,16432,16451,+,TGCAAACCCCCCGGAAACAG,0.00014,14.2,l2_hmm,L2,medium,False
+NC_024953.1,TAS1,Neoachiropsetta milfordi,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Neoachiropsetta,15702,15752,+,TACATATATGCATTATCACCATGAATCGAATTTAACCATTTCATATGGTGC,7.2e-05,15.0,l2_hmm,L2,medium,False
+NC_026284.1,CSB-2,Pelotretis flavilatus,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Pelotretis,16419,16438,+,ACCCCCCTACCCCCCAAAAC,0.0066,10.1,l2_hmm,L2,medium,False
+NC_026284.1,CSB-3,Pelotretis flavilatus,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Pelotretis,16459,16479,+,CTGAAAACCCCCCGGAAACAG,1.2e-06,20.8,l2_hmm,L2,medium,False
+NC_026284.1,TAS1,Pelotretis flavilatus,Rhombosoleidae,Pleuronectiformes,Actinopteri,Chordata,Pelotretis,15739,15790,+,GTGCATATATGTATAATCACCATACATCTAATTTAACCATTTTCTATGATGT,4.7e-06,18.8,l2_hmm,L2,medium,False

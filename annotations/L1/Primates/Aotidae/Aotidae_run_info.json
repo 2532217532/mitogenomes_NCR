@@ -1,0 +1,286 @@
+{
+  "run_id": "Aotidae_20260717_080956",
+  "family": "Aotidae",
+  "timestamp": "2026-07-17T08:10:57.274122",
+  "meme_params": {
+    "nmotifs": 20,
+    "minw": 6,
+    "maxw": 30,
+    "mod": "zoops",
+    "dna": true
+  },
+  "n_species_total": 6,
+  "n_species_with_ncr": 6,
+  "n_ref_species": 2,
+  "n_annotated_species": 5,
+  "n_annotated_elements": 15,
+  "motif_to_element": {
+    "MEME-6": "CSB-1",
+    "MEME-19": "CSB-1",
+    "MEME-9": "CSB-1",
+    "MEME-14": "CSB-1",
+    "MEME-18": "CSB-2",
+    "MEME-13": "CSB-2",
+    "MEME-1": "CSB-3",
+    "MEME-4": "CSB-1",
+    "MEME-10": "CSB-2",
+    "MEME-2": "CSB-2",
+    "MEME-20": "CSB-2"
+  },
+  "match_details": [
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "821-843",
+      "meme_motif": "MEME-6",
+      "fimo_ncr_pos": "812-841",
+      "overlap_bp": 20,
+      "fimo_pvalue": 7.87e-18
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "821-843",
+      "meme_motif": "MEME-19",
+      "fimo_ncr_pos": "818-847",
+      "overlap_bp": 22,
+      "fimo_pvalue": 6.51e-05
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "821-843",
+      "meme_motif": "MEME-9",
+      "fimo_ncr_pos": "825-854",
+      "overlap_bp": 18,
+      "fimo_pvalue": 0.000222
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "821-843",
+      "meme_motif": "MEME-14",
+      "fimo_ncr_pos": "830-859",
+      "overlap_bp": 13,
+      "fimo_pvalue": 0.000591
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "892-903",
+      "meme_motif": "MEME-19",
+      "fimo_ncr_pos": "891-920",
+      "overlap_bp": 11,
+      "fimo_pvalue": 2.79e-07
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "892-903",
+      "meme_motif": "MEME-18",
+      "fimo_ncr_pos": "878-906",
+      "overlap_bp": 11,
+      "fimo_pvalue": 0.00021
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "892-903",
+      "meme_motif": "MEME-13",
+      "fimo_ncr_pos": "893-922",
+      "overlap_bp": 10,
+      "fimo_pvalue": 0.000669
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "892-903",
+      "meme_motif": "MEME-13",
+      "fimo_ncr_pos": "877-906",
+      "overlap_bp": 11,
+      "fimo_pvalue": 0.000912
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "892-903",
+      "meme_motif": "MEME-6",
+      "fimo_ncr_pos": "872-901",
+      "overlap_bp": 9,
+      "fimo_pvalue": 0.000912
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "911-919",
+      "meme_motif": "MEME-19",
+      "fimo_ncr_pos": "891-920",
+      "overlap_bp": 8,
+      "fimo_pvalue": 2.79e-07
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "911-919",
+      "meme_motif": "MEME-13",
+      "fimo_ncr_pos": "893-922",
+      "overlap_bp": 8,
+      "fimo_pvalue": 0.000669
+    },
+    {
+      "reference_accession": "NC_018115.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "911-919",
+      "meme_motif": "MEME-1",
+      "fimo_ncr_pos": "901-930",
+      "overlap_bp": 8,
+      "fimo_pvalue": 0.000906
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "704-727",
+      "meme_motif": "MEME-6",
+      "fimo_ncr_pos": "695-724",
+      "overlap_bp": 20,
+      "fimo_pvalue": 4.49e-18
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "704-727",
+      "meme_motif": "MEME-19",
+      "fimo_ncr_pos": "701-730",
+      "overlap_bp": 23,
+      "fimo_pvalue": 1.85e-05
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "704-727",
+      "meme_motif": "MEME-14",
+      "fimo_ncr_pos": "710-739",
+      "overlap_bp": 17,
+      "fimo_pvalue": 4.8e-05
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "704-727",
+      "meme_motif": "MEME-14",
+      "fimo_ncr_pos": "714-743",
+      "overlap_bp": 13,
+      "fimo_pvalue": 4.8e-05
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "704-727",
+      "meme_motif": "MEME-14",
+      "fimo_ncr_pos": "718-747",
+      "overlap_bp": 9,
+      "fimo_pvalue": 0.000154
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "704-727",
+      "meme_motif": "MEME-14",
+      "fimo_ncr_pos": "722-751",
+      "overlap_bp": 5,
+      "fimo_pvalue": 0.000591
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-1",
+      "reference_ncr_pos": "704-727",
+      "meme_motif": "MEME-4",
+      "fimo_ncr_pos": "700-729",
+      "overlap_bp": 23,
+      "fimo_pvalue": 0.000665
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "777-789",
+      "meme_motif": "MEME-10",
+      "fimo_ncr_pos": "778-807",
+      "overlap_bp": 11,
+      "fimo_pvalue": 0.00031
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "777-789",
+      "meme_motif": "MEME-2",
+      "fimo_ncr_pos": "781-810",
+      "overlap_bp": 8,
+      "fimo_pvalue": 0.000441
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "777-789",
+      "meme_motif": "MEME-14",
+      "fimo_ncr_pos": "763-792",
+      "overlap_bp": 12,
+      "fimo_pvalue": 0.000442
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-2",
+      "reference_ncr_pos": "777-789",
+      "meme_motif": "MEME-20",
+      "fimo_ncr_pos": "783-812",
+      "overlap_bp": 6,
+      "fimo_pvalue": 0.00075
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "797-807",
+      "meme_motif": "MEME-10",
+      "fimo_ncr_pos": "778-807",
+      "overlap_bp": 10,
+      "fimo_pvalue": 0.00031
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "797-807",
+      "meme_motif": "MEME-6",
+      "fimo_ncr_pos": "799-828",
+      "overlap_bp": 8,
+      "fimo_pvalue": 0.000406
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "797-807",
+      "meme_motif": "MEME-2",
+      "fimo_ncr_pos": "781-810",
+      "overlap_bp": 10,
+      "fimo_pvalue": 0.000441
+    },
+    {
+      "reference_accession": "NC_018116.1",
+      "reference_element": "CSB-3",
+      "reference_ncr_pos": "797-807",
+      "meme_motif": "MEME-20",
+      "fimo_ncr_pos": "783-812",
+      "overlap_bp": 10,
+      "fimo_pvalue": 0.00075
+    }
+  ],
+  "element_counts": {
+    "CSB-1": 5,
+    "CSB-2": 5,
+    "CSB-3": 5
+  },
+  "confidence_distribution": {
+    "low": 6,
+    "high": 5,
+    "medium": 4
+  },
+  "needs_review_count": 6
+}

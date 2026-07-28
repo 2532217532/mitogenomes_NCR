@@ -1,0 +1,49 @@
+{
+  "run_id": "L2v2_Gobionidae_20260727_075210",
+  "family": "Gobionidae",
+  "order": "Cypriniformes",
+  "timestamp": "2026-07-27T07:59:05.853716",
+  "ref_mode": "order",
+  "n_order_ref_species": 3,
+  "n_order_ref_annotations": 6,
+  "meme_params": {
+    "nmotifs": 15,
+    "minw": 6,
+    "maxw": 30,
+    "mod": "zoops",
+    "dna": true
+  },
+  "n_species_total": 136,
+  "n_species_with_ncr": 136,
+  "n_annotated_species": 52,
+  "n_annotated_elements": 104,
+  "motif_to_element": {
+    "MEME-3": "CSB-2",
+    "MEME-2": "CSB-2",
+    "MEME-1": "CSB-3",
+    "MEME-4": "CSB-3",
+    "MEME-5": "CSB-3",
+    "MEME-15": "CSB-2",
+    "MEME-6": "conserved",
+    "MEME-7": "conserved",
+    "MEME-8": "conserved",
+    "MEME-9": "conserved",
+    "MEME-10": "conserved",
+    "MEME-11": "conserved",
+    "MEME-12": "conserved",
+    "MEME-13": "conserved",
+    "MEME-14": "conserved",
+    "CSB-MEME-1": "conserved",
+    "CSB-MEME-2": "conserved",
+    "CSB-MEME-3": "conserved",
+    "CSB-MEME-4": "conserved",
+    "CSB-MEME-5": "conserved",
+    "CSB-MEME-6": "conserved",
+    "CSB-MEME-7": "conserved",
+    "CSB-MEME-8": "conserved"
+  },
+  "element_counts": {
+    "CSB-2": 52,
+    "CSB-3": 52
+  }
+}

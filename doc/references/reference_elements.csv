@@ -1,0 +1,246 @@
+species_name,family,accession,element_type,genome_start,genome_end,width_bp,ncr_pos_start,ncr_pos_end,note,order
+Acrochordus granulatus,Acrochordidae,NC_007400.1,CSB-1,4275,4298,24,645,668,CSB-1,Squamata
+Acrochordus granulatus,Acrochordidae,NC_007400.1,CSB-3,4620,4637,18,990,1007,CSB-3,Squamata
+Pogona vitticeps,Agamidae,NC_006922.1,CSB-2,13408,13423,16,85,100,CSBI (14022..14045)%3B~CSBII (13408..13423)%3B~CSBIII (14110..14127)%3B~Control regionI,Squamata
+Pogona vitticeps,Agamidae,NC_006922.1,CSB-1,14022,14045,24,699,722,CSBI (14022..14045)%3B~CSBII (13408..13423)%3B~CSBIII (14110..14127)%3B~Control regionI,Squamata
+Calotes versicolor,Agamidae,NC_009683.1,CSB-1,15774,15797,24,608,631,CSB I,Squamata
+Hydrosaurus amboinensis,Agamidae,NC_014178.1,CSB-3,15317,15336,20,11,30,CSB-3: 15317..15336~control region,Squamata
+Uromastyx benti,Agamidae,NC_014182.1,CSB-1,16085,16108,24,695,718,CSB1,Squamata
+Aotus azarai azarai,Aotidae,NC_018115.1,CSB-1,16246,16268,23,821,843,CSB1,Primates
+Aotus azarai azarai,Aotidae,NC_018115.1,CSB-2,16317,16328,12,892,903,CSB2,Primates
+Aotus azarai azarai,Aotidae,NC_018115.1,CSB-3,16336,16344,9,911,919,CSB3,Primates
+Aotus nancymaae,Aotidae,NC_018116.1,CSB-1,16123,16146,24,704,727,CSB1,Primates
+Aotus nancymaae,Aotidae,NC_018116.1,CSB-2,16196,16208,13,777,789,CSB2,Primates
+Aotus nancymaae,Aotidae,NC_018116.1,CSB-3,16216,16226,11,797,807,CSB3,Primates
+Telmatobius bolivianus,Ceratophryidae,NC_020002.1,CSB-1,16698,16703,6,1270,1275,putative conserved sequence block CSB-1,Anura
+Telmatobius bolivianus,Ceratophryidae,NC_020002.1,CSB-1,16938,16943,6,1510,1515,putative conserved sequence block CSB-1,Anura
+Telmatobius bolivianus,Ceratophryidae,NC_020002.1,CSB-2,17096,17115,20,1668,1687,putative conserved sequence block CSB-2,Anura
+Telmatobius bolivianus,Ceratophryidae,NC_020002.1,CSB-3,17133,17150,18,1705,1722,putative conserved sequence block CSB-3,Anura
+Telmatobius bolivianus,Ceratophryidae,NC_020002.1,CSB-2,17191,17210,20,1763,1782,putative conserved sequence block CSB-2,Anura
+Telmatobius bolivianus,Ceratophryidae,NC_020002.1,CSB-3,17228,17245,18,1800,1817,putative conserved sequence block CSB-3,Anura
+Telmatobius bolivianus,Ceratophryidae,NC_020002.1,CSB-2,17286,17305,20,1858,1877,putative conserved sequence block CSB-2,Anura
+Telmatobius bolivianus,Ceratophryidae,NC_020002.1,CSB-3,17323,17340,18,1895,1912,putative conserved sequence block CSB-3,Anura
+Furcifer oustaleti,Chamaeleonidae,NC_008777.1,CSB-1,17262,17285,24,2092,2115,CSBI,Squamata
+Brookesia decaryi,Chamaeleonidae,NC_014174.1,TAS1,15653,15703,51,488,538,ETAS1,Squamata
+Brookesia decaryi,Chamaeleonidae,NC_014174.1,TAS2,15729,15782,54,564,617,ETAS2,Squamata
+Brookesia decaryi,Chamaeleonidae,NC_014174.1,CSB-3,16301,16318,18,1136,1153,CSB-3,Squamata
+Trioceros melleri,Chamaeleonidae,NC_014176.1,TAS1,15448,15510,63,205,267,ETAS1,Squamata
+Trioceros melleri,Chamaeleonidae,NC_014176.1,TAS2,15513,15576,64,270,333,ETAS2,Squamata
+Trioceros melleri,Chamaeleonidae,NC_014176.1,CSB-3,16002,16018,17,759,775,CSB-3,Squamata
+Lycodon semicarinatus,Colubridae,NC_001945.1,CSB-1,4261,4284,24,660,683,CSB-1,Squamata
+Lycodon semicarinatus,Colubridae,NC_001945.1,CSB-2,4401,4414,14,800,813,CSB-2,Squamata
+Lycodon semicarinatus,Colubridae,NC_001945.1,CSB-3,4416,4429,14,815,828,CSB-3,Squamata
+Cylindrophis ruffus,Cylindrophiidae,NC_007401.1,CSB-1,4323,4346,24,695,718,CSB-1,Squamata
+Cylindrophis ruffus,Cylindrophiidae,NC_007401.1,CSB-3,4676,4693,18,1048,1065,CSB-3,Squamata
+Rasbora aprotaenia,Danionidae,NC_032722.1,CSB-2,16311,16327,17,654,670,CSB-2,Cypriniformes
+Rasbora aprotaenia,Danionidae,NC_032722.1,CSB-3,16352,16370,19,695,713,CSB-3,Cypriniformes
+Rasbora lateristriata,Danionidae,NC_032723.1,CSB-2,16309,16325,17,652,668,CSB-2,Cypriniformes
+Rasbora lateristriata,Danionidae,NC_032723.1,CSB-3,16350,16368,19,693,711,CSB-3,Cypriniformes
+Rasbora argyrotaenia,Danionidae,NC_035749.1,CSB-2,16509,16525,17,867,883,CSB-2,Cypriniformes
+Rasbora argyrotaenia,Danionidae,NC_035749.1,CSB-3,16553,16568,16,911,926,CSB-3,Cypriniformes
+Hoplobatrachus tigerinus,Dicroglossidae,NC_014581.1,CSB-1,16429,16455,27,1040,1066,putative CSB-1 (conserved sequence block 1),Anura
+Hoplobatrachus tigerinus,Dicroglossidae,NC_014581.1,CSB-2,16485,16505,21,1096,1116,putative CSB-2 (conserved sequence block 2),Anura
+Hoplobatrachus tigerinus,Dicroglossidae,NC_014581.1,CSB-3,16537,16557,21,1148,1168,putative CSB-3 (conserved sequence block 3),Anura
+Phrynoderma hexadactylum,Dicroglossidae,NC_014584.1,CSB-1,16840,16866,27,1412,1438,putative CSB-1 (conserved sequence block 1),Anura
+Phrynoderma hexadactylum,Dicroglossidae,NC_014584.1,CSB-2,16895,16916,22,1467,1488,putative CSB-2 (conserved sequence block 2),Anura
+Bavayia robusta,Diplodactylidae,NC_034780.1,CSB-1,16192,16215,24,760,783,control region CSB1,Squamata
+Bavayia robusta,Diplodactylidae,NC_034780.1,CSB-2,16509,16526,18,1077,1094,control region CSB2,Squamata
+Bavayia robusta,Diplodactylidae,NC_034780.1,CSB-3,16555,16572,18,1123,1140,control region CSB3,Squamata
+Hypsiglena ochrorhyncha ochrorhyncha,Dipsadidae,NC_013980.1,CSB-3,3883,3896,14,314,327,CSB-3,Squamata
+Hypsiglena ochrorhyncha ochrorhyncha,Dipsadidae,NC_013980.1,CSB-1,4242,4265,24,673,696,CSB-1,Squamata
+Hypsiglena ochrorhyncha ochrorhyncha,Dipsadidae,NC_013980.1,CSB-2,4425,4439,15,856,870,CSB-2,Squamata
+Pseudoleptodeira latifasciata,Dipsadidae,NC_013981.1,CSB-3,3954,3967,14,397,410,CSB-3,Squamata
+Pseudoleptodeira latifasciata,Dipsadidae,NC_013981.1,CSB-1,4314,4337,24,757,780,CSB-1,Squamata
+Pseudoleptodeira latifasciata,Dipsadidae,NC_013981.1,CSB-2,4729,4743,15,1172,1186,CSB-2,Squamata
+Hypsiglena sp. DGM-2008,Dipsadidae,NC_013982.1,CSB-3,3882,3895,14,312,325,CSB-3,Squamata
+Hypsiglena sp. DGM-2008,Dipsadidae,NC_013982.1,CSB-1,4241,4264,24,671,694,CSB-1,Squamata
+Hypsiglena sp. DGM-2008,Dipsadidae,NC_013982.1,CSB-2,4424,4437,14,854,867,CSB-2,Squamata
+Hypsiglena ochrorhyncha nuchalata,Dipsadidae,NC_013983.1,CSB-3,3881,3894,14,313,326,CSB-3,Squamata
+Hypsiglena ochrorhyncha nuchalata,Dipsadidae,NC_013983.1,CSB-1,4241,4264,24,673,696,CSB-1,Squamata
+Hypsiglena ochrorhyncha nuchalata,Dipsadidae,NC_013983.1,CSB-2,4424,4438,15,856,870,CSB-2,Squamata
+Hypsiglena ochrorhyncha klauberi,Dipsadidae,NC_013984.1,CSB-3,3880,3893,14,312,325,CSB-3,Squamata
+Hypsiglena ochrorhyncha klauberi,Dipsadidae,NC_013984.1,CSB-1,4239,4262,24,671,694,CSB-1,Squamata
+Hypsiglena ochrorhyncha klauberi,Dipsadidae,NC_013984.1,CSB-2,4422,4435,14,854,867,CSB-2,Squamata
+Sibon nebulatus,Dipsadidae,NC_013985.1,CSB-1,4218,4241,24,649,672,CSB-1,Squamata
+Hypsiglena slevini,Dipsadidae,NC_013987.1,CSB-3,3872,3885,14,310,323,CSB-3,Squamata
+Hypsiglena slevini,Dipsadidae,NC_013987.1,CSB-1,4231,4250,20,669,688,CSB-1,Squamata
+Hypsiglena slevini,Dipsadidae,NC_013987.1,CSB-2,4412,4426,15,850,864,CSB-2,Squamata
+Imantodes cenchoa,Dipsadidae,NC_013988.1,CSB-3,3884,3897,14,304,317,CSB-3,Squamata
+Imantodes cenchoa,Dipsadidae,NC_013988.1,CSB-1,4244,4267,24,664,687,CSB-1,Squamata
+Imantodes cenchoa,Dipsadidae,NC_013988.1,CSB-2,4420,4434,15,840,854,CSB-2,Squamata
+Leptodeira polysticta,Dipsadidae,NC_013990.1,CSB-2,3598,3612,15,22,36,CSB-2,Squamata
+Leptodeira polysticta,Dipsadidae,NC_013990.1,CSB-3,3876,3889,14,300,313,CSB-3,Squamata
+Leptodeira polysticta,Dipsadidae,NC_013990.1,CSB-1,4234,4257,24,658,681,CSB-1,Squamata
+Hypsiglena torquata,Dipsadidae,NC_013992.1,CSB-3,3884,3897,14,311,324,CSB-3,Squamata
+Hypsiglena torquata,Dipsadidae,NC_013992.1,CSB-1,4243,4266,24,670,693,CSB-1,Squamata
+Hypsiglena torquata,Dipsadidae,NC_013992.1,CSB-2,4426,4440,15,853,867,CSB-2,Squamata
+Bungarus fasciatus,Elapidae,NC_011393.1,CSB-1,4220,4242,23,658,680,CSB-1,Squamata
+Hydrophis melanocephalus,Elapidae,NC_066232.1,TAS1,3644,3658,15,68,82,control region coreTAS sequence,Squamata
+Hydrophis melanocephalus,Elapidae,NC_066232.1,CSB-1,4232,4255,24,656,679,control region CSB-1,Squamata
+Hydrophis melanocephalus,Elapidae,NC_066232.1,CSB-3,4374,4391,18,798,815,control region CSB-3,Squamata
+Hydrophis melanocephalus,Elapidae,NC_066232.1,TAS2,7854,7868,15,4278,4292,control region coreTAS sequence,Squamata
+Hydrophis melanocephalus,Elapidae,NC_066232.1,CSB-1,8442,8465,24,4866,4889,control region CSB-1,Squamata
+Hydrophis melanocephalus,Elapidae,NC_066232.1,CSB-3,8584,8601,18,5008,5025,control region CSB-3,Squamata
+Hydrophis ornatus,Elapidae,NC_066233.1,TAS1,3635,3649,15,68,82,control region coreTAS sequence,Squamata
+Hydrophis ornatus,Elapidae,NC_066233.1,CSB-1,4225,4248,24,658,681,control region CSB-1,Squamata
+Hydrophis ornatus,Elapidae,NC_066233.1,CSB-3,4366,4383,18,799,816,control region CSB-3,Squamata
+Emydocephalus ijimae,Elapidae,NC_066234.1,TAS1,3636,3650,15,67,81,control region coreTAS sequence,Squamata
+Emydocephalus ijimae,Elapidae,NC_066234.1,CSB-1,4223,4246,24,654,677,control region CSB-1,Squamata
+Emydocephalus ijimae,Elapidae,NC_066234.1,CSB-3,4364,4481,118,795,912,control region CSB-3,Squamata
+Sinomicrurus japonicus,Elapidae,NC_066235.1,TAS1,3619,3633,15,66,80,control region coreTAS sequence,Squamata
+Sinomicrurus japonicus,Elapidae,NC_066235.1,CSB-1,4205,4227,23,652,674,control region CSB-1,Squamata
+Sinomicrurus japonicus,Elapidae,NC_066235.1,CSB-3,4344,4361,18,791,808,control region CSB-3,Squamata
+Bungarus multicinctus,Elapidae,NC_084338.1,CSB-1,4211,4233,23,658,680,CSB-1,Squamata
+Coleonyx variegatus,Eublepharidae,NC_008774.1,CSB-1,16623,16646,24,1240,1263,CSB1,Squamata
+Coleonyx variegatus,Eublepharidae,NC_008774.1,CSB-2,16884,16900,17,1501,1517,CSB2,Squamata
+Coleonyx variegatus,Eublepharidae,NC_008774.1,CSB-3,16934,16951,18,1551,1568,CSB3,Squamata
+Eublepharis macularius,Eublepharidae,NC_033383.1,CSB-1,16243,16266,24,1,24,The control region CSB-1,Squamata
+Gekko vittatus,Gekkonidae,NC_008772.1,CSB-1,654,677,24,654,677,CSB I,Squamata
+Gekko vittatus,Gekkonidae,NC_008772.1,CSB-2,958,975,18,958,975,CSB II,Squamata
+Gekko vittatus,Gekkonidae,NC_008772.1,CSB-3,1012,1029,18,1012,1029,CSB III,Squamata
+Hemidactylus frenatus,Gekkonidae,NC_012902.2,CSB-1,16345,16365,21,963,983,conserved sequence block CSB1,Squamata
+Hemidactylus frenatus,Gekkonidae,NC_012902.2,CSB-2,16616,16633,18,1234,1251,conserved sequence block CSB2,Squamata
+Hemidactylus frenatus,Gekkonidae,NC_012902.2,CSB-3,16669,16688,20,1287,1306,conserved sequence block CSB3,Squamata
+Uroplatus fimbriatus,Gekkonidae,NC_025779.1,CSB-1,16096,16120,25,1,25,control region CSB-1,Squamata
+Lepidodactylus lugubris,Gekkonidae,NC_025782.1,CSB-1,16180,16203,24,1,24,control region CSB-1,Squamata
+Uroplatus ebenaui,Gekkonidae,NC_025783.1,CSB-1,16019,16043,25,1,25,control region CSB-1,Squamata
+Aeluroscalabotes felinus,Gekkonidae,NC_035150.1,CSB-1,17894,17916,23,702,724,control region CSB-1,Squamata
+Aeluroscalabotes felinus,Gekkonidae,NC_035150.1,CSB-2,18755,18772,18,1563,1580,control region CSB-2,Squamata
+Aeluroscalabotes felinus,Gekkonidae,NC_035150.1,CSB-3,18807,18824,18,1615,1632,control region CSB-3,Squamata
+Cyrtopodion scabrum,Gekkonidae,NC_035151.1,CSB-1,16119,16142,24,742,765,control region CSB-1,Squamata
+Cyrtopodion scabrum,Gekkonidae,NC_035151.1,CSB-2,16719,16736,18,1342,1359,control region CSB-2,Squamata
+Heleophryne regis,Heleophrynidae,NC_019998.1,CSB-1,17317,17322,6,1243,1248,putative conserved sequence block CSB-1,Anura
+Heleophryne regis,Heleophrynidae,NC_019998.1,CSB-1,17384,17389,6,1310,1315,putative conserved sequence block CSB-1,Anura
+Heleophryne regis,Heleophrynidae,NC_019998.1,CSB-2,17470,17489,20,1396,1415,putative conserved sequence block CSB-2,Anura
+Heleophryne regis,Heleophrynidae,NC_019998.1,CSB-3,17519,17536,18,1445,1462,putative conserved sequence block CSB-3,Anura
+Heloderma suspectum,Helodermatidae,NC_008776.1,CSB-1,16347,16370,24,987,1010,CSBI,Squamata
+Heloderma suspectum,Helodermatidae,NC_008776.1,CSB-2,16681,16697,17,1321,1337,CSBII,Squamata
+Heloderma suspectum,Helodermatidae,NC_008776.1,CSB-3,16735,16753,19,1375,1393,CSBIII,Squamata
+Oplurus grandidieri,Iguanidae,NC_012827.1,CSB-1,16142,16165,24,778,801,CSB-1,Squamata
+Oplurus grandidieri,Iguanidae,NC_012827.1,CSB-2,16724,16740,17,1360,1376,CSB-2,Squamata
+Oplurus grandidieri,Iguanidae,NC_012827.1,CSB-3,16776,16793,18,1412,1429,CSB-3,Squamata
+Basiliscus vittatus,Iguanidae,NC_012829.1,CSB-1,16395,16418,24,1009,1032,CSB-1,Squamata
+Basiliscus vittatus,Iguanidae,NC_012829.1,CSB-2,16617,16633,17,1231,1247,CSB-2,Squamata
+Basiliscus vittatus,Iguanidae,NC_012829.1,CSB-3,16672,16689,18,1286,1303,CSB-3,Squamata
+Gambelia wislizenii,Iguanidae,NC_012831.1,CSB-1,16996,17019,24,1614,1637,CSB-1,Squamata
+Gambelia wislizenii,Iguanidae,NC_012831.1,CSB-2,17307,17323,17,1925,1941,CSB-2,Squamata
+Gambelia wislizenii,Iguanidae,NC_012831.1,CSB-3,17359,17376,18,1977,1994,CSB-3,Squamata
+Leiocephalus personatus,Iguanidae,NC_012834.1,CSB-1,16175,16198,24,810,833,CSB-1,Squamata
+Leiocephalus personatus,Iguanidae,NC_012834.1,CSB-1,16422,16439,18,1057,1074,CSB-1,Squamata
+Leiocephalus personatus,Iguanidae,NC_012834.1,CSB-1,16475,16492,18,1110,1127,CSB-1,Squamata
+Chalarodon madagascariensis,Iguanidae,NC_012836.1,CSB-1,16125,16148,24,767,790,CSB-1,Squamata
+Chalarodon madagascariensis,Iguanidae,NC_012836.1,CSB-2,16559,16575,17,1201,1217,CSB-2,Squamata
+Chalarodon madagascariensis,Iguanidae,NC_012836.1,CSB-3,16610,16627,18,1252,1269,CSB-3,Squamata
+Lacerta viridis viridis,Lacertidae,NC_008328.1,TAS1,15725,15748,24,321,344,termination associated sequence%3B TAS1,Squamata
+Lacerta viridis viridis,Lacertidae,NC_008328.1,TAS2,15818,15827,10,414,423,termination associated sequence%3B TAS2,Squamata
+Lacerta viridis viridis,Lacertidae,NC_008328.1,CSB-1,16438,16475,38,1034,1071,conserved sequence block CSB1,Squamata
+Lacerta viridis viridis,Lacertidae,NC_008328.1,CSB-2,16746,16763,18,1342,1359,conserved sequence block CSB2,Squamata
+Lacerta viridis viridis,Lacertidae,NC_008328.1,CSB-3,16801,16820,20,1397,1416,conserved sequence block CSB3,Squamata
+Leiopelma archeyi,Leiopelmatidae,NC_014691.1,TAS1,15011,15040,30,161,190,putative TAS-1,Anura
+Leiopelma archeyi,Leiopelmatidae,NC_014691.1,TAS2,15084,15099,16,234,249,putative TAS-2,Anura
+Leiopelma archeyi,Leiopelmatidae,NC_014691.1,TAS3,15389,15403,15,539,553,putative TAS-3,Anura
+Leiopelma archeyi,Leiopelmatidae,NC_014691.1,CSB-1,15441,15524,84,591,674,putative CSB-1,Anura
+Leiopelma archeyi,Leiopelmatidae,NC_014691.1,CSB-2,15565,15581,17,715,731,putative CSB-2,Anura
+Leiopelma archeyi,Leiopelmatidae,NC_014691.1,CSB-3,15626,15641,16,776,791,putative CSB-3,Anura
+Rena humilis,Leptotyphlopidae,NC_005961.1,CSB-1,15884,15907,24,698,721,possible CSB-1,Squamata
+Rena humilis,Leptotyphlopidae,NC_005961.1,CSB-3,16019,16036,18,833,850,possible CSB-3,Squamata
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-1,17082,17087,6,1466,1471,putative conserved sequence block CSB-1,Anura
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-2,17190,17209,20,1574,1593,putative conserved sequence block CSB-2,Anura
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-3,17235,17252,18,1619,1636,putative conserved sequence block CSB-3,Anura
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-2,17299,17318,20,1683,1702,putative conserved sequence block CSB-2,Anura
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-3,17344,17361,18,1728,1745,putative conserved sequence block CSB-3,Anura
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-2,17408,17427,20,1792,1811,putative conserved sequence block CSB-2,Anura
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-3,17453,17470,18,1837,1854,putative conserved sequence block CSB-3,Anura
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-2,17517,17542,26,1901,1926,putative conserved sequence block CSB-2,Anura
+Platyplectrum melanopyga,Limnodynastidae,NC_019999.1,CSB-3,17568,17585,18,1952,1969,putative conserved sequence block CSB-3,Anura
+Mantella madagascariensis,Mantellidae,NC_007888.1,TAS1,175,202,28,175,202,putative TAS,Anura
+Mantella madagascariensis,Mantellidae,NC_007888.1,CSB-1,1973,1997,25,1973,1997,putative CSB1,Anura
+Mantella madagascariensis,Mantellidae,NC_007888.1,CSB-2,2084,2102,19,2084,2102,putative CSB2,Anura
+Mantella madagascariensis,Mantellidae,NC_007888.1,CSB-3,2131,2148,18,2131,2148,putative CSB3,Anura
+Mantella baroni,Mantellidae,NC_039758.1,TAS1,6418,6445,28,194,221,putative TAS,Anura
+Mantella baroni,Mantellidae,NC_039758.1,TAS2,6523,6550,28,299,326,putative TAS,Anura
+Mantella baroni,Mantellidae,NC_039758.1,TAS3,6527,6550,24,303,326,putative TAS,Anura
+Mantella baroni,Mantellidae,NC_039758.1,CSB-1,8129,8153,25,1905,1929,putative CSB1,Anura
+Mantella baroni,Mantellidae,NC_039758.1,CSB-3,8219,8236,18,1995,2012,putative CSB3,Anura
+Mantella baroni,Mantellidae,NC_039758.1,CSB-2,8225,8243,19,2001,2019,putative CSB2,Anura
+Mantella baroni,Mantellidae,NC_039758.1,CSB-3,8273,8290,18,2049,2066,putative CSB3,Anura
+Mantella baroni,Mantellidae,NC_039758.1,CSB-2,8279,8297,19,2055,2073,putative CSB2,Anura
+Mus musculus,Muridae,NC_005089.1,TAS1,15451,15509,59,29,87,ETAS1%3B extended termination associated sequence 1%3B annotated according to Sbisa E.%2C et. al. (1,Rodentia
+Mus musculus,Muridae,NC_005089.1,TAS2,15515,15558,44,93,136,ETAS2%3B extended termination associated sequence 2%3B annotated according to Sbisa E.%2C et. al. (1,Rodentia
+Mus musculus,Muridae,NC_005089.1,CSB-1,16035,16058,24,613,636,CSB1%3B conserved sequencing block 1%3B annotated according to Sbisa E.%2C et. al. (1997) Gene 205:1,Rodentia
+Mus musculus,Muridae,NC_005089.1,CSB-2,16089,16104,16,667,682,CSB2%3B conserved sequencing block 2%3B annotated according to Sbisa E.%2C et. al. (1997) Gene 205:1,Rodentia
+Mus musculus,Muridae,NC_005089.1,CSB-3,16114,16131,18,692,709,CSB3%3B conserved sequencing block 3%3B annotated according to Sbisa E.%2C et. al. (1997) Gene 205:1,Rodentia
+Mus musculus castaneus,Muridae,NC_012387.1,TAS1,15452,15510,59,29,87,ETAS1%3B extended termination associated sequence 1,Rodentia
+Mus musculus castaneus,Muridae,NC_012387.1,TAS2,15516,15558,43,93,135,ETAS2%3B extended termination associated sequence 2,Rodentia
+Mus musculus castaneus,Muridae,NC_012387.1,CSB-1,16034,16057,24,611,634,CSB1%3B conserved sequencing block 1,Rodentia
+Mus musculus castaneus,Muridae,NC_012387.1,CSB-2,16088,16104,17,665,681,CSB2%3B conserved sequencing block 2,Rodentia
+Mus musculus castaneus,Muridae,NC_012387.1,CSB-3,16114,16131,18,691,708,CSB3%3B conserved sequencing block 3,Rodentia
+Betta splendens,Osphronemidae,NC_026581.1,CSB-1,16644,16666,23,862,884,CSB-I,Anabantiformes
+Betta splendens,Osphronemidae,NC_026581.1,CSB-2,16739,16756,18,957,974,CSB-II,Anabantiformes
+Betta splendens,Osphronemidae,NC_026581.1,CSB-3,16793,16810,18,1011,1028,CSB-III,Anabantiformes
+Betta mahachaiensis,Osphronemidae,NC_051547.1,CSB-1,16644,16666,23,862,884,CSB-I,Anabantiformes
+Betta mahachaiensis,Osphronemidae,NC_051547.1,CSB-2,16739,16756,18,957,974,CSB-II,Anabantiformes
+Betta mahachaiensis,Osphronemidae,NC_051547.1,CSB-3,16793,16810,18,1011,1028,CSB-III,Anabantiformes
+Paralichthys olivaceus,Paralichthyidae,NC_002386.1,CSB-2,16400,16419,20,710,729,putative CSB2 region,Pleuronectiformes
+Paralichthys olivaceus,Paralichthyidae,NC_002386.1,CSB-3,16445,16463,19,755,773,putative CSB3,Pleuronectiformes
+Paralichthys olivaceus,Paralichthyidae,NC_002386.1,CSB-3,16465,16479,15,775,789,putative CSB3 region%3B duplicate,Pleuronectiformes
+Scaphiopus holbrookii,Pelobatidae,NC_037377.1,CSB-1,16665,16670,6,1144,1149,putative conserved sequence block CSB-1,Anura
+Scaphiopus holbrookii,Pelobatidae,NC_037377.1,CSB-2,16744,16761,18,1223,1240,putative conserved sequence block CSB-2,Anura
+Scaphiopus holbrookii,Pelobatidae,NC_037377.1,CSB-3,16793,16810,18,1272,1289,putative conserved sequence block CSB-3,Anura
+Pelodytes cf. punctatus II-2011,Pelodytidae,NC_020000.1,CSB-1,16970,16975,6,1484,1489,putative conserved sequence block CSB-1,Anura
+Pelodytes cf. punctatus II-2011,Pelodytidae,NC_020000.1,CSB-2,17054,17071,18,1568,1585,putative conserved sequence block CSB-2,Anura
+Pelodytes cf. punctatus II-2011,Pelodytidae,NC_020000.1,CSB-3,17102,17119,18,1616,1633,putative conserved sequence block CSB-3,Anura
+Sceloporus occidentalis,Phrynosomatidae,NC_005960.1,CSB-1,16653,16676,24,1270,1293,CSB1,Squamata
+Sceloporus occidentalis,Phrynosomatidae,NC_005960.1,CSB-2,16811,16827,17,1428,1444,CSB2,Squamata
+Sceloporus occidentalis,Phrynosomatidae,NC_005960.1,CSB-3,16861,16878,18,1478,1495,CSB3,Squamata
+Ptyodactylus guttatus,Phyllodactylidae,NC_035152.1,CSB-1,16880,16903,24,1512,1535,control region CSB1,Squamata
+Ptyodactylus guttatus,Phyllodactylidae,NC_035152.1,CSB-2,17072,17086,15,1704,1718,control region CSB2,Squamata
+Ptyodactylus guttatus,Phyllodactylidae,NC_035152.1,CSB-3,17121,17138,18,1753,1770,control region CSB3,Squamata
+Xenopus laevis,Pipidae,NC_001573.1,CSB-1,1707,1712,6,1707,1712,conserved sequence block CSB-1,Anura
+Xenopus laevis,Pipidae,NC_001573.1,CSB-2,1808,1820,13,1808,1820,conserved sequence block CSB-2,Anura
+Xenopus laevis,Pipidae,NC_001573.1,CSB-3,1855,1870,16,1855,1870,conserved sequence block CSB-3,Anura
+Hymenochirus boettgeri,Pipidae,NC_015615.1,CSB-1,17613,17618,6,2133,2138,putative conserved sequence block CSB-1,Anura
+Hymenochirus boettgeri,Pipidae,NC_015615.1,CSB-2,17730,17748,19,2250,2268,putative conserved sequence block CSB-2,Anura
+Hymenochirus boettgeri,Pipidae,NC_015615.1,CSB-3,17778,17795,18,2298,2315,putative conserved sequence block CSB-3,Anura
+Pipa carvalhoi,Pipidae,NC_015617.1,CSB-1,18000,18005,6,2566,2571,putative conserved sequence block CSB-1,Anura
+Pipa carvalhoi,Pipidae,NC_015617.1,CSB-2,18086,18104,19,2652,2670,putative conserved sequence block CSB-2,Anura
+Pipa carvalhoi,Pipidae,NC_015617.1,CSB-3,18133,18150,18,2699,2716,putative conserved sequence block CSB-3,Anura
+Pseudhymenochirus merlini,Pipidae,NC_015618.1,CSB-1,17565,17570,6,2068,2073,putative conserved sequence block CSB-1,Anura
+Verasper moseri,Pleuronectidae,NC_008461.1,TAS1,15740,15781,42,41,82,termination associated sequence (TAS),Pleuronectiformes
+Verasper moseri,Pleuronectidae,NC_008461.1,CSB-1,16223,16239,17,524,540,CSB-1 region,Pleuronectiformes
+Verasper moseri,Pleuronectidae,NC_008461.1,CSB-2,16442,16458,17,743,759,CSB-2 region,Pleuronectiformes
+Verasper moseri,Pleuronectidae,NC_008461.1,CSB-3,16480,16509,30,781,810,CSB-3 region,Pleuronectiformes
+Polychrus marmoratus,Polychrotidae,NC_012839.1,CSB-1,16868,16891,24,1496,1519,CSB-1:16868..16891~CSB-2:17494..17510~CSB-3:17546..17562~control region,Squamata
+Polychrus marmoratus,Polychrotidae,NC_012839.1,CSB-2,17494,17510,17,2122,2138,CSB-1:16868..16891~CSB-2:17494..17510~CSB-3:17546..17562~control region,Squamata
+Polychrus marmoratus,Polychrotidae,NC_012839.1,CSB-3,17546,17562,17,2174,2190,CSB-1:16868..16891~CSB-2:17494..17510~CSB-3:17546..17562~control region,Squamata
+Python regius,Pythonidae,NC_007399.1,CSB-1,4274,4297,24,666,689,CSB-1,Squamata
+Python regius,Pythonidae,NC_007399.1,CSB-3,4336,4353,18,728,745,CSB-3,Squamata
+Pelophylax nigromaculatus,Ranidae,NC_002805.1,TAS1,118,132,15,118,132,termination associated sequence%3B TAS,Anura
+Pelophylax nigromaculatus,Ranidae,NC_002805.1,CSB-1,1048,1075,28,1048,1075,CSB-1%3B conserved sequence block 1,Anura
+Pelophylax nigromaculatus,Ranidae,NC_002805.1,CSB-2,1143,1160,18,1143,1160,CSB-2%3B conserved sequence block 2,Anura
+Pelophylax nigromaculatus,Ranidae,NC_002805.1,CSB-3,1264,1282,19,1264,1282,CSB-3%3B conserved sequence block 3,Anura
+Odorrana tormota,Ranidae,NC_009423.1,TAS1,16537,16551,15,1158,1172,TAS (termination associated sequence),Anura
+Odorrana tormota,Ranidae,NC_009423.1,CSB-1,17498,17525,28,2119,2146,CSB-1 (conserved sequence block 1),Anura
+Odorrana tormota,Ranidae,NC_009423.1,CSB-2,17584,17600,17,2205,2221,CSB-2 (conserved sequence block 2),Anura
+Odorrana tormota,Ranidae,NC_009423.1,CSB-3,17681,17699,19,2302,2320,CSB-3 (conserved sequence block 3),Anura
+Odorrana ishikawae,Ranidae,NC_015305.1,TAS1,81,119,39,81,119,putative TAS,Anura
+Odorrana ishikawae,Ranidae,NC_015305.1,CSB-1,2075,2097,23,2075,2097,putative CSB I,Anura
+Odorrana ishikawae,Ranidae,NC_015305.1,CSB-2,2158,2176,19,2158,2176,putative CSB II,Anura
+Odorrana ishikawae,Ranidae,NC_015305.1,CSB-3,2261,2279,19,2261,2279,putative CSB III,Anura
+Rhinophrynus dorsalis,Rhinophrynidae,NC_015620.1,CSB-1,16527,16532,6,958,963,putative conserved sequence block CSB-1,Anura
+Rhinophrynus dorsalis,Rhinophrynidae,NC_015620.1,CSB-2,16623,16641,19,1054,1072,putative conserved sequence block CSB-2,Anura
+Rhinophrynus dorsalis,Rhinophrynidae,NC_015620.1,CSB-3,16675,16692,18,1106,1123,putative conserved sequence block CSB-3,Anura
+Plestiodon egregius,Scincidae,NC_000888.1,CSB-1,16768,16790,23,1224,1246,putative CSB-1 sequence,Squamata
+Plestiodon egregius,Scincidae,NC_000888.1,CSB-2,17180,17196,17,1636,1652,putative CSB-2 sequence,Squamata
+Plestiodon egregius,Scincidae,NC_000888.1,CSB-3,17234,17251,18,1690,1707,putative CSB-3 sequence,Squamata
+Gonatodes albogularis,Sphaerodactylidae,NC_035153.1,CSB-1,16244,16266,23,738,760,control region CSB-1,Squamata
+Gonatodes albogularis,Sphaerodactylidae,NC_035153.1,CSB-2,16471,16489,19,965,983,control region CSB-2,Squamata
+Gonatodes albogularis,Sphaerodactylidae,NC_035153.1,CSB-3,16524,16541,18,1018,1035,control region CSB-3,Squamata
+Dogania subplana,Trionychidae,NC_002780.1,CSB-1,16849,16880,32,1380,1411,putative CSB-1 sequence,Testudines
+Dogania subplana,Trionychidae,NC_002780.1,CSB-2,16931,16954,24,1462,1485,putative CSB-2 sequence,Testudines
+Dogania subplana,Trionychidae,NC_002780.1,CSB-3,16984,16999,16,1515,1530,putative CSB-3 sequence,Testudines
+Trionyx triunguis,Trionychidae,NC_012833.1,CSB-1,16094,16120,27,582,608,CSBI,Testudines
+Trionyx triunguis,Trionychidae,NC_012833.1,CSB-2,16174,16190,17,662,678,CSBII,Testudines
+Trionyx triunguis,Trionychidae,NC_012833.1,CSB-3,16228,16242,15,716,730,CSBIII,Testudines
+Xenopeltis unicolor,Xenopeltidae,NC_007402.1,CSB-1,4320,4343,24,673,696,CSB-1,Squamata
+Xenopeltis unicolor,Xenopeltidae,NC_007402.1,CSB-3,4526,4543,18,879,896,CSB-3,Squamata

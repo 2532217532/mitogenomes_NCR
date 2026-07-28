@@ -1,0 +1,205 @@
+=== [GROUP2] Processing Danionidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Danionidae
+============================================================
+  总物种: 76, 有D-loop: 71, 有参考: 3
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 25 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 6 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 3662 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 6 个 motif→元件映射:
+      MEME-1 → CSB-2 (E=3.2e-281)
+      MEME-10 → CSB-3 (E=1.7e-154)
+      MEME-14 → CSB-2 (E=1.3e-105)
+      MEME-19 → CSB-3 (E=6.9e-83)
+      MEME-3 → CSB-3 (E=2.2e-219)
+      MEME-4 → CSB-2 (E=6.6e-214)
+  Step 5b: MSA 边界修正...
+    MSA: 25 seqs, 1508 columns
+    MSA ref columns CSB-2: raw [1209, 1225], padded+2 [1207, 1227] (from 3 ref: ['NC_032722.1', 'NC_032723.1', 'NC_035749.1'])
+    MSA ref columns CSB-3: raw [1253, 1271], padded+2 [1251, 1273] (from 3 ref: ['NC_032722.1', 'NC_032723.1', 'NC_035749.1'])
+    MSA 修正: 156/3662 hits (4.3%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Danionidae/Danionidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Danionidae/Danionidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 25
+    注释元件数: 50
+      CSB-2: 25 hits, 25 species
+      CSB-3: 25 hits, 25 species
+    置信度: high=49, medium=0, low=1
+    需人工复核: 1
+=== [GROUP2] Done Danionidae (exit: 0) ===
+=== [GROUP2] Processing Viperidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Viperidae
+============================================================
+  总物种: 39, 有D-loop: 14, 有参考: 1
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 25 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 2 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 2909 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 20 个 motif→元件映射:
+      MEME-1 → CSB-1 (E=3.5e-294)
+      MEME-10 → CSB-1 (E=9.4e-236)
+      MEME-11 → CSB-1 (E=3.6e-221)
+      MEME-12 → CSB-1 (E=2.4e-208)
+      MEME-13 → CSB-1 (E=1.1e-189)
+      MEME-14 → CSB-1 (E=2.6e-180)
+      MEME-15 → CSB-1 (E=8.1e-175)
+      MEME-16 → CSB-1 (E=1.1e-161)
+      MEME-17 → CSB-1 (E=5.4e-175)
+      MEME-18 → CSB-1 (E=6.6e-162)
+      MEME-19 → CSB-1 (E=1.6e-150)
+      MEME-2 → CSB-1 (E=1.5e-282)
+      MEME-20 → CSB-1 (E=1.5e-155)
+      MEME-3 → CSB-1 (E=1.7e-284)
+      MEME-4 → CSB-1 (E=1.1e-280)
+      MEME-5 → CSB-1 (E=8.0e-280)
+      MEME-6 → CSB-1 (E=2.7e-263)
+      MEME-7 → CSB-1 (E=1.4e-248)
+      MEME-8 → CSB-1 (E=5.5e-245)
+      MEME-9 → CSB-1 (E=8.9e-236)
+  Step 5b: MSA 边界修正...
+    MSA: 25 seqs, 1515 columns
+    MSA ref columns CSB-1: raw [191, 1514], padded+2 [189, 1516] (from 2 ref: ['NC_007397.1', 'NC_007397.1'])
+    MSA 修正: 1146/2909 hits (39.4%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Viperidae/Viperidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Viperidae/Viperidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 25
+    注释元件数: 25
+      CSB-1: 25 hits, 25 species
+    置信度: high=0, medium=25, low=0
+    需人工复核: 0
+=== [GROUP2] Done Viperidae (exit: 0) ===
+=== [GROUP2] Processing Gekkonidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Gekkonidae
+============================================================
+  总物种: 22, 有D-loop: 13, 有参考: 7
+  Step 1: 提取 NCR 序列 (最多 25 条)...
+    提取了 17 条 NCR 序列
+  Step 2: 加载参考注释...
+    加载了 20 条参考注释
+  Step 3: 运行 MEME 全NCR (nmotifs=20)...
+    发现 20 个 motif
+  Step 3b: 运行 MEME NCR 3'段 (nmotifs=10)...
+    发现 10 个 CSB 域 motif
+  Step 4: 运行 FIMO...
+    FIMO 命中 6727 个位点 (q<0.001)
+  Step 5: 参考锚定...
+    建立了 13 个 motif→元件映射:
+      MEME-1 → CSB-1 (E=4.1e-159)
+      MEME-10 → CSB-1 (E=1.5e-92)
+      MEME-12 → CSB-2 (E=3.4e-87)
+      MEME-13 → CSB-1 (E=1.9e-86)
+      MEME-15 → CSB-2 (E=1.9e-72)
+      MEME-17 → CSB-1 (E=7.3e-58)
+      MEME-19 → CSB-1 (E=1.6e-48)
+      MEME-2 → CSB-3 (E=1.0e-148)
+      MEME-3 → CSB-2 (E=4.8e-147)
+      MEME-4 → CSB-3 (E=2.2e-137)
+      MEME-5 → CSB-2 (E=3.3e-117)
+      MEME-8 → CSB-1 (E=5.2e-103)
+      MEME-9 → CSB-1 (E=1.6e-96)
+  Step 5b: MSA 边界修正...
+    MSA: 17 seqs, 3638 columns
+    MSA ref columns CSB-1: raw [963, 1344], padded+2 [961, 1346] (from 4 ref: ['NC_008772.1', 'NC_012902.2', 'NC_035150.1', 'NC_035151.1'])
+    MSA ref columns CSB-2: raw [2251, 2270], padded+2 [2249, 2272] (from 4 ref: ['NC_008772.1', 'NC_012902.2', 'NC_035150.1', 'NC_035151.1'])
+    MSA ref columns CSB-3: raw [2308, 2327], padded+2 [2306, 2329] (from 3 ref: ['NC_008772.1', 'NC_012902.2', 'NC_035150.1'])
+    MSA 修正: 221/6727 hits (3.3%)
+  Step 6: 生成注释 CSV...
+    输出: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Gekkonidae/Gekkonidae_elements.csv
+    运行信息: /home/zengjl/WorkSpace/NCR_research/doc/annotations/Gekkonidae/Gekkonidae_run_info.json
+
+  📊 摘要:
+    注释物种数: 17
+    注释元件数: 51
+      CSB-1: 17 hits, 17 species
+      CSB-2: 17 hits, 17 species
+      CSB-3: 17 hits, 17 species
+    置信度: high=33, medium=17, low=1
+    需人工复核: 1
+=== [GROUP2] Done Gekkonidae (exit: 0) ===
+=== [GROUP2] Processing Dipsadidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Dipsadidae
+============================================================
+  总物种: 17, 有D-loop: 2, 有参考: 10
+  ⚠️ 有 NCR 的物种不足 3 个，跳过
+=== [GROUP2] Done Dipsadidae (exit: 0) ===
+=== [GROUP2] Processing Chamaeleonidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Chamaeleonidae
+============================================================
+  总物种: 12, 有D-loop: 0, 有参考: 3
+  ⚠️ 有 NCR 的物种不足 3 个，跳过
+=== [GROUP2] Done Chamaeleonidae (exit: 0) ===
+=== [GROUP2] Processing Phrynosomatidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Phrynosomatidae
+============================================================
+  总物种: 5, 有D-loop: 0, 有参考: 1
+  ⚠️ 有 NCR 的物种不足 3 个，跳过
+=== [GROUP2] Done Phrynosomatidae (exit: 0) ===
+=== [GROUP2] Processing Phyllodactylidae ===
+将处理 1 个科
+
+############################################################
+# [1/1]
+
+============================================================
+处理科: Phyllodactylidae
+============================================================
+  总物种: 3, 有D-loop: 1, 有参考: 1
+  ⚠️ 有 NCR 的物种不足 3 个，跳过
+=== [GROUP2] Done Phyllodactylidae (exit: 0) ===
+=== [GROUP2] ALL DONE ===
